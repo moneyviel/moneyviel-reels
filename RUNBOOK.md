@@ -89,6 +89,15 @@ Applies to every new video on both channels: main Shorts, main long videos, kids
 - End with the reveal + lesson, then a one-line tease of the next episode. No reveal in the title, thumbnail or first half.
 - GATE 2 "fresh eyes" reviewer must also answer: "Would I click this thumbnail? Do I know the ending before the last 20%?" (should be: yes / no).
 
+## 0s. Highest-definition standard for EVERYTHING (owner rule 2026-11-29)
+Applies from the next batch to every new video, character, image, thumbnail and logo on both channels and the website. Quality wins over render time (render-time budget: up to 2 h per long video is fine).
+- **Resolution:** long videos render at 3840×2160 (4K: Playwright `deviceScaleFactor: 2` on the 1920×1080 stage); Shorts at 2160×3840 (same trick on 1080×1920). Thumbnails 2560×1440 (exported, uploaded ≤2 MB) and Short covers at full frame size. Website images ≥ 2× their display size.
+- **Smooth motion:** 60 fps for all new renders (was 24/30). Easing on every move (no linear jumps), no stutter, no hard cuts mid-action; scene changes use short cross-fades or matched motion. Check a 2 s slice of every scene at full speed in GATE 2.
+- **Encoding:** frames as PNG (not JPEG), x264 `-preset slow -crf 16 -pix_fmt yuv420p`, audio AAC 192k, loudnorm as before. Never upscale a small image to fill the frame.
+- **Characters & art:** vector (SVG) or source images generated at ≥ 4K; one master model sheet per character (front, side, 3/4, expressions) used everywhere so they always look the same. No blurry edges, banding or pixelation.
+- **GATE 2 add-on:** inspect full-resolution frames (not thumbnails) at 100% zoom; anything soft, pixelated, jittery or off-model → fix and re-render before upload.
+- **Kids handover Piggu & Sikka → Duggu & Chia (date to be set by the owner):** before the first Duggu & Chia episode, refresh the MoneyViel Kids logo (`tools/kids/logo.js`/`logo.html`): keep the name, colours and recognisable shape, add the new lead characters' look; master as SVG plus PNG exports (4096 px, transparent + on white). Show the owner 2–3 options and get his pick before replacing it on the channel avatar, banner, video corner bug, end card, website kids pages and thumbnails. Keep the old logo files in `tools/kids/legacy/`.
+
 ## 1. Weekly line-up (by weekday of the publish date) — owner-approved 2026-11-15, from the 19 Nov 2026 batch on
 Every day gets ONE real text post on moneyviel.com (no standalone quote posts, no game-reel posts: those are thin pages that hurt AdSense). Each post is also the "Money tip of the day" card in the owner's Knowtopia app (it reads the newest moneyviel.com post at 12 AM IST), so the **title prefix is required** — the app shows it as the card's label.
 | Day | Type | Title format (prefix exact) | Short video maker | WP category id |
