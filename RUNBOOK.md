@@ -74,6 +74,21 @@ What went wrong: question, all 3 options and the answer were on ONE slide at the
 - **Search & global reach:** keyword-first titles; website post for every video (search traffic + Knowtopia card); translated titles/descriptions via YouTube's language settings when time allows (main: Hindi; kids: Hindi, Spanish, Portuguese, Arabic, Indonesian — no voice needed).
 - **Weekly numbers report (every Monday run, owner-approved 2026-11-22):** see section 6e item 6.
 
+## 0r. Thumbnails + suspense for EVERY video (owner rule 2026-11-29: "from next batch, for all types of videos")
+Applies to every new video on both channels: main Shorts, main long videos, kids Shorts, Big Adventures, compilations/marathons, product demos. Already-scheduled videos stay untouched.
+**A. Thumbnail made for each video (1280×720 for 16:9, 1080×1920 cover for Shorts):**
+- One clear focal point: the story character's face showing a strong emotion (shock, worry, joy) + the money object of the story (jar, piggy bank, bill, card).
+- 3–4 big words max that open a question without answering it ("Where did it go?", "Oh no, the jar!", "Can YOU beat this?"). High contrast, readable at phone size, nothing in the bottom-right corner (timestamp).
+- Brand logo always (main: moneyviel icon; kids: MoneyViel Kids logo). Original art only, from the cast in `tools/CAST.md` / `tools/kids/SERIES.md`.
+- Honest: the thumbnail shows a real moment/question from the video. No fake prizes, no fake numbers, nothing the video does not deliver (YouTube misleading-thumbnail rule; kids: nothing scary).
+- Make 2 options per long video; GATE 2 reviewer picks the one with the clearest curiosity + readability. Save as `upload/<slug>-thumb.jpg`.
+- **Upload:** long videos → Studio "Thumbnail" → Upload file (channel is phone-verified). Shorts → the first 0.5 s of the Short IS the designed cover frame (same art and words as the thumbnail), and if Studio/YouTube offers a Shorts thumbnail/frame picker, select that cover frame. If an upload is refused, note it in the report — never skip the video.
+**B. Suspense to the end (every script, checked at GATE 1):**
+- Open with the problem or question in the first 2 s; promise the answer ("Stay till the end to see what Duggu did").
+- Hold back the answer/twist until the last 15–20% of the video; add one mini-cliffhanger at about the midpoint ("But then…").
+- End with the reveal + lesson, then a one-line tease of the next episode. No reveal in the title, thumbnail or first half.
+- GATE 2 "fresh eyes" reviewer must also answer: "Would I click this thumbnail? Do I know the ending before the last 20%?" (should be: yes / no).
+
 ## 1. Weekly line-up (by weekday of the publish date) — owner-approved 2026-11-15, from the 19 Nov 2026 batch on
 Every day gets ONE real text post on moneyviel.com (no standalone quote posts, no game-reel posts: those are thin pages that hurt AdSense). Each post is also the "Money tip of the day" card in the owner's Knowtopia app (it reads the newest moneyviel.com post at 12 AM IST), so the **title prefix is required** — the app shows it as the card's label.
 | Day | Type | Title format (prefix exact) | Short video maker | WP category id |
