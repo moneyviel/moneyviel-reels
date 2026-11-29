@@ -10,5 +10,6 @@
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
  "wp_login": "Resolved 2026-11-29 ~11:30 IST: owner logged in to wp-admin and Hostinger.",
- "mv_tldr_backfill": "2026-11-29: added mv_tldr/mv_try/mv_quiz to 2558 and 2270. Skipped 2593 (owner's own product post). Next: 2268, 2266, 2264..."
+ "mv_tldr_backfill": "2026-11-29: added mv_tldr/mv_try/mv_quiz to 2558 and 2270. Skipped 2593 (owner's own product post). Next: 2268, 2266, 2264...",
+ "wp_hpanel_blocked": "2026-11-29 19:40 run: navigating to hpanel.hostinger.com was refused by the browser permission check; skipped Jetpack share-status for 2552/2301, website comment check and mv_tldr backfill (next: 2268, 2266, 2264). Owner alerted."
 }
