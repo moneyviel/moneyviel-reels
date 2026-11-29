@@ -1,10 +1,10 @@
 {
  "kids_ads_note": "2026-11-23: snippets 5+7 active; Ep5 post, /kids/, /wonder-trail/, /kids-money-corner/ have no AdSense or gtag; normal post 2266 has both.",
- "gate4_last": "2026-11-29 10:40 IST: nothing new published since the 28 Nov 19:40 run. wp-admin still logged out; Hostinger hPanel route blocked by the browser permission check again, so comment spam sweep (due), Jetpack share-status and mv_tldr backfill of 2558 skipped.",
+ "gate4_last": "2026-11-29 ~11:30 IST (after owner logged in): no pending comments; Jetpack share-status success (FB/IG/Threads) for 2546-2550 era posts 2548, 2550, 2297, 2299, 2310.",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
- "comments_swept": "2026-11-22",
- "comments_swept_count": 4,
+ "comments_swept": "2026-11-29",
+ "comments_swept_count": 0,
  "kids_ads_checked": "2026-11-23",
  "copies_checked": "2026-11-27",
  "copies_checked_note": "WebSearch (Piggu Sikka, MoneyViel, newest titles) + YouTube search (Piggu Sikka, \"MoneyViel\"): only our own uploads; 'MoneyViel' returns unrelated 'Moneyview' loan videos. No copies found.",
@@ -69,7 +69,7 @@
   {
    "date": "2026-11-29",
    "count": 0,
-   "note": "10:40 run: no unresponded main YouTube comments, no X mentions, no LinkedIn Page comments. Website comments not checked (wp-admin logged out)."
+   "note": "10:40 run: no unresponded main YouTube comments, no X mentions, no LinkedIn Page comments. Website comments not checked (wp-admin logged out). Website: no pending comments (checked after owner login)."
   }
  ],
  "numbers_week": "2026-11-23",
