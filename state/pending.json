@@ -14,7 +14,6 @@
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [
-   "Owner: a broken PRIVATE draft \"Saving for a Goal Quiz\" (processing abandoned, uploaded from an unfinished file) sits in main-channel Studio content; safe to delete (the real 6 Dec Short is 1Gfw8-Wushc).",
    "Related video (Tools Tour) not set on the 7 new Shorts: the upload dialog did not offer the field; set it in each video's Details page when convenient."
   ]
  },
