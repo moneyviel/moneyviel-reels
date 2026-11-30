@@ -1,0 +1,45 @@
+{
+ "format": "guess",
+ "label": "GUIDE",
+ "hook": {
+  "text": "Do festivals empty YOUR wallet?",
+  "emoji": "🪔"
+ },
+ "promise": "Plan it with one simple sum",
+ "scenes": [
+  {
+   "type": "guess",
+   "q": "Festival costs ₹18,000. Start 12 months ahead. Per month?",
+   "options": [
+    "₹1,000",
+    "₹1,500",
+    "₹3,000"
+   ],
+   "answer": 1,
+   "value": 1500,
+   "prefix": "₹",
+   "why": "₹18,000 ÷ 12 = ₹1,500 a month."
+  },
+  {
+   "type": "guess",
+   "q": "Start only 6 months before. Per month?",
+   "options": [
+    "₹1,500",
+    "₹3,000",
+    "₹6,000"
+   ],
+   "answer": 1,
+   "value": 3000,
+   "prefix": "₹",
+   "why": "₹18,000 ÷ 6 = ₹3,000. Start early, save less."
+  }
+ ],
+ "end": {
+  "lines": [
+   "2/2? You're ready 💪",
+   "1/2? Almost there",
+   "0/2? Save this and try again"
+  ],
+  "cta": "Comment your festival 👇"
+ }
+}

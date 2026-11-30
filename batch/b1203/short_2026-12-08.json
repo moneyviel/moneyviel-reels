@@ -1,0 +1,52 @@
+{
+ "format": "chat",
+ "label": "STORY",
+ "hook": {
+  "text": "First paycheck! Where does YOUR money go?",
+  "emoji": "💸"
+ },
+ "promise": "Make the smart first move",
+ "scenes": [
+  {
+   "type": "chat",
+   "bubbles": [
+    {
+     "from": "them",
+     "t": "Payday! ₹20,000 arrived ✅"
+    },
+    {
+     "from": "them",
+     "t": "Party Saturday! ₹2,500 each 🎉"
+    },
+    {
+     "from": "them",
+     "t": "Phone sale ends tonight! ⏰"
+    }
+   ],
+   "q": "What should Ronnie do first?",
+   "options": [
+    {
+     "t": "Spend, save what is left",
+     "e": "🛍️"
+    },
+    {
+     "t": "Save ₹2,000 first",
+     "e": "🐷"
+    },
+    {
+     "t": "Skip all fun",
+     "e": "🙅"
+    }
+   ],
+   "answer": 1,
+   "why": "Pay yourself first. Fun is fine when it is planned."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Got it right? You're ready 💪",
+   "Missed it? Save this for payday"
+  ],
+  "cta": "Comment A, B or C 👇"
+ }
+}

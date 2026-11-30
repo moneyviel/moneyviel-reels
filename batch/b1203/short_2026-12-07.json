@@ -1,0 +1,61 @@
+{
+ "format": "thisorthat",
+ "label": "MYTH OR FACT",
+ "hook": {
+  "text": "Does 50% off save YOU more?",
+  "emoji": "🏷️"
+ },
+ "promise": "Pick the real saving",
+ "scenes": [
+  {
+   "type": "thisorthat",
+   "q": "Which deal saves YOU more money?",
+   "a": {
+    "e": "🛍️",
+    "title": "Jacket: 50% off",
+    "lines": [
+     "₹4,000 · you didn't need it"
+    ],
+    "result": "₹2,000 spent"
+   },
+   "b": {
+    "e": "👟",
+    "title": "Shoes: 20% off",
+    "lines": [
+     "₹1,500 · child needs them"
+    ],
+    "result": "₹300 saved"
+   },
+   "answer": "b",
+   "why": "A discount saves only on what you needed anyway."
+  },
+  {
+   "type": "question",
+   "q": "Sale timer: 10 minutes left! Best move?",
+   "options": [
+    {
+     "t": "Buy fast",
+     "e": "⏰"
+    },
+    {
+     "t": "Check your list first",
+     "e": "📝"
+    },
+    {
+     "t": "Add more to cart",
+     "e": "🛒"
+    }
+   ],
+   "answer": 1,
+   "why": "Timers rush you. Your list protects your money."
+  }
+ ],
+ "end": {
+  "lines": [
+   "2/2? You shop smart 💪",
+   "1/2? Almost there",
+   "0/2? Save this for the next sale"
+  ],
+  "cta": "Comment your score 👇"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "format": "spot",
+ "label": "WEEKEND CHALLENGE",
+ "hook": {
+  "text": "Is YOUR bank statement hiding a leak?",
+  "emoji": "🔍"
+ },
+ "promise": "Find it in 10 seconds",
+ "scenes": [
+  {
+   "type": "spot",
+   "title": "Last month",
+   "q": "Which line is money wasted?",
+   "lines": [
+    {
+     "t": "Rent",
+     "v": "₹8,000"
+    },
+    {
+     "t": "Groceries",
+     "v": "₹4,500"
+    },
+    {
+     "t": "Unused app plan",
+     "v": "₹299"
+    },
+    {
+     "t": "Electricity",
+     "v": "₹1,200"
+    }
+   ],
+   "answer": 2,
+   "why": "Not used, still paid: ₹3,588 a year."
+  },
+  {
+   "type": "question",
+   "q": "3 forgotten plans: ₹199, ₹149, ₹299. Yearly cost?",
+   "options": [
+    {
+     "t": "₹647",
+     "e": "🙂"
+    },
+    {
+     "t": "₹3,882",
+     "e": "😬"
+    },
+    {
+     "t": "₹7,764",
+     "e": "😱"
+    }
+   ],
+   "answer": 2,
+   "why": "₹647 a month × 12 = ₹7,764 a year."
+  }
+ ],
+ "end": {
+  "lines": [
+   "2/2? You're ready 💪",
+   "1/2? Almost there",
+   "0/2? Save this and try again"
+  ],
+  "cta": "Do the 10-minute check 👇"
+ }
+}

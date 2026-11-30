@@ -1,0 +1,45 @@
+{
+ "format": "guess",
+ "label": "MONEY WORD",
+ "hook": {
+  "text": "Does a yearly bill shock YOU?",
+  "emoji": "😱"
+ },
+ "promise": "Learn the trick in 40 seconds",
+ "scenes": [
+  {
+   "type": "guess",
+   "q": "Yearly bills: ₹24,000. Save how much a month?",
+   "options": [
+    "₹1,000",
+    "₹2,000",
+    "₹4,000"
+   ],
+   "answer": 1,
+   "value": 2000,
+   "prefix": "₹",
+   "why": "₹24,000 ÷ 12 = ₹2,000. That is a sinking fund."
+  },
+  {
+   "type": "guess",
+   "q": "Festival in 6 months costs ₹9,000. Save per month?",
+   "options": [
+    "₹900",
+    "₹1,500",
+    "₹3,000"
+   ],
+   "answer": 1,
+   "value": 1500,
+   "prefix": "₹",
+   "why": "₹9,000 ÷ 6 = ₹1,500. No shock month."
+  }
+ ],
+ "end": {
+  "lines": [
+   "2/2? You're ready 💪",
+   "1/2? Almost there",
+   "0/2? Save this and try again"
+  ],
+  "cta": "Comment your score 👇"
+ }
+}

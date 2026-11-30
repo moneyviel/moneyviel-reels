@@ -1,6 +1,8 @@
 // make_short2.js — "Can YOU?" interactive Shorts engine (RUNBOOK section 0m). 1080x1920, silent webm + events.json.
 // usage: node make_short2.js spec.json outdir            -> records video (prints {"src":...,"total":...})
 //        node make_short2.js spec.json outdir --snap      -> no video; saves PNG frames at key moments to outdir/snap_*.png
+//        node make_short2.js spec.json outdir --frames [fps] [scale]  -> RUNBOOK 0s: frame-stepped virtual-time render, PNG frames outdir/f%05d.png
+//            (default 60 fps, scale 2 = 2160x3840), then: node make_short2.js ... prints {frames,fps}; encode with tools/encode_frames.sh
 // spec = item.short from batch items.json (format, label, hook{text,emoji}, promise, scenes[], end{lines[],cta})
 // scene types: question, spot, guess, thisorthat, chat, rate. All numbers come precomputed in the spec.
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
@@ -11,7 +13,8 @@ const readT=s=>words(s)/2.5+1.5;
 const logo='data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'longform/logo_light.png')).toString('base64');
 const L='ABCD';
 const scored=spec.scenes.filter(s=>s.type!=='rate').length;
-const html=`<!doctype html><meta charset=utf-8><style>
+const VSHIM=process.argv.includes('--frames')?'<script>\n(function(){window.__V=0;const q=[];window.requestAnimationFrame=function(cb){q.push(cb);return q.length};\nconst pn=performance.now.bind(performance);window.__VT=false;performance.now=function(){return window.__VT?window.__V*1000:pn()};\nconst born=new WeakMap();\nwindow.__tick=function(dt){window.__V+=dt;const cbs=q.splice(0,q.length);cbs.forEach(cb=>{try{cb(window.__V*1000)}catch(e){}});\n document.getAnimations().forEach(a=>{if(!born.has(a))born.set(a,window.__V);try{a.pause();a.currentTime=(window.__V-born.get(a))*1000}catch(e){}})};\nwindow.__flush=function(){for(let i=0;i<3;i++){const cbs=q.splice(0,q.length);cbs.forEach(cb=>{try{cb(window.__V*1000)}catch(e){}})}};\n})();\n</script>':'';
+const html=`<!doctype html><meta charset=utf-8>${VSHIM}<style>
 @font-face{font-family:P;src:url(file://${__dirname}/longform/Poppins-Bold.ttf);font-weight:700}
 @font-face{font-family:P;src:url(file://${__dirname}/longform/Poppins-Medium.ttf);font-weight:500}
 html{zoom:2}html,body{margin:0;width:540px;height:960px;overflow:hidden;font-family:P,"Noto Color Emoji",sans-serif;font-weight:700;color:#fff}
@@ -108,7 +111,22 @@ spec.end.lines.forEach((l,i)=>step(`add('<div class="mid" style="margin-bottom:1
 step(`add('<div class="badge" style="font-size:22px;padding:8px 18px;margin-top:10px">'+${E(esc(spec.end.cta))}+'</div>')`,3.2,null,'end');
 step(`clear();add('<span class="badge">'+${E(esc(spec.label))}+'</span>');add('<div class="emo">'+${E(spec.hook.emoji||'🤔')}+'</div>');add('<div class="big">'+${E(esc(spec.hook.text))}+'</div>')`,0.9,null);
 const total=T.reduce((a,b)=>a+b.dur,0);
-(async()=>{fs.rmSync(outDir,{recursive:true,force:true});fs.mkdirSync(outDir,{recursive:true});
+const FRAMES=process.argv.includes('--frames');
+if(FRAMES){(async()=>{const ai=process.argv.indexOf('--frames');const fps=+(process.argv[ai+1]||60),scale=+(process.argv[ai+2]||2);
+ fs.rmSync(outDir,{recursive:true,force:true});fs.mkdirSync(outDir,{recursive:true});const pg=path.join(outDir,'page.html');fs.writeFileSync(pg,html);
+ const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920},deviceScaleFactor:scale});
+ await p.goto('file://'+pg);await p.evaluate(()=>document.fonts.ready);await p.evaluate(()=>{window.__VT=true});
+ let V=0,fi=0;const marks=[];const dt=1/fps;
+ for(let k=0;k<T.length;k++){const s=T[k];if(s.sfx)marks.push([+(V+0.4).toFixed(3),s.sfx]);
+  await p.evaluate(s.js);
+  // cover frame rule (RUNBOOK 0r): the very first step is shown fully drawn from frame 0
+  if(k===0)await p.evaluate(()=>{window.__flush();document.querySelectorAll('.fx').forEach(e=>{e.classList.add('in')});document.getAnimations().forEach(a=>{try{a.finish()}catch(e){}})});
+  const n=Math.round((V+s.dur)*fps)-Math.round(V*fps);
+  for(let i=0;i<n;i++){await p.evaluate(d=>window.__tick(d),dt);await p.screenshot({path:path.join(outDir,`f${String(fi++).padStart(5,'0')}.png`)});}
+  V+=s.dur;}
+ await b.close();fs.writeFileSync(outDir+'/events.json',JSON.stringify({ev:marks,outro:V-3.5}));
+ console.log(JSON.stringify({frames:fi,fps,total:V}));})();}
+else (async()=>{fs.rmSync(outDir,{recursive:true,force:true});fs.mkdirSync(outDir,{recursive:true});
  const pg=path.join(outDir,'page.html');fs.writeFileSync(pg,html);
  const b=await chromium.launch();
  const ctx=await b.newContext(SNAP?{viewport:{width:1080,height:1920}}:{viewport:{width:1080,height:1920},recordVideo:{dir:outDir,size:{width:1080,height:1920}}});

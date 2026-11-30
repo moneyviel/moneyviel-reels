@@ -2,7 +2,7 @@
 // Load AFTER engine.html (uses say, timer, MVK, kidsLogo). Usage in an episode file:
 //   KIT({no, title, bg?, beats:[...]})
 // Beats (durations in seconds; defaults shown):
-//   {k:'hook', text, dur:4}
+//   {k:'hook', text, dur:4, cover?}   cover:true = text already on screen at 0 s (Short cover frame, RUNBOOK 0r)
 //   {k:'say', who:'piggu'|'sikka', text, dur:4.5, prop?, mp?, ms?}            mp/ms = moods of Piggu/Sikka
 //   {k:'show', text, sub?, prop?, dur:4}                                       narrator card (no speaker)
 //   {k:'guess', q, think:6, ans:{kind:'stacks', n, step, label?}|{kind:'text', text}, answer, hold:5}
@@ -38,7 +38,7 @@
       s += stack(x, y, 1.05, step) + `<div class="abs" style="left:${x - 10}px;width:146px;top:${y + 160}px;text-align:center;font-size:44px;font-weight:700;color:#3b1f8f">${(d + 1) * step}</div>` + (label ? `<div class="abs" style="left:${x - 10}px;width:146px;top:${y + 215}px;text-align:center;font-size:30px;font-weight:600;color:#6b5a8a">${label} ${d + 1}</div>` : ''); }
     return s; };
   const BEAT = {
-    hook: (b) => ({ dur: b.dur || 4, sfx: [[0.2, 'level']], draw: (ts) => big(b.text, 330, 100, ts, 0.1) + prop(b.prop, ts, 'center') + P('wow', PG.x, PG.y + bob(ts), PG.s) + K('happy', SK.x, SK.y + bob(ts + .5), SK.s) }),
+    hook: (b) => ({ dur: b.dur || 4, sfx: [[0.2, 'level']], draw: (ts) => big(b.text, 330, 100, ts, b.cover ? -1 : 0.1) + prop(b.prop, ts, 'center') + P('wow', PG.x, PG.y + bob(ts), PG.s) + K('happy', SK.x, SK.y + bob(ts + .5), SK.s) }),
     say: (b) => ({ dur: b.dur || 4.5, sfx: [[0.3, 'slide']], draw: (ts) => prop(b.prop, ts) + chars(b.mp, b.ms, ts, b.who) + say(b.who, b.text, ts, 0.3, BUB[b.who]) }),
     show: (b) => ({ dur: b.dur || 4, sfx: [[0.2, 'slide']], draw: (ts) => panel(330, b.sub ? 520 : 380) + big(b.text, 380, 92, ts, 0) + (b.sub ? big(b.sub, 640, 64, ts, 0.6, '#e0408f') : '') + prop(b.prop, ts, 'show') + chars(b.mp, b.ms, ts, null) }),
     guess: (b) => { const th = b.think || 6, hold = b.hold || 5, A = 1.5 + th; const sf = [[0.1, 'slide']]; for (let i = 0; i < th; i++) sf.push([1.5 + i, 'slide']); sf.push([A, 'good']); sf.push([A + (b.ans.kind === 'stacks' ? b.ans.n * 0.35 + 0.3 : 0.5), 'level']);

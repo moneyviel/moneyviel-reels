@@ -1,0 +1,31 @@
+{
+ "format": "rate",
+ "label": "FAMILY MONEY",
+ "hook": {
+  "text": "Is money a calm talk in YOUR home?",
+  "emoji": "🎨"
+ },
+ "promise": "Rate your family in 20 seconds",
+ "scenes": [
+  {
+   "type": "rate",
+   "items": [
+    "My kids know what things cost",
+    "We talk about money calmly",
+    "Kids save for their own wishes",
+    "We explain 'not now', not just 'no'"
+   ],
+   "meaning": [
+    "4 yeses? Great family habit 💪",
+    "2–3? Almost there",
+    "0–1? Try the wish list game"
+   ]
+  }
+ ],
+ "end": {
+  "lines": [
+   "3 wishes. Price tags. Pick one. Plan it. 🎨"
+  ],
+  "cta": "Comment your yeses 👇"
+ }
+}

@@ -1,0 +1,955 @@
+[
+ {
+  "date": "2026-12-03",
+  "weekday": "Thursday",
+  "category": 38,
+  "kind": "word",
+  "title": "Money Word: Sinking Fund explained",
+  "slug": "money-word-sinking-fund",
+  "excerpt": "A sinking fund is money you set aside each month for a cost you know is coming, so a big yearly bill never becomes a shock.",
+  "content_html": "<p>A <strong>sinking fund</strong> is money you put aside a little at a time for a cost you already know is coming. Instead of paying a big bill out of one month's pay, you spread it over many months.</p>\n<p>Think of yearly bills like festival gifts, a vehicle insurance renewal or school books. They are not surprises. We know they will come. A sinking fund simply gets ready for them early, so the month they arrive feels like any other month.</p>\n<h2>A simple ₹ example</h2>\n<p>Asha writes down three costs her family pays once a year:</p>\n<ul>\n<li>Festival gifts and sweets: ₹12,000</li>\n<li>Scooter insurance renewal: ₹6,000</li>\n<li>School books and uniforms: ₹6,000</li>\n</ul>\n<p>Together that is <strong>₹24,000 a year</strong>. If she waits, one month will suddenly need ₹12,000 for gifts alone. But ₹24,000 ÷ 12 = <strong>₹2,000 a month</strong>. So every salary day she moves ₹2,000 into a separate \"yearly bills\" pot. When a bill arrives, the money is already there.</p>\n<p>Same total, very different feeling. One way brings a stressful month and maybe a loan. The other way brings a calm month and no borrowing.</p>\n<p>The name comes from an old business idea: a company would \"sink\" a little money every year into a fund to repay a big debt later. For a family, it works the same way, just smaller and simpler. A few separate pots, each with a name, each filling up slowly.</p>\n<h2>A common mix-up</h2>\n<p>Many people mix up a sinking fund with an <strong>emergency fund</strong>. They are cousins, but not twins.</p>\n<ul>\n<li><strong>Emergency fund:</strong> for things you cannot predict, like a job loss or a hospital visit.</li>\n<li><strong>Sinking fund:</strong> for things you <em>can</em> predict, like a renewal date, a festival or a school term.</li>\n</ul>\n<p>If you pay planned bills from your emergency fund, it slowly empties, and then it is not there when a real emergency comes. Keeping the two separate protects both.</p>\n<h2>Where you'll see it</h2>\n<ul>\n<li>In family budgets, as a line called \"yearly bills\" or \"planned costs\".</li>\n<li>In business accounts, where companies set money aside to repay a big loan or replace old machines.</li>\n<li>In festival and wedding planning, where people save month by month for one big date.</li>\n</ul>\n<h2>How to start one this week</h2>\n<ol>\n<li>List every cost you pay once or twice a year.</li>\n<li>Add them up and divide by 12.</li>\n<li>Move that amount on salary day into a separate account or a jar you do not touch for daily spending.</li>\n</ol>\n<p>Learn more simple money words with <a href=\"https://moneyviel.com/money-words/\">MoneyViel Money Words</a>, and plan your next big celebration with the <a href=\"https://moneyviel.com/money-tools/festival-budget-planner/\">Festival Budget Planner</a>.</p>",
+  "small_step": "Write down every bill you pay once or twice a year. Add them up, divide by 12, and on your next salary day move that amount into a separate \"yearly bills\" pot.",
+  "jetpack_message": "Does a big yearly bill catch YOU off guard? 😱\n\nA sinking fund fixes that. Asha's yearly bills add up to ₹24,000. Divided by 12, that's just ₹2,000 a month, saved in advance.\n\nWhich yearly bill will you plan for first? 👇\n\n#MoneyViel #PersonalFinance #SinkingFund #MoneyWords",
+  "x_caption": "Does a yearly bill catch YOU off guard? A sinking fund saves for it in advance. ₹24,000 of yearly bills = just ₹2,000 a month. Same total, no shock month. Which bill will you plan for first? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Most \"surprise\" expenses are not surprises at all. They come every year.",
+  "linkedin_bullets": [
+   "A sinking fund saves a little each month for a cost you know is coming.",
+   "₹24,000 of yearly bills becomes ₹2,000 a month.",
+   "Keep it separate from your emergency fund, which is for the unexpected."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Budgeting",
+  "yt_title": "Sinking Fund Explained: Can YOU Guess the Monthly Amount? #MoneyViel #shorts",
+  "yt_desc_hook": "A sinking fund turns a big yearly bill into a small monthly one. Guess the numbers before the timer ends!",
+  "tool_name": "Festival Budget Planner",
+  "tool_path": "moneyviel.com/money-tools/festival-budget-planner",
+  "yt_hashtags": "#SinkingFund #MoneyWords #Budgeting",
+  "yt_tags": "sinking fund, what is a sinking fund, sinking fund explained, yearly expenses, annual bills, budgeting, money words, emergency fund vs sinking fund",
+  "featured": {
+   "title": "What Is a Sinking Fund?",
+   "emoji": "🪣",
+   "badge": "MONEY WORD",
+   "lines": "What Is a|Sinking Fund?"
+  },
+  "pinned_question": "Which yearly bill surprises you most: insurance, festivals or school fees? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "guess",
+   "label": "MONEY WORD",
+   "hook": {
+    "text": "Does a yearly bill shock YOU?",
+    "emoji": "😱"
+   },
+   "promise": "Learn the trick in 40 seconds",
+   "scenes": [
+    {
+     "type": "guess",
+     "q": "Yearly bills: ₹24,000. Save how much a month?",
+     "options": [
+      "₹1,000",
+      "₹2,000",
+      "₹4,000"
+     ],
+     "answer": 1,
+     "value": 2000,
+     "prefix": "₹",
+     "why": "₹24,000 ÷ 12 = ₹2,000. That is a sinking fund."
+    },
+    {
+     "type": "guess",
+     "q": "Festival in 6 months costs ₹9,000. Save per month?",
+     "options": [
+      "₹900",
+      "₹1,500",
+      "₹3,000"
+     ],
+     "answer": 1,
+     "value": 1500,
+     "prefix": "₹",
+     "why": "₹9,000 ÷ 6 = ₹1,500. No shock month."
+    }
+   ],
+   "end": {
+    "lines": [
+     "2/2? You're ready 💪",
+     "1/2? Almost there",
+     "0/2? Save this and try again"
+    ],
+    "cta": "Comment your score 👇"
+   }
+  },
+  "mv_tldr": [
+   "A sinking fund saves monthly for a cost you know is coming.",
+   "₹24,000 of yearly bills = ₹2,000 a month.",
+   "Emergency fund = unexpected. Sinking fund = expected.",
+   "Keep it in a separate pot you do not spend from."
+  ],
+  "mv_try": "List your once-a-year bills, add them up and divide by 12. Move that amount into a separate pot on your next salary day.",
+  "mv_quiz": [
+   {
+    "q": "Yearly bills add up to ₹24,000. How much should go into the sinking fund each month?",
+    "o": [
+     "₹1,000",
+     "₹2,000",
+     "₹4,000"
+    ],
+    "a": 1,
+    "why": "₹24,000 ÷ 12 = ₹2,000."
+   },
+   {
+    "q": "Which cost is a sinking fund best for?",
+    "o": [
+     "A sudden job loss",
+     "A yearly insurance renewal",
+     "A surprise hospital visit"
+    ],
+    "a": 1,
+    "why": "Sinking funds are for costs you know are coming; emergencies are for the unexpected."
+   }
+  ],
+  "quora_title": "Does a big yearly bill always catch YOU off guard?",
+  "quora_lines": [
+   "Most \"surprise\" bills are not surprises. Festival gifts, insurance renewals and school books come every year.",
+   "A sinking fund spreads them out. Example: ₹24,000 of yearly bills ÷ 12 = ₹2,000 a month, saved in advance.",
+   "Keep it separate from your emergency fund. Emergency = unexpected. Sinking fund = expected.",
+   "Start today: list your yearly bills, add them up, divide by 12."
+  ],
+  "checks": [
+   {
+    "claim": "Yearly known costs",
+    "computed": "₹12,000 + ₹6,000 + ₹6,000 = ₹24,000"
+   },
+   {
+    "claim": "Monthly sinking fund",
+    "computed": "₹24,000 ÷ 12 = ₹2,000"
+   },
+   {
+    "claim": "Short Q2",
+    "computed": "₹9,000 ÷ 6 = ₹1,500"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "weekday": "Friday",
+  "category": 66,
+  "kind": "challenge",
+  "title": "Weekend Challenge: The 10-Minute Bank Statement Check",
+  "slug": "weekend-challenge-10-minute-bank-statement-check",
+  "excerpt": "This weekend, spend 10 minutes reading last month's bank statement. Small forgotten charges can quietly cost ₹7,764 a year.",
+  "content_html": "<p>This weekend's challenge takes just 10 minutes: <strong>open last month's bank statement and read every line.</strong> Not a quick glance, every line.</p>\n<p>Most of us never do this. We check the balance and move on. But small, repeating charges hide in statements, and they quietly take money every month until someone notices. This weekend, that someone is you.</p>\n<h2>Why it matters</h2>\n<p>Say you find three small charges you had forgotten: ₹199, ₹149 and ₹299 a month. Together that is ₹647 a month. It does not sound like much. But ₹647 × 12 = <strong>₹7,764 a year</strong>, for things you may not even use.</p>\n<p>Even one unused ₹299 plan costs ₹3,588 a year. That could be a month's groceries for some families, or a good start to an emergency fund.</p>\n<h2>How to do it, step by step</h2>\n<ol>\n<li><strong>Get the statement.</strong> Download last month's statement from your bank or open the passbook. Take a pen and paper, or a notes app.</li>\n<li><strong>Mark the big ones.</strong> Rent, groceries, electricity, school fees. You know these. Tick them and move on.</li>\n<li><strong>Circle the small repeating ones.</strong> Look for the same amount appearing every month: app plans, memberships, auto-debits, small \"service\" charges.</li>\n<li><strong>Ask one question per circle.</strong> \"Did I use this last month?\" If the answer is no, write it on a \"cancel or lower\" list.</li>\n<li><strong>Check for anything you don't recognise.</strong> If a charge looks strange, call your bank using the number printed on your card or passbook, never a number from a message.</li>\n</ol>\n<h2>How to note the result</h2>\n<p>At the end, write two numbers: how many charges you circled, and how much they add up to in a month. Multiply that by 12. That is the yearly amount you can now decide about, calmly.</p>\n<p>Then cancel just one thing you do not use. One is enough for this weekend. Next month, do the 10-minute check again. It gets faster every time.</p>\n<h2>Make it a habit</h2>\n<p>Put a monthly reminder on your phone: \"10-minute statement check\". Pair it with salary day so it feels like part of the routine. Last month, we listed every subscription in <a href=\"https://moneyviel.com/learn/smart-money-habits/weekend-challenge-list-every-subscription/\">our subscription challenge</a>; this check catches the rest. If you want to turn what you save into a goal, try the <a href=\"https://moneyviel.com/money-tools/52-week-challenge/\">52-Week Challenge</a>.</p>",
+  "small_step": "Open last month's bank statement, circle every small repeating charge, and cancel one you did not use. Write down what it would have cost you in a year.",
+  "jetpack_message": "When did YOU last read your bank statement line by line? 🔍\n\nThree forgotten charges of ₹199, ₹149 and ₹299 = ₹7,764 a year.\n\nThis weekend: 10 minutes, one pen, every line. Cancel one thing you don't use.\n\nWho's in? 👇\n\n#MoneyViel #PersonalFinance #WeekendChallenge #Budgeting",
+  "x_caption": "When did YOU last read your bank statement line by line? Three forgotten charges (₹199, ₹149, ₹299) = ₹7,764 a year. This weekend: 10 minutes, every line. Who's in? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Ten minutes with last month's bank statement can find money you forgot you were spending.",
+  "linkedin_bullets": [
+   "Read every line, not just the balance.",
+   "Three small charges (₹647 a month) = ₹7,764 a year.",
+   "Cancel one unused charge this weekend and repeat monthly."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Budgeting",
+  "yt_title": "Bank Statement Check: Spot the Charge Costing YOU Money #MoneyViel #shorts",
+  "yt_desc_hook": "One line on this statement is quietly costing you ₹3,588 a year. Can you spot it before the timer ends?",
+  "tool_name": "52-Week Challenge",
+  "tool_path": "moneyviel.com/money-tools/52-week-challenge",
+  "yt_hashtags": "#BankStatement #WeekendChallenge #SavingMoney",
+  "yt_tags": "bank statement check, how to read bank statement, hidden charges, forgotten subscriptions, auto debit, saving money, weekend money challenge, budgeting tips",
+  "featured": {
+   "title": "10-Minute Statement Check",
+   "emoji": "🔍",
+   "badge": "WEEKEND CHALLENGE",
+   "lines": "The 10-Minute|Statement Check"
+  },
+  "pinned_question": "How many forgotten charges did you find: 0, 1, 2 or 3+? 👇",
+  "theme": "everyday money fixes",
+  "short": {
+   "format": "spot",
+   "label": "WEEKEND CHALLENGE",
+   "hook": {
+    "text": "Is YOUR bank statement hiding a leak?",
+    "emoji": "🔍"
+   },
+   "promise": "Find it in 10 seconds",
+   "scenes": [
+    {
+     "type": "spot",
+     "title": "Last month",
+     "q": "Which line is money wasted?",
+     "lines": [
+      {
+       "t": "Rent",
+       "v": "₹8,000"
+      },
+      {
+       "t": "Groceries",
+       "v": "₹4,500"
+      },
+      {
+       "t": "Unused app plan",
+       "v": "₹299"
+      },
+      {
+       "t": "Electricity",
+       "v": "₹1,200"
+      }
+     ],
+     "answer": 2,
+     "why": "Not used, still paid: ₹3,588 a year."
+    },
+    {
+     "type": "question",
+     "q": "3 forgotten plans: ₹199, ₹149, ₹299. Yearly cost?",
+     "options": [
+      {
+       "t": "₹647",
+       "e": "🙂"
+      },
+      {
+       "t": "₹3,882",
+       "e": "😬"
+      },
+      {
+       "t": "₹7,764",
+       "e": "😱"
+      }
+     ],
+     "answer": 2,
+     "why": "₹647 a month × 12 = ₹7,764 a year."
+    }
+   ],
+   "end": {
+    "lines": [
+     "2/2? You're ready 💪",
+     "1/2? Almost there",
+     "0/2? Save this and try again"
+    ],
+    "cta": "Do the 10-minute check 👇"
+   }
+  },
+  "mv_tldr": [
+   "Read every line of last month's statement, not just the balance.",
+   "Three small charges of ₹647 a month = ₹7,764 a year.",
+   "Circle repeating charges and ask: did I use this?",
+   "Cancel one unused charge this weekend."
+  ],
+  "mv_try": "Open last month's statement, circle every small repeating charge, and cancel one you did not use.",
+  "mv_quiz": [
+   {
+    "q": "Three charges of ₹199, ₹149 and ₹299 a month. What do they cost in a year?",
+    "o": [
+     "₹647",
+     "₹3,882",
+     "₹7,764"
+    ],
+    "a": 2,
+    "why": "₹647 × 12 = ₹7,764."
+   },
+   {
+    "q": "You see a charge you don't recognise. What is the safe first step?",
+    "o": [
+     "Call the number in a text message",
+     "Call your bank on the number on your card or passbook",
+     "Ignore it"
+    ],
+    "a": 1,
+    "why": "Always use the bank's official number, never one from a message."
+   }
+  ],
+  "quora_title": "When did YOU last read your bank statement line by line?",
+  "quora_lines": [
+   "Most of us only check the balance. Small repeating charges hide in the lines we skip.",
+   "Example: three forgotten charges of ₹199, ₹149 and ₹299 a month = ₹7,764 a year.",
+   "Try the 10-minute check: tick the big bills, circle the small repeating ones, and ask \"did I use this?\"",
+   "Cancel just one this weekend. Repeat every salary day."
+  ],
+  "checks": [
+   {
+    "claim": "Three forgotten plans per month",
+    "computed": "₹199 + ₹149 + ₹299 = ₹647"
+   },
+   {
+    "claim": "Per year",
+    "computed": "₹647 × 12 = ₹7,764"
+   },
+   {
+    "claim": "One unused ₹299 plan per year",
+    "computed": "₹299 × 12 = ₹3,588"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "weekday": "Saturday",
+  "category": 66,
+  "kind": "family",
+  "title": "Family Money: Grandma Rosa's Wish List Talk",
+  "slug": "family-money-grandma-rosa-wish-list-talk",
+  "excerpt": "A 15-minute family game: each child writes 3 wishes with price tags, picks one, and plans how to save for it. Calm, fun and real.",
+  "content_html": "<p>Here is a 15-minute money talk you can have with your children this weekend: <strong>the wish list with price tags.</strong> Each child writes three things they wish for, finds out roughly what each costs, picks ONE, and makes a small saving plan for it.</p>\n<p>It turns \"Can I have it?\" into \"How can I get it?\" Children learn that things have prices, that choosing is part of life, and that waiting and saving work.</p>\n<h2>How Grandma Rosa did it</h2>\n<p>Mr. Hoot likes to tell this one. When the children were growing up, Grandma Rosa Viel kept a notebook on the kitchen shelf. Every month, each child could write three wishes in it. Rosa never said \"no\" straight away. She said, \"Let's put a price tag on it.\"</p>\n<p>One month, little Nia wished for a paint set. They found it cost about ₹1,200. Rosa asked, \"If you save ₹100 a week from your pocket money and small jobs, how many weeks is that?\" Nia worked it out: ₹1,200 ÷ ₹100 = <strong>12 weeks</strong>. She drew 12 boxes on a page and coloured one every Sunday.</p>\n<p>By week 6 she had changed her mind about one of her other wishes. By week 12, she bought the paints herself, and took better care of them than any gift she had ever been given.</p>\n<h2>The 15-minute game, step by step</h2>\n<ol>\n<li><strong>Write three wishes.</strong> Each child writes or draws three things they want.</li>\n<li><strong>Add price tags.</strong> Look up or guess the price together. Round it to an easy number.</li>\n<li><strong>Pick one.</strong> Only one wish goes forward this month. Talk about why.</li>\n<li><strong>Make the plan.</strong> How much can they save each week? Divide the price by that number to get the weeks.</li>\n<li><strong>Draw the boxes.</strong> One box per week. Colour one each time they save.</li>\n</ol>\n<h2>Tips by age</h2>\n<ul>\n<li><strong>Ages 5–8:</strong> use pictures and small, round prices. Count coins into a jar together. Keep the goal short, 2–4 weeks.</li>\n<li><strong>Ages 9–12:</strong> let them do the division. Talk about \"wants that change\": is it still a wish after two weeks?</li>\n<li><strong>Ages 13+:</strong> let them compare prices in two places, and add a small earning idea, like a household job, to reach the goal faster.</li>\n</ul>\n<h2>What to avoid</h2>\n<p>Never laugh at a wish, and never compare one child's wish with another's. If a wish is too big for now, keep it on the list for later. The point is not to say no. The point is to show how a yes is built.</p>\n<p>Play more money games with your children on <a href=\"https://moneyviel.com/kids/\">Pip's Money Club</a>, and set a family goal with the <a href=\"https://moneyviel.com/money-tools/goal-planner/\">Goal Planner</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "Tonight, ask each child for three wishes with price tags. Pick one together, divide the price by what they can save each week, and draw that many boxes to colour in.",
+  "jetpack_message": "Does YOUR child ask \"Can I have it?\" every week? 🎨\n\nTry Grandma Rosa's wish list: 3 wishes, real price tags, pick ONE, make a plan.\n\nNia's ₹1,200 paint set ÷ ₹100 a week = 12 weeks. She bought it herself!\n\nSave this for the weekend 💾\n\n#MoneyViel #PersonalFinance #KidsAndMoney #FamilyMoney",
+  "x_caption": "Does YOUR child ask \"Can I have it?\" every week? Try a wish list: 3 wishes, real price tags, pick one, plan it. ₹1,200 ÷ ₹100 a week = 12 weeks. Save this for the weekend. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "\"Can I have it?\" can become \"How can I get it?\" with one notebook.",
+  "linkedin_bullets": [
+   "Each child writes 3 wishes and adds real price tags.",
+   "Pick ONE wish and divide its price by weekly savings.",
+   "Colour a box each week; the child learns that waiting works."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Parenting",
+  "yt_title": "Teach Kids About Money: Rate YOUR Family Money Habits #MoneyViel #shorts",
+  "yt_desc_hook": "Is money a calm topic at home? Count your yeses, then try Grandma Rosa's wish list game.",
+  "tool_name": "Goal Planner",
+  "tool_path": "moneyviel.com/money-tools/goal-planner",
+  "yt_hashtags": "#KidsAndMoney #FamilyMoney #Parenting",
+  "yt_tags": "teach kids about money, money for kids, pocket money, saving for kids, family money talk, wish list game, parenting money tips, financial literacy for kids",
+  "featured": {
+   "title": "Grandma Rosa's Wish List",
+   "emoji": "🎨",
+   "badge": "FAMILY MONEY",
+   "lines": "Grandma Rosa's|Wish List Talk"
+  },
+  "pinned_question": "What is on your child's wish list right now? 👇",
+  "theme": "family money tools",
+  "short": {
+   "format": "rate",
+   "label": "FAMILY MONEY",
+   "hook": {
+    "text": "Is money a calm talk in YOUR home?",
+    "emoji": "🎨"
+   },
+   "promise": "Rate your family in 20 seconds",
+   "scenes": [
+    {
+     "type": "rate",
+     "items": [
+      "My kids know what things cost",
+      "We talk about money calmly",
+      "Kids save for their own wishes",
+      "We explain 'not now', not just 'no'"
+     ],
+     "meaning": [
+      "4 yeses? Great family habit 💪",
+      "2–3? Almost there",
+      "0–1? Try the wish list game"
+     ]
+    }
+   ],
+   "end": {
+    "lines": [
+     "3 wishes. Price tags. Pick one. Plan it. 🎨"
+    ],
+    "cta": "Comment your yeses 👇"
+   }
+  },
+  "mv_tldr": [
+   "Each child writes 3 wishes and adds real price tags.",
+   "Pick ONE wish and talk about why.",
+   "Price ÷ weekly saving = weeks: ₹1,200 ÷ ₹100 = 12.",
+   "Colour one box per week until the goal is reached."
+  ],
+  "mv_try": "Ask each child for three wishes with price tags tonight, pick one together and draw a box for every week of saving.",
+  "mv_quiz": [
+   {
+    "q": "A wish costs ₹1,200 and your child saves ₹100 a week. How many weeks?",
+    "o": [
+     "6",
+     "12",
+     "24"
+    ],
+    "a": 1,
+    "why": "₹1,200 ÷ ₹100 = 12 weeks."
+   },
+   {
+    "q": "A wish is too big for now. What is the best reply?",
+    "o": [
+     "Laugh it off",
+     "Keep it on the list for later",
+     "Compare it with a sibling's wish"
+    ],
+    "a": 1,
+    "why": "Keeping it on the list shows how a yes is built, without shame."
+   }
+  ],
+  "quora_title": "How do YOU answer when your child asks \"Can I have it?\"",
+  "quora_lines": [
+   "Try a wish list with price tags. Each child writes three wishes and finds out roughly what each costs.",
+   "Pick ONE and make a plan: price ÷ weekly saving = weeks. Example: ₹1,200 ÷ ₹100 = 12 weeks.",
+   "Draw one box per week and colour it each time they save.",
+   "Children learn that choosing, waiting and saving work, and they value what they buy themselves."
+  ],
+  "checks": [
+   {
+    "claim": "Paint set at saving per week",
+    "computed": "₹1,200 ÷ ₹100 = 12 weeks"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "weekday": "Sunday",
+  "category": 38,
+  "kind": "quiz",
+  "title": "Quiz: 3 Questions on Saving for a Goal",
+  "slug": "quiz-3-questions-saving-for-a-goal",
+  "excerpt": "Three quick questions on saving for a goal: the monthly amount, where to keep it, and what to do if you miss a month.",
+  "content_html": "<p>Saving for a goal, like a phone, a trip or a course fee, is easier with a number, a date and a plan. Try these three questions and see how ready you are. The answers are below.</p>\n<h2>Question 1</h2>\n<p>Your goal is ₹12,000 in 6 months. How much should you save each month?</p>\n<p>A. ₹1,200<br>B. ₹2,000<br>C. ₹6,000</p>\n<h2>Question 2</h2>\n<p>You need this money in 6 months. Where is the best place to keep it while you save?</p>\n<p>A. In the same account you spend from every day<br>B. In a separate savings account or jar kept only for this goal<br>C. As cash in your wallet</p>\n<h2>Question 3</h2>\n<p>You saved ₹2,000 a month for 3 months. In month 4 you could not save at all. There are 2 months left. How much do you need each month now?</p>\n<p>A. ₹2,000<br>B. ₹3,000<br>C. ₹6,000</p>\n<h2>Answers</h2>\n<p><strong>1. B, ₹2,000.</strong> ₹12,000 ÷ 6 = ₹2,000. Dividing the goal by the months turns a big number into a small monthly step.</p>\n<p><strong>2. B, a separate place.</strong> Money for a goal mixes too easily with daily spending. Keeping it apart means you can see it grow, and you are less likely to spend it by mistake. Cash in a wallet is the easiest to spend.</p>\n<p><strong>3. B, ₹3,000.</strong> After 3 months you have ₹2,000 × 3 = ₹6,000. You still need ₹12,000 − ₹6,000 = ₹6,000. Over 2 months, that is ₹3,000 a month. A missed month is normal. Just re-plan: either save a bit more, or move the date a little.</p>\n<h2>What your score means</h2>\n<ul>\n<li><strong>3 out of 3:</strong> you plan like a pro. Pick your next goal.</li>\n<li><strong>2 out of 3:</strong> nearly there. Write your goal, amount and date on paper today.</li>\n<li><strong>0 or 1:</strong> no problem. Start with one small goal and a monthly number.</li>\n</ul>\n<p>Plan any goal in a minute with the <a href=\"https://moneyviel.com/money-tools/goal-planner/\">Goal Planner</a>.</p>\n<h2>Check your full money health</h2>\n<p>Want to know how your whole money picture looks? Take the free <a href=\"https://moneyviel.com/money-tools/money-health-report/\">Money Health Report</a>.</p>\n<p><strong>Quote of the week:</strong> \"Small steps with a date beat big plans without one.\"</p>",
+  "small_step": "Pick one goal. Write its amount and date, divide the amount by the months left, and set up that saving on your next salary day in a separate place.",
+  "jetpack_message": "Can YOU get 3 out of 3 on saving for a goal? 🎯\n\nQ1: ₹12,000 in 6 months. How much a month?\n\nAnswers + 2 more questions on the blog. Comment your score! 👇\n\n#MoneyViel #PersonalFinance #SavingMoney #MoneyQuiz",
+  "x_caption": "Can YOU get 3/3? Q1: your goal is ₹12,000 in 6 months. How much a month? Q2: where should goal money live? Q3: you missed a month, now what? Comment your score. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "A goal with a number and a date is a plan. Here is a 60-second check.",
+  "linkedin_bullets": [
+   "Goal ÷ months = monthly saving (₹12,000 ÷ 6 = ₹2,000).",
+   "Keep goal money in a separate place from daily spending.",
+   "Missed a month? Re-plan the amount or the date. Do not give up."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #SavingMoney",
+  "yt_title": "Saving for a Goal Quiz: Can YOU Get 3/3? #MoneyViel #shorts",
+  "yt_desc_hook": "Three quick questions on saving for a goal. Keep score and comment your result!",
+  "tool_name": "Goal Planner",
+  "tool_path": "moneyviel.com/money-tools/goal-planner",
+  "yt_hashtags": "#SavingMoney #MoneyQuiz #GoalSetting",
+  "yt_tags": "saving for a goal, how to save for a goal, savings plan, money quiz, goal planner, monthly savings, saving tips, financial literacy",
+  "featured": {
+   "title": "Saving for a Goal Quiz",
+   "emoji": "🎯",
+   "badge": "QUIZ",
+   "lines": "Saving for a Goal:|3 Quick Questions"
+  },
+  "pinned_question": "What did you score: 3/3, 2/3 or 0–1? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "quiz",
+   "label": "QUIZ",
+   "hook": {
+    "text": "Can YOU get 3 out of 3?",
+    "emoji": "🎯"
+   },
+   "promise": "Saving for a goal, made simple",
+   "scenes": [
+    {
+     "type": "question",
+     "q": "Goal: ₹12,000 in 6 months. Save how much a month?",
+     "options": [
+      {
+       "t": "₹1,200",
+       "e": "🙂"
+      },
+      {
+       "t": "₹2,000",
+       "e": "💰"
+      },
+      {
+       "t": "₹6,000",
+       "e": "😬"
+      }
+     ],
+     "answer": 1,
+     "why": "₹12,000 ÷ 6 = ₹2,000 a month."
+    },
+    {
+     "type": "question",
+     "q": "Where should goal money live?",
+     "options": [
+      {
+       "t": "Your spending account",
+       "e": "💳"
+      },
+      {
+       "t": "A separate goal pot",
+       "e": "🫙"
+      },
+      {
+       "t": "Cash in your wallet",
+       "e": "👛"
+      }
+     ],
+     "answer": 1,
+     "why": "Kept apart, it grows. Mixed in, it gets spent."
+    },
+    {
+     "type": "question",
+     "q": "Missed a month. ₹6,000 left, 2 months. Save how much?",
+     "options": [
+      {
+       "t": "₹2,000",
+       "e": "🙂"
+      },
+      {
+       "t": "₹3,000",
+       "e": "💪"
+      },
+      {
+       "t": "₹6,000",
+       "e": "😬"
+      }
+     ],
+     "answer": 1,
+     "why": "₹6,000 ÷ 2 = ₹3,000. Missed months happen. Re-plan."
+    }
+   ],
+   "end": {
+    "lines": [
+     "3/3? You're ready 💪",
+     "2/3? Almost there",
+     "0–1? Save this and try again"
+    ],
+    "cta": "Comment your score 👇"
+   }
+  },
+  "mv_tldr": [
+   "Goal ÷ months = monthly saving: ₹12,000 ÷ 6 = ₹2,000.",
+   "Keep goal money in a separate pot, not your spending account.",
+   "Missed a month? Re-plan the amount or the date.",
+   "Write the goal, amount and date on paper."
+  ],
+  "mv_try": "Pick one goal, write its amount and date, divide by the months left, and start that saving on your next salary day.",
+  "mv_quiz": [
+   {
+    "q": "Your goal is ₹12,000 in 6 months. How much a month?",
+    "o": [
+     "₹1,200",
+     "₹2,000",
+     "₹6,000"
+    ],
+    "a": 1,
+    "why": "₹12,000 ÷ 6 = ₹2,000."
+   },
+   {
+    "q": "You have ₹6,000 left to save in 2 months. How much a month?",
+    "o": [
+     "₹2,000",
+     "₹3,000",
+     "₹6,000"
+    ],
+    "a": 1,
+    "why": "₹6,000 ÷ 2 = ₹3,000."
+   }
+  ],
+  "quora_title": "Can YOU answer these 3 questions about saving for a goal?",
+  "quora_lines": [
+   "1. Your goal is ₹12,000 in 6 months. How much a month? (₹12,000 ÷ 6 = ₹2,000.)",
+   "2. Where should goal money live? In a separate pot, not your everyday spending account.",
+   "3. You missed a month and ₹6,000 is left for 2 months? Re-plan: ₹3,000 a month, or move the date a little.",
+   "A goal with a number and a date is a plan. Without them, it stays a wish."
+  ],
+  "checks": [
+   {
+    "claim": "Q1 monthly",
+    "computed": "₹12,000 ÷ 6 = ₹2,000"
+   },
+   {
+    "claim": "Q3 saved after 3 months",
+    "computed": "₹2,000 × 3 = ₹6,000"
+   },
+   {
+    "claim": "Q3 remaining",
+    "computed": "₹12,000 − ₹6,000 = ₹6,000; ÷ 2 months = ₹3,000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "weekday": "Monday",
+  "category": 66,
+  "kind": "myth",
+  "title": "Myth or Fact: A Bigger Discount Means a Bigger Saving",
+  "slug": "myth-or-fact-bigger-discount-bigger-saving",
+  "excerpt": "Myth. A discount only saves money on something you were going to buy anyway. On an unplanned buy, even 50% off is spending.",
+  "content_html": "<p><strong>Verdict: Myth.</strong> A discount only saves you money on something you were already going to buy. If you did not plan to buy it, even \"50% off\" is not a saving. It is spending.</p>\n<p>Shops know that a big red number makes our brain feel like we are winning. But your bank balance does not care about the percentage. It only cares about how much money left your account.</p>\n<h2>A simple ₹ example</h2>\n<p>Sunita sees two offers on the same day.</p>\n<ul>\n<li><strong>Offer A:</strong> a ₹4,000 jacket at 50% off. She does not need a jacket. If she buys it, she spends <strong>₹2,000</strong>. Compared to not buying, she saves ₹0.</li>\n<li><strong>Offer B:</strong> ₹1,500 school shoes for her son at 20% off. He really needs new shoes this month. She pays ₹1,200 and saves <strong>₹300</strong> on something she had to buy anyway.</li>\n</ul>\n<p>The smaller discount gave the real saving. The bigger discount would have cost her ₹2,000.</p>\n<h2>Why the myth feels true</h2>\n<p>\"You saved ₹2,000!\" is printed on the bill, so it feels like money came to us. And sales often come with timers, \"only 2 left\" and \"today only\", which push us to decide fast. When we decide fast, we think about the discount, not about the need.</p>\n<h2>What to do instead</h2>\n<ul>\n<li><strong>Need first, discount second.</strong> Ask \"Would I buy this at full price?\" If the answer is no, the discount does not matter.</li>\n<li><strong>Keep a \"need soon\" list.</strong> When a sale comes, buy only from the list. That is where real savings are.</li>\n<li><strong>Count money spent, not money \"saved\".</strong> Look at what leaves your account. That is the honest number.</li>\n</ul>\n<h2>A quick test before you pay</h2>\n<p>Before you tap \"buy\" in any sale, run these three questions in your head:</p>\n<ol>\n<li>Was this on my list before I saw the sale?</li>\n<li>Would I still buy it at full price next month?</li>\n<li>Is the money for it already in this month's budget?</li>\n</ol>\n<p>Three yeses? Enjoy the discount. Even one no? Close the tab, wait a day and see if you still want it. Most of the time, the urge fades by morning, and so does the \"saving\".</p>\n<h2>When a big discount IS good</h2>\n<p>If something is on your list, you have compared prices, and the money is in your budget, a big discount is great. The problem is never the discount. It is buying things we didn't need because of it.</p>\n<p>Practise telling needs from wants with the <a href=\"https://moneyviel.com/money-tools/needs-vs-wants/\">Needs vs Wants</a> tool, and read <a href=\"https://moneyviel.com/learn/articles/the-24-hour-rule-a-simple-way-to-stop-impulse-buys/\">the 24-hour rule</a> before your next sale.</p>",
+  "small_step": "Write a \"need soon\" list of 3 things your home needs in the next month. The next time you see a sale, buy only from that list.",
+  "jetpack_message": "Does a big discount always save YOU more? Myth! 🏷️\n\n50% off a ₹4,000 jacket you didn't need = ₹2,000 spent.\n20% off ₹1,500 shoes you needed = ₹300 saved.\n\nNeed first, discount second. Which sale tempts you most? 👇\n\n#MoneyViel #PersonalFinance #MythOrFact #SmartShopping",
+  "x_caption": "Does a bigger discount mean a bigger saving? Myth. 50% off a ₹4,000 jacket you didn't need = ₹2,000 spent. 20% off shoes you needed = ₹300 saved. Need first, discount second. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "The biggest discount in the shop can be the most expensive choice you make.",
+  "linkedin_bullets": [
+   "A discount only saves money on something you were going to buy anyway.",
+   "50% off an unplanned ₹4,000 buy = ₹2,000 spent, not saved.",
+   "Shop from a \"need soon\" list when sales come."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #SmartShopping",
+  "yt_title": "Discount Myth: Which Deal Really Saves YOU Money? #MoneyViel #shorts",
+  "yt_desc_hook": "50% off or 20% off: which one saves more? Can you pick the real saving?",
+  "tool_name": "Needs vs Wants",
+  "tool_path": "moneyviel.com/money-tools/needs-vs-wants",
+  "yt_hashtags": "#MythOrFact #SmartShopping #SavingMoney",
+  "yt_tags": "discount myth, sale shopping tips, does discount save money, impulse buying, smart shopping, needs vs wants, saving money, myth or fact",
+  "featured": {
+   "title": "Bigger Discount, Bigger Saving?",
+   "emoji": "🏷️",
+   "badge": "MYTH OR FACT",
+   "lines": "Bigger Discount =|Bigger Saving?"
+  },
+  "pinned_question": "Which sale tempts you most: clothes, gadgets or home items? 👇",
+  "theme": "everyday money fixes",
+  "short": {
+   "format": "thisorthat",
+   "label": "MYTH OR FACT",
+   "hook": {
+    "text": "Does 50% off save YOU more?",
+    "emoji": "🏷️"
+   },
+   "promise": "Pick the real saving",
+   "scenes": [
+    {
+     "type": "thisorthat",
+     "q": "Which deal saves YOU more money?",
+     "a": {
+      "e": "🛍️",
+      "title": "Jacket: 50% off",
+      "lines": [
+       "₹4,000 · you didn't need it"
+      ],
+      "result": "₹2,000 spent"
+     },
+     "b": {
+      "e": "👟",
+      "title": "Shoes: 20% off",
+      "lines": [
+       "₹1,500 · child needs them"
+      ],
+      "result": "₹300 saved"
+     },
+     "answer": "b",
+     "why": "A discount saves only on what you needed anyway."
+    },
+    {
+     "type": "question",
+     "q": "Sale timer: 10 minutes left! Best move?",
+     "options": [
+      {
+       "t": "Buy fast",
+       "e": "⏰"
+      },
+      {
+       "t": "Check your list first",
+       "e": "📝"
+      },
+      {
+       "t": "Add more to cart",
+       "e": "🛒"
+      }
+     ],
+     "answer": 1,
+     "why": "Timers rush you. Your list protects your money."
+    }
+   ],
+   "end": {
+    "lines": [
+     "2/2? You shop smart 💪",
+     "1/2? Almost there",
+     "0/2? Save this for the next sale"
+    ],
+    "cta": "Comment your score 👇"
+   }
+  },
+  "mv_tldr": [
+   "A discount only saves money on things you were going to buy anyway.",
+   "50% off an unplanned ₹4,000 jacket = ₹2,000 spent.",
+   "20% off needed ₹1,500 shoes = ₹300 really saved.",
+   "Shop sales from a \"need soon\" list."
+  ],
+  "mv_try": "Write a \"need soon\" list of three things your home needs this month, and buy only from it during the next sale.",
+  "mv_quiz": [
+   {
+    "q": "You buy a ₹4,000 jacket you didn't need at 50% off. Compared to not buying, what did you save?",
+    "o": [
+     "₹2,000",
+     "₹0",
+     "₹4,000"
+    ],
+    "a": 1,
+    "why": "You spent ₹2,000; not buying would have saved it all."
+   },
+   {
+    "q": "Shoes you need cost ₹1,500, now 20% off. How much do you save?",
+    "o": [
+     "₹200",
+     "₹300",
+     "₹1,200"
+    ],
+    "a": 1,
+    "why": "₹1,500 × 20% = ₹300."
+   }
+  ],
+  "quora_title": "Does a bigger discount always mean a bigger saving?",
+  "quora_lines": [
+   "Myth. A discount only saves money on something you were already going to buy.",
+   "50% off a ₹4,000 jacket you did not need means ₹2,000 spent, not saved.",
+   "20% off ₹1,500 shoes your child needs means ₹300 really saved.",
+   "Before any sale, ask: \"Would I buy this at full price?\" If not, the discount does not matter."
+  ],
+  "checks": [
+   {
+    "claim": "Jacket at 50% off",
+    "computed": "₹4,000 × 50% = ₹2,000 spent"
+   },
+   {
+    "claim": "Shoes at 20% off",
+    "computed": "₹1,500 × 80% = ₹1,200; saving ₹1,500 − ₹1,200 = ₹300"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "weekday": "Tuesday",
+  "category": 66,
+  "kind": "story",
+  "title": "Story: Ronnie's First Paycheck Plan",
+  "slug": "story-ronnie-first-paycheck-plan",
+  "excerpt": "Ronnie's first pay arrived and his phone lit up with plans. The trick that saved him: save first, then plan the rest.",
+  "content_html": "<p><em>From Mr. Hoot's Money Stories.</em></p>\n<p>Ronnie Viel got his first paycheck on a Friday: ₹20,000. By Friday evening, his phone had already decided how to spend it.</p>\n<p>The lesson Mr. Hoot loves in this story is simple: <strong>on payday, pay yourself first.</strong> Put a small part aside before anything else, then plan the rest. Fun is welcome, as long as it is planned.</p>\n<h2>The messages</h2>\n<p>\"Party at the new place Saturday! 🎉 ₹2,500 each,\" said the group chat. \"Phone sale ends tonight!\" said another message. \"Bro, you're earning now. Treat us!\" said a friend.</p>\n<p>Ronnie smiled. It felt good to finally have money of his own. His thumb hovered over the sale link. A new phone, a party, a dinner for friends. Each one alone looked small. Together, Mr. Hoot noted, they could eat a whole month's pay before Monday.</p>\n<h2>The turning point</h2>\n<p>Then he remembered what his brother Victor had said at the wedding last month: \"The first paycheck sets the habit for all the others.\"</p>\n<p>So Ronnie put the phone down and took a page. Before spending anything, he wrote his plan:</p>\n<ul>\n<li><strong>Save first:</strong> a tenth of his pay, ₹2,000, moved to savings the same day.</li>\n<li><strong>Needs:</strong> ₹12,000 for his share of rent, travel, food and phone.</li>\n<li><strong>Family:</strong> ₹3,000 to help at home.</li>\n<li><strong>Fun:</strong> the rest, ₹3,000.</li>\n</ul>\n<p>₹2,000 + ₹12,000 + ₹3,000 + ₹3,000 = ₹20,000. Every part of the pay had a job.</p>\n<h2>What happened next</h2>\n<p>Ronnie went to the party. It cost ₹2,500, which fit inside his fun money with ₹500 to spare. He skipped the phone sale; his phone still worked fine. And on Monday, for the first time in his life, he had savings that were not a birthday gift.</p>\n<p>\"Saving first felt strange for about a day,\" Ronnie told Grandma Rosa. \"Then it felt like freedom.\"</p>\n<h2>Mr. Hoot's 3 lessons</h2>\n<ol>\n<li><strong>Pay yourself first.</strong> Move savings on payday, before the money gets busy.</li>\n<li><strong>Give every part of your pay a job.</strong> Needs, family, savings and fun.</li>\n<li><strong>Fun is fine when it is planned.</strong> A plan is not a \"no\". It is a \"yes, within this amount\".</li>\n</ol>\n<h2>Try this today</h2>\n<p>On your next payday, move one tenth of your pay to savings before you spend anything. Then write your own four lines: save, needs, family, fun. Check it with the <a href=\"https://moneyviel.com/learn/articles/monthly-budget-25000-salary/\">simple monthly budget guide</a>, and see how your money looks overall with the <a href=\"https://moneyviel.com/money-tools/money-health-report/\">Money Health Report</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "On your next payday, move one tenth of your pay to savings first. Then write four lines: save, needs, family, fun, and give every part of your pay a job.",
+  "jetpack_message": "First paycheck: where should YOUR money go first? 💸\n\nRonnie's phone said: party, sale, treat us! He saved a tenth (₹2,000) first, then planned needs, family and fun. He still went to the party.\n\nWhat did you do with your first pay? 👇\n\n#MoneyViel #PersonalFinance #FirstSalary #SaveFirst",
+  "x_caption": "First paycheck: where should YOUR money go first? Ronnie saved a tenth (₹2,000) on payday, planned needs, family and fun, and still went to the party. Pay yourself first. What did you do with your first pay? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "The first paycheck sets the habit for every paycheck after it.",
+  "linkedin_bullets": [
+   "Pay yourself first: move savings on payday.",
+   "Give every part of your pay a job: save, needs, family, fun.",
+   "Fun is fine when it is planned."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #FirstJob",
+  "yt_title": "First Salary Plan: What Should Ronnie Do First? #MoneyViel #shorts",
+  "yt_desc_hook": "Ronnie's first ₹20,000 paycheck just landed, and his phone is full of plans. What should he do first?",
+  "tool_name": "Money Health Report",
+  "tool_path": "moneyviel.com/money-tools/money-health-report",
+  "yt_hashtags": "#FirstSalary #SaveFirst #MoneyStory",
+  "yt_tags": "first salary, first paycheck, what to do with first salary, pay yourself first, save first, salary plan, budgeting for beginners, money story",
+  "featured": {
+   "title": "Ronnie's First Paycheck",
+   "emoji": "💸",
+   "badge": "STORY",
+   "lines": "Ronnie's First|Paycheck Plan"
+  },
+  "pinned_question": "What did you do with your first pay? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "chat",
+   "label": "STORY",
+   "hook": {
+    "text": "First paycheck! Where does YOUR money go?",
+    "emoji": "💸"
+   },
+   "promise": "Make the smart first move",
+   "scenes": [
+    {
+     "type": "chat",
+     "bubbles": [
+      {
+       "from": "them",
+       "t": "Payday! ₹20,000 arrived ✅"
+      },
+      {
+       "from": "them",
+       "t": "Party Saturday! ₹2,500 each 🎉"
+      },
+      {
+       "from": "them",
+       "t": "Phone sale ends tonight! ⏰"
+      }
+     ],
+     "q": "What should Ronnie do first?",
+     "options": [
+      {
+       "t": "Spend, save what is left",
+       "e": "🛍️"
+      },
+      {
+       "t": "Save ₹2,000 first",
+       "e": "🐷"
+      },
+      {
+       "t": "Skip all fun",
+       "e": "🙅"
+      }
+     ],
+     "answer": 1,
+     "why": "Pay yourself first. Fun is fine when it is planned."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Got it right? You're ready 💪",
+     "Missed it? Save this for payday"
+    ],
+    "cta": "Comment A, B or C 👇"
+   }
+  },
+  "mv_tldr": [
+   "Pay yourself first: move savings on payday.",
+   "Ronnie saved a tenth: ₹2,000 of ₹20,000.",
+   "Give every part of your pay a job: save, needs, family, fun.",
+   "Fun is fine when it fits the plan."
+  ],
+  "mv_try": "On your next payday, move one tenth of your pay to savings before spending anything, then write your four lines: save, needs, family, fun.",
+  "mv_quiz": [
+   {
+    "q": "Ronnie earns ₹20,000 and saves a tenth first. How much?",
+    "o": [
+     "₹200",
+     "₹2,000",
+     "₹5,000"
+    ],
+    "a": 1,
+    "why": "₹20,000 ÷ 10 = ₹2,000."
+   },
+   {
+    "q": "His fun money is ₹3,000. The party costs ₹2,500. What is left?",
+    "o": [
+     "₹500",
+     "₹1,000",
+     "₹0"
+    ],
+    "a": 0,
+    "why": "₹3,000 − ₹2,500 = ₹500."
+   }
+  ],
+  "quora_title": "First paycheck: where should YOUR money go first?",
+  "quora_lines": [
+   "In this Mr. Hoot story, Ronnie's first pay (₹20,000) lands, and his phone fills with parties and sales.",
+   "He pays himself first: a tenth (₹2,000) to savings the same day.",
+   "Then every part of his pay gets a job: needs, family, fun. He still goes to the party, within his fun money.",
+   "The first paycheck sets the habit for all the others."
+  ],
+  "checks": [
+   {
+    "claim": "Save a tenth first",
+    "computed": "₹20,000 ÷ 10 = ₹2,000"
+   },
+   {
+    "claim": "Plan adds up",
+    "computed": "₹2,000 + ₹12,000 + ₹3,000 + ₹3,000 = ₹20,000"
+   },
+   {
+    "claim": "Party within fun money",
+    "computed": "₹3,000 − ₹2,500 = ₹500 left"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "weekday": "Wednesday",
+  "category": 38,
+  "kind": "guide",
+  "title": "How to Save for Festivals Without Debt",
+  "slug": "save-for-festivals-without-debt",
+  "excerpt": "Add up last year's festival spend, divide it by the months left, and save that amount each month in a separate festival pot.",
+  "content_html": "<p>To save for festivals without debt, <strong>add up what you spent last festival season, divide it by the months left until the next one, and save that amount every month in a separate \"festival pot\".</strong> When the festival comes, you spend from the pot, not from a loan or a card you cannot clear.</p>\n<p>Festivals are joyful, and they are also predictable. Whether your family celebrates Diwali, Eid, Christmas, Onam, Pongal or another festival, the date is known months ahead. That makes festival spending one of the easiest big costs to plan for.</p>\n<h2>Step 1: Find last year's number</h2>\n<p>Look back at last festival season and add up what you spent. Check your bank statement, card bills and any notes. Include everything: gifts, clothes, sweets and food, travel to family, decorations and pooja or prayer items.</p>\n<p>Here is an example family:</p>\n<ul>\n<li>Gifts: ₹8,000</li>\n<li>New clothes: ₹5,000</li>\n<li>Sweets and food: ₹3,000</li>\n<li>Travel to family: ₹2,000</li>\n</ul>\n<p>Total: <strong>₹18,000</strong>. That is your starting number. If prices have gone up, round it up a little.</p>\n<h2>Step 2: Divide by the months left</h2>\n<p>The earlier you start, the smaller the monthly amount:</p>\n<ul>\n<li>Starting <strong>12 months</strong> before: ₹18,000 ÷ 12 = <strong>₹1,500 a month</strong>.</li>\n<li>Starting <strong>6 months</strong> before: ₹18,000 ÷ 6 = <strong>₹3,000 a month</strong>.</li>\n</ul>\n<p>Same festival, same joy. Starting six months earlier halves the monthly amount. If the monthly number feels too big, trim the plan now, while you still have time, not in the shop.</p>\n<h2>Step 3: Keep a separate festival pot</h2>\n<p>Move the monthly amount on salary day into a separate savings account, a recurring deposit or even a labelled envelope at home. The key is that it is <em>not</em> your everyday spending money. Money you cannot see is money you do not accidentally spend.</p>\n<p>This is a kind of sinking fund: money saved for a cost you know is coming. It is different from your emergency fund, which is for surprises, so do not dip into that for festivals.</p>\n<h2>Step 4: Spend from a list, not from the mood</h2>\n<p>A few weeks before the festival, make a list with a price next to each item. Festival sales are loud, and it is easy to buy more than you planned. Shop from the list, and pause before any extra buy. Our <a href=\"https://moneyviel.com/learn/articles/the-24-hour-rule-a-simple-way-to-stop-impulse-buys/\">24-hour rule</a> helps here.</p>\n<h2>Ideas to trim the festival bill without losing the joy</h2>\n<ul>\n<li><strong>Set a gift budget per person</strong> and agree on it with family. Many relatives are relieved when someone suggests it.</li>\n<li><strong>Make some gifts at home:</strong> sweets, cards or a family photo print often mean more than shop gifts.</li>\n<li><strong>Book travel early.</strong> Tickets close to festival dates usually cost more.</li>\n<li><strong>Reuse decorations</strong> and store them carefully for next year.</li>\n<li><strong>Buy clothes when you need them</strong>, not only because a festival sale says so.</li>\n</ul>\n<h2>Step 5: Why debt makes festivals cost more</h2>\n<p>Paying for celebrations with a loan or a card bill you cannot clear in full means you pay for the festival twice: once in joy, and again in interest over the next months. Planned saving costs nothing extra. If you already have festival debt, focus on clearing it before the next season starts.</p>\n<h2>Your festival savings checklist</h2>\n<ol>\n<li>Add up last festival season's spend.</li>\n<li>Count the months until the next festival.</li>\n<li>Divide to get your monthly amount.</li>\n<li>Set up the monthly transfer on salary day into a separate pot.</li>\n<li>Make a priced shopping list a few weeks before.</li>\n<li>Spend only from the pot.</li>\n</ol>\n<p>Want to see where festival spending fits in your monthly money? Read <a href=\"https://moneyviel.com/learn/articles/monthly-budget-25000-salary/\">How to Make a Monthly Budget on a ₹25,000 Salary</a>, and plan your festival in minutes with the <a href=\"https://moneyviel.com/money-tools/festival-budget-planner/\">Festival Budget Planner</a>.</p>\n<h2>Quick answers</h2>\n<p><strong>How much should I save each month for festivals?</strong><br>Take last season's total and divide by the months left. For ₹18,000 over 12 months, that is ₹1,500 a month.</p>\n<p><strong>Where should I keep festival savings?</strong><br>Somewhere separate from daily spending, like a separate savings account, a recurring deposit or a labelled envelope.</p>\n<p><strong>Is it OK to use my emergency fund for festivals?</strong><br>Better not. Emergency money is for surprises. Festivals are planned, so they get their own pot.</p>\n<p><strong>What if I am starting late, just two or three months before?</strong><br>Do the same sum with the months you have, and trim the list to fit. A smaller festival paid in full feels better than a bigger one that is still being paid for months later.</p>",
+  "small_step": "Find last festival season's total spend tonight. Divide it by the months until your next festival, and set up that monthly transfer to a separate festival pot on your next salary day.",
+  "jetpack_message": "Do festivals leave YOUR wallet empty for months? 🪔\n\nLast season's spend: ₹18,000. Start 12 months early = ₹1,500 a month. Start 6 months early = ₹3,000.\n\nSame joy, no debt. Which festival are you saving for? 👇\n\n#MoneyViel #PersonalFinance #FestivalBudget #SavingMoney",
+  "x_caption": "Do festivals leave YOUR wallet empty? Last season: ₹18,000. Save from 12 months ahead = ₹1,500 a month. From 6 months = ₹3,000. Same joy, no debt. Which festival are you saving for? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Festivals are joyful and predictable. That makes them one of the easiest big costs to plan.",
+  "linkedin_bullets": [
+   "Add up last festival season's spend.",
+   "Divide by months left: ₹18,000 ÷ 12 = ₹1,500 a month.",
+   "Keep a separate festival pot and shop from a priced list."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Budgeting",
+  "yt_title": "How to Save for Festivals Without Debt: Guess the Monthly Amount #MoneyViel #shorts",
+  "yt_desc_hook": "Festival spend of ₹18,000: how much a month if you start early? Guess before the timer ends!",
+  "tool_name": "Festival Budget Planner",
+  "tool_path": "moneyviel.com/money-tools/festival-budget-planner",
+  "yt_hashtags": "#FestivalBudget #SavingMoney #NoDebt",
+  "yt_tags": "how to save for festivals, festival budget, festival savings plan, save money for diwali, festival without debt, sinking fund, budgeting tips india, saving money",
+  "featured": {
+   "title": "Save for Festivals, No Debt",
+   "emoji": "🪔",
+   "badge": "GUIDE",
+   "lines": "Save for Festivals|Without Debt"
+  },
+  "pinned_question": "Which festival are you saving for next? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "guess",
+   "label": "GUIDE",
+   "hook": {
+    "text": "Do festivals empty YOUR wallet?",
+    "emoji": "🪔"
+   },
+   "promise": "Plan it with one simple sum",
+   "scenes": [
+    {
+     "type": "guess",
+     "q": "Festival costs ₹18,000. Start 12 months ahead. Per month?",
+     "options": [
+      "₹1,000",
+      "₹1,500",
+      "₹3,000"
+     ],
+     "answer": 1,
+     "value": 1500,
+     "prefix": "₹",
+     "why": "₹18,000 ÷ 12 = ₹1,500 a month."
+    },
+    {
+     "type": "guess",
+     "q": "Start only 6 months before. Per month?",
+     "options": [
+      "₹1,500",
+      "₹3,000",
+      "₹6,000"
+     ],
+     "answer": 1,
+     "value": 3000,
+     "prefix": "₹",
+     "why": "₹18,000 ÷ 6 = ₹3,000. Start early, save less."
+    }
+   ],
+   "end": {
+    "lines": [
+     "2/2? You're ready 💪",
+     "1/2? Almost there",
+     "0/2? Save this and try again"
+    ],
+    "cta": "Comment your festival 👇"
+   }
+  },
+  "mv_tldr": [
+   "Add up last festival season's spend.",
+   "Divide by the months left: ₹18,000 ÷ 12 = ₹1,500 a month.",
+   "Keep a separate festival pot, not your emergency fund.",
+   "Shop from a priced list to avoid debt."
+  ],
+  "mv_try": "Add up last festival season's spending tonight, divide it by the months to your next festival, and set up that monthly transfer.",
+  "mv_quiz": [
+   {
+    "q": "Festival spend is ₹18,000. You start saving 12 months ahead. How much a month?",
+    "o": [
+     "₹1,000",
+     "₹1,500",
+     "₹3,000"
+    ],
+    "a": 1,
+    "why": "₹18,000 ÷ 12 = ₹1,500."
+   },
+   {
+    "q": "Where should festival savings be kept?",
+    "o": [
+     "In your emergency fund",
+     "In a separate festival pot",
+     "In your daily spending account"
+    ],
+    "a": 1,
+    "why": "Festivals are planned costs, so they get their own pot."
+   }
+  ],
+  "quora_title": "Do festivals leave YOUR wallet empty for months?",
+  "quora_lines": [
+   "Festivals are joyful and predictable. That makes them easy to plan for.",
+   "Add up last season's spend. Example: ₹18,000. Divide by the months left: 12 months = ₹1,500 a month, 6 months = ₹3,000.",
+   "Keep it in a separate festival pot, not your emergency fund, and shop from a priced list.",
+   "Same joy, no debt."
+  ],
+  "checks": [
+   {
+    "claim": "Last year festival spend",
+    "computed": "₹8,000 + ₹5,000 + ₹3,000 + ₹2,000 = ₹18,000"
+   },
+   {
+    "claim": "Saving from 12 months ahead",
+    "computed": "₹18,000 ÷ 12 = ₹1,500"
+   },
+   {
+    "claim": "Saving from 6 months ahead",
+    "computed": "₹18,000 ÷ 6 = ₹3,000"
+   }
+  ]
+ }
+]

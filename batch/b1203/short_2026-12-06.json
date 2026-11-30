@@ -1,0 +1,79 @@
+{
+ "format": "quiz",
+ "label": "QUIZ",
+ "hook": {
+  "text": "Can YOU get 3 out of 3?",
+  "emoji": "🎯"
+ },
+ "promise": "Saving for a goal, made simple",
+ "scenes": [
+  {
+   "type": "question",
+   "q": "Goal: ₹12,000 in 6 months. Save how much a month?",
+   "options": [
+    {
+     "t": "₹1,200",
+     "e": "🙂"
+    },
+    {
+     "t": "₹2,000",
+     "e": "💰"
+    },
+    {
+     "t": "₹6,000",
+     "e": "😬"
+    }
+   ],
+   "answer": 1,
+   "why": "₹12,000 ÷ 6 = ₹2,000 a month."
+  },
+  {
+   "type": "question",
+   "q": "Where should goal money live?",
+   "options": [
+    {
+     "t": "Your spending account",
+     "e": "💳"
+    },
+    {
+     "t": "A separate goal pot",
+     "e": "🫙"
+    },
+    {
+     "t": "Cash in your wallet",
+     "e": "👛"
+    }
+   ],
+   "answer": 1,
+   "why": "Kept apart, it grows. Mixed in, it gets spent."
+  },
+  {
+   "type": "question",
+   "q": "Missed a month. ₹6,000 left, 2 months. Save how much?",
+   "options": [
+    {
+     "t": "₹2,000",
+     "e": "🙂"
+    },
+    {
+     "t": "₹3,000",
+     "e": "💪"
+    },
+    {
+     "t": "₹6,000",
+     "e": "😬"
+    }
+   ],
+   "answer": 1,
+   "why": "₹6,000 ÷ 2 = ₹3,000. Missed months happen. Re-plan."
+  }
+ ],
+ "end": {
+  "lines": [
+   "3/3? You're ready 💪",
+   "2/3? Almost there",
+   "0–1? Save this and try again"
+  ],
+  "cta": "Comment your score 👇"
+ }
+}
