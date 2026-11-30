@@ -9,7 +9,7 @@
   "2026-11-25": "ejUZrAX8QLA -> uXJlwcg4KIs saved 2026-11-25 11:05 IST"
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
- "wp_login": "Resolved 2026-11-29 ~11:30 IST: owner logged in to wp-admin and Hostinger.",
+ "wp_login": "2026-11-30 19:40 run: opening hpanel.hostinger.com was blocked by the browser permission check; Jetpack share-status + WP comment check skipped. Owner alerted.",
  "mv_tldr_backfill": "2026-11-30: added mv_tldr/mv_try/mv_quiz to 2264. Next: newest published posts without mv_tldr.",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",

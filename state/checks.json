@@ -1,6 +1,6 @@
 {
  "kids_ads_note": "2026-11-30: snippets 5+7 active; newest kids post, /kids/, /wonder-trail/, /kids-money-corner/ have no AdSense or gtag; normal post has both.",
- "gate4_last": "2026-11-30 10:40 run: nothing published since the 29 Nov 20:30 check; 0 pending comments.",
+ "gate4_last": "2026-11-30 19:40 run: posts 2554 + 2303 live (HTTP 200), Shorts 9Y8oeXUZaZA + z6jKOVFRLAM public. Jetpack share-status and pending WP comments NOT checked: opening hPanel was blocked by the browser permission check.",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
  "comments_swept": "2026-11-29",
@@ -9,7 +9,7 @@
  "copies_checked": "2026-11-27",
  "copies_checked_note": "WebSearch (Piggu Sikka, MoneyViel, newest titles) + YouTube search (Piggu Sikka, \"MoneyViel\"): only our own uploads; 'MoneyViel' returns unrelated 'Moneyview' loan videos. No copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-11-29T20:10+05:30",
+ "replies_last": "2026-11-30T20:05+05:30",
  "replies_log": [
   {
    "date": "2026-11-23",
@@ -75,6 +75,11 @@
    "date": "2026-11-29",
    "count": 0,
    "note": "19:40 run: no unresponded YouTube main comments, no X mentions. Website comments not checked (wp-admin via Hostinger blocked by browser permission check)."
+  },
+  {
+   "date": "2026-11-30",
+   "count": 0,
+   "note": "19:40 run: no unresponded YouTube comments on the main channel. WP comments not checked (hPanel blocked)."
   }
  ],
  "numbers_week": "2026-11-30",
