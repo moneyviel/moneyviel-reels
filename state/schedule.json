@@ -1,7 +1,7 @@
 {
  "timezone": "Asia/Kolkata",
  "publish_time": "19:30",
- "last_scheduled_date": "2026-12-02",
+ "last_scheduled_date": "2026-12-09",
  "log": [
   {
    "date": "2026-11-04",
@@ -288,12 +288,136 @@
      "pinned_question": "How do you split rent: equal or by room size? 👇"
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "note": "Batch 3-9 Dec: first 4K60 batch (make_short2 --frames, RUNBOOK 0s), cover frame at 0 s (0r). GATE 1 PASS (2 rounds). Related video not set (field not offered in upload dialog). Remix audio-only. 19:30.",
+   "items": [
+    {
+     "date": "2026-12-03",
+     "kind": "word",
+     "format": "guess",
+     "title": "Money Word: Sinking Fund explained",
+     "yt_title": "Sinking Fund Explained: Can YOU Guess the Monthly Amount? #MoneyViel #shorts",
+     "short_url": "https://youtube.com/shorts/mt3oak_rDnU",
+     "post_id": 2645,
+     "theme": "salary and budgeting",
+     "pinned_question": "Which yearly bill surprises you most: insurance, festivals or school fees? 👇"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "challenge",
+     "format": "spot",
+     "title": "Weekend Challenge: The 10-Minute Bank Statement Check",
+     "yt_title": "Bank Statement Check: Spot the Charge Costing YOU Money #MoneyViel #shorts",
+     "short_url": "https://youtube.com/shorts/gB5sXF_sH-U",
+     "post_id": 2647,
+     "theme": "everyday money fixes",
+     "pinned_question": "How many forgotten charges did you find: 0, 1, 2 or 3+? 👇"
+    },
+    {
+     "date": "2026-12-05",
+     "kind": "family",
+     "format": "rate",
+     "title": "Family Money: Grandma Rosa's Wish List Talk",
+     "yt_title": "Teach Kids About Money: Rate YOUR Family Money Habits #MoneyViel #shorts",
+     "short_url": "https://youtube.com/shorts/EJgq-7e7qOQ",
+     "post_id": 2649,
+     "theme": "family money tools",
+     "pinned_question": "What is on your child's wish list right now? 👇"
+    },
+    {
+     "date": "2026-12-06",
+     "kind": "quiz",
+     "format": "quiz",
+     "title": "Quiz: 3 Questions on Saving for a Goal",
+     "yt_title": "Saving for a Goal Quiz: Can YOU Get 3/3? #MoneyViel #shorts",
+     "short_url": "https://youtube.com/shorts/1Gfw8-Wushc",
+     "post_id": 2669,
+     "theme": "salary and budgeting",
+     "pinned_question": "What did you score: 3/3, 2/3 or 0–1? 👇"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "myth",
+     "format": "thisorthat",
+     "title": "Myth or Fact: A Bigger Discount Means a Bigger Saving",
+     "yt_title": "Discount Myth: Which Deal Really Saves YOU Money? #MoneyViel #shorts",
+     "short_url": "https://youtube.com/shorts/Gstgs03Lgiw",
+     "post_id": 2651,
+     "theme": "everyday money fixes",
+     "pinned_question": "Which sale tempts you most: clothes, gadgets or home items? 👇"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "story",
+     "format": "chat",
+     "title": "Story: Ronnie's First Paycheck Plan",
+     "yt_title": "First Salary Plan: What Should Ronnie Do First? #MoneyViel #shorts",
+     "short_url": "https://youtube.com/shorts/BUNfeoqOTWk",
+     "post_id": 2663,
+     "theme": "salary and budgeting",
+     "pinned_question": "What did you do with your first pay? 👇"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "guide",
+     "format": "guess",
+     "title": "How to Save for Festivals Without Debt",
+     "yt_title": "How to Save for Festivals Without Debt: Guess the Monthly Amount #MoneyViel #shorts",
+     "short_url": "https://youtube.com/shorts/eoYylmnKOBo",
+     "post_id": 2665,
+     "theme": "salary and budgeting",
+     "pinned_question": "Which festival are you saving for next? 👇"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "note": "kids-channel batch Ep16-22 (4K60), posts 18:05",
+   "items": [
+    {
+     "ep": 16,
+     "short_url": "https://youtube.com/shorts/xUqeZmhXck0",
+     "post_id": 2653
+    },
+    {
+     "ep": 17,
+     "short_url": "https://youtube.com/shorts/SBvTQ8S7exI",
+     "post_id": 2655
+    },
+    {
+     "ep": 18,
+     "short_url": "https://youtube.com/shorts/WZERvGP4-NI",
+     "post_id": 2657
+    },
+    {
+     "ep": 19,
+     "short_url": "https://youtube.com/shorts/ui4MUCPFRiw",
+     "post_id": 2659
+    },
+    {
+     "ep": 20,
+     "short_url": "https://youtube.com/shorts/ReTRicURKY0",
+     "post_id": 2661
+    },
+    {
+     "ep": 21,
+     "short_url": "https://youtube.com/shorts/aFonp-Rr7hU",
+     "post_id": 2667
+    },
+    {
+     "ep": 22,
+     "short_url": "https://youtube.com/shorts/2POLrgukfVA",
+     "post_id": 2671
+    }
+   ]
   }
  ],
  "force_next_batch": false,
- "kids_last_date": "2026-12-02",
- "kidsyt_last_date": "2026-12-02",
- "kidsyt_last_ep": 15,
+ "kids_last_date": "2026-12-09",
+ "kidsyt_last_date": "2026-12-09",
+ "kidsyt_last_ep": 22,
  "kidsyt_last_long": "2026-12-05",
  "main_long_last_date": "2026-12-01",
  "big_last_date": "2026-12-05",

@@ -45,6 +45,14 @@ Channel: **@moneyvielkids** (UCZmZj7a0pktCih6UgiNkJqA), Made for Kids. Audience:
 | 14 | Too Many Snacks | Small spends add up | 5 a day for 7 days → 35 | Choose 2 snack days instead |
 | 15 | Coins Around the World 🌍 | Money looks different around the world | 3 plain + 2 with holes + 2 seven-sided = 7 | Travel coins can't pay at home shops |
 | 16 | Piggu Plans a Party 🎉 | Make a party budget | 60 coins: balloons 20 + snacks 30 = 50 → 10 left | Big cake 30 or small cake 10? (small cake fits) |
+| 17 | The School Fair Stall 🎪 | Earning by making | 8 bookmarks × 5 = 40 | Paper cost 10 → 30 earned |
+| 18 | The Picnic Basket 🧺 | Needs first | 10 + 5 + 10 = 25 of 30 → 5 left | Kite 20: not today |
+| 19 | Sweets to Share 🍬 | Sharing | 12 sweets, 4 friends → 3 each | Share or keep? Share |
+| 20 | The Two Shops 🏷️ | Compare prices | 3 × 6 = 18 vs pack 15 → save 3 | A pack is a deal only if you need them all |
+| 21 | Piggu's Goal Chart ⭐ | Saving for a goal | 40 ÷ 5 = 8 days | Spent 5 on day 4 → 9 days |
+| 22 | Lights Off, Coins Saved 💡 | Taking care of what we use | 2 × 7 = 14 | Switch off empty rooms |
+| 23 | The Library Treasure 📚 | Some fun is free (planned next) | — | — |
+(Ep 16–22 specs: tools/kids/episodes_src2.py, scheduled 3–9 Dec 2026.)
 After Ep 16: continue with new stories on the same lesson list (saving goal, earning, needs vs wants, sharing, comparing, budgeting, waiting, taking care), with fresh situations (school fair, rainy-day jar, birthday party, garden, picnic, festival lights, snow day, beach trip).
 
 ## Global and festivals

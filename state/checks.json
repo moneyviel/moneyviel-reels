@@ -1,11 +1,11 @@
 {
- "kids_ads_note": "2026-11-23: snippets 5+7 active; Ep5 post, /kids/, /wonder-trail/, /kids-money-corner/ have no AdSense or gtag; normal post 2266 has both.",
- "gate4_last": "2026-11-29 ~20:30 IST (owner online): opened WP via Hostinger hPanel WP Admin button OK. Jetpack share-status: 2552 FB/IG/Threads success; 2301 FB/IG/Threads success (one older IG attempt failed, a later one succeeded). 1 pending comment (casino spam on 2272) marked spam.",
+ "kids_ads_note": "2026-11-30: snippets 5+7 active; newest kids post, /kids/, /wonder-trail/, /kids-money-corner/ have no AdSense or gtag; normal post has both.",
+ "gate4_last": "2026-11-30 10:40 run: nothing published since the 29 Nov 20:30 check; 0 pending comments.",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
  "comments_swept": "2026-11-29",
  "comments_swept_count": 1,
- "kids_ads_checked": "2026-11-23",
+ "kids_ads_checked": "2026-11-30",
  "copies_checked": "2026-11-27",
  "copies_checked_note": "WebSearch (Piggu Sikka, MoneyViel, newest titles) + YouTube search (Piggu Sikka, \"MoneyViel\"): only our own uploads; 'MoneyViel' returns unrelated 'Moneyview' loan videos. No copies found.",
  "profiles_tidied": null,
@@ -77,7 +77,7 @@
    "note": "19:40 run: no unresponded YouTube main comments, no X mentions. Website comments not checked (wp-admin via Hostinger blocked by browser permission check)."
   }
  ],
- "numbers_week": "2026-11-23",
+ "numbers_week": "2026-11-30",
  "numbers_log": [
   {
    "week_to": "2026-11-23",
@@ -101,6 +101,25 @@
    "x_followers": 6,
    "linkedin_page_followers": 0,
    "ig_fb": "not read this run"
+  },
+  {
+   "week_to": "2026-11-28",
+   "youtube_main": {
+    "views_7d": 353,
+    "watch_hours_7d": 3.1,
+    "subs_gained_7d": 0,
+    "subs_total": 36,
+    "top_28d": [
+     "Ritu & Sameer trip story Short 82",
+     "Grocery price guessing game Short 51",
+     "Piggy catch game Short 39"
+    ],
+    "traffic": "Browse 63%, external 7%, direct 6%",
+    "new_viewers": "85%"
+   },
+   "x_followers": 5,
+   "linkedin_page_followers": 0,
+   "ig_fb": "not read (Meta off-limits)"
   }
  ],
  "quora_nfr_last": "2026-11-29 19:40 run: new Space post (credit card interest quiz) marked Not for Reproduction."

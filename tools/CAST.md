@@ -39,3 +39,5 @@ Kids content is a separate world for younger viewers (Duggu, Chia, Pip; Mr. Hoot
 ## Timeline so far
 
 - Nov 2026: **Victor and Mira's wedding** (7 episodes on Pinterest; website post 2593). The two families agree ONE budget, keep a 10% surprise fund, split shared costs 60:40 (Viels : Mira's family), log every payment, and finish under budget.
+- Dec 2026: **Grandma Rosa's wish list notebook** (Family Money, post 2649, 5 Dec): when the children were growing up, each wrote 3 wishes with price tags; Nia saved ₹100 a week for 12 weeks for a ₹1,200 paint set.
+- Dec 2026: **Ronnie's first paycheck** (Story, post 2663, 8 Dec): ₹20,000 first pay; saved a tenth (₹2,000) first, needs ₹12,000, family ₹3,000, fun ₹3,000; went to a ₹2,500 party; skipped a phone sale. Remembered Victor's line at the wedding: "The first paycheck sets the habit for all the others."
