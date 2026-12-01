@@ -126,6 +126,7 @@ if(FRAMES){(async()=>{const ai=process.argv.indexOf('--frames');const fps=+(proc
   V+=s.dur;}
  await b.close();fs.writeFileSync(outDir+'/events.json',JSON.stringify({ev:marks,outro:V-3.5}));
  console.log(JSON.stringify({frames:fi,fps,total:V}));})();}
+else if(!SNAP){console.error('BLOCKED (RUNBOOK 0t): live browser recording is banned - it drops frames. Use --frames 60 2.');process.exit(2)}
 else (async()=>{fs.rmSync(outDir,{recursive:true,force:true});fs.mkdirSync(outDir,{recursive:true});
  const pg=path.join(outDir,'page.html');fs.writeFileSync(pg,html);
  const b=await chromium.launch();

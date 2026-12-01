@@ -1,4 +1,5 @@
 // Records a vertical 9:16 gameplay reel of a MoneyViel arcade game with a robot player.
+if(!process.argv.includes('--frames')){console.error('BLOCKED (RUNBOOK 0t): live browser recording is banned - it drops frames. Use --frames (60 fps, frame-stepped) or the frame-stepped renderer.');process.exit(2)}
 // usage: node make_reel.js cloud|monster|piggy  out.webm
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const game=process.argv[2]||'cloud';const outDir='/tmp/reelrec_'+game;

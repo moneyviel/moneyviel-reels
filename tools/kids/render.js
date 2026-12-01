@@ -1,7 +1,7 @@
 // usage: node render.js episodes/ep001.js out.mp4 [fps] [scale]   (RUNBOOK 0s: use fps 60, scale 2 -> 2160x3840 PNG frames, x264 slow crf 16)
 const { chromium } = require('playwright'); const fs = require('fs'); const { execSync } = require('child_process'); const path = require('path');
 (async () => {
-  const [ep, out, fpsArg] = process.argv.slice(2); const fps = +(fpsArg || 30); const scale = +(process.argv[5] || 1); const tag = path.basename(ep, '.js');
+  const [ep, out, fpsArg] = process.argv.slice(2); const fps = +(fpsArg || 60); const scale = +(process.argv[5] || 2); const tag = path.basename(ep, '.js');
   const dir = `/tmp/kframes_${tag}`; fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir);
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: scale });
   await p.goto('file://' + __dirname + '/engine.html'); await p.addScriptTag({ path: path.resolve(ep) }); await p.evaluate(() => document.fonts.ready);

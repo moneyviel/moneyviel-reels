@@ -1,4 +1,5 @@
 // Renders a captioned 9:16 quote / story / tip video (1080x1920) from a JSON spec, silent webm.
+if(!process.argv.includes('--frames')){console.error('BLOCKED (RUNBOOK 0t): live browser recording is banned - it drops frames. Use --frames (60 fps, frame-stepped) or the frame-stepped renderer.');process.exit(2)}
 // usage: node make_story.js spec.json outdir
 // spec: {"kind":"quote|story|tip","label":"MONEY QUOTE","hook":"...","slides":[{"emoji":"💡","text":"...","sub":"..."}],"cta":"..."}
 const {chromium}=require('playwright');const fs=require('fs');

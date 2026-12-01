@@ -89,6 +89,13 @@ Applies to every new video on both channels: main Shorts, main long videos, kids
 - End with the reveal + lesson, then a one-line tease of the next episode. No reveal in the title, thumbnail or first half.
 - GATE 2 "fresh eyes" reviewer must also answer: "Would I click this thumbnail? Do I know the ending before the last 20%?" (should be: yes / no).
 
+## 0t. SMOOTHNESS IS NON-NEGOTIABLE (founder, 2026-12-01: "no reminder should be needed")
+Measured on a live Short: only 407 of 1,279 frames were unique (~9.5 fps effective), 30+ freezes in 25 s. Cause: live browser screen-recording (Playwright `recordVideo`) drops frames.
+- **Live recording is banned in code:** `make_story.js` and `make_reel.js` now exit with "BLOCKED"; `make_short2.js` runs only with `--frames 60 2`. Never re-enable or work around this. Kids `render.js` defaults to 60 fps ×2; `bigtool.js` renders 60 fps PNG ×2, x264 slow crf 16. Game reels: capture with virtual time (frame-stepped) only; until such a capture exists, do not make game reels — replace them with another format.
+- **Gate before EVERY upload (both channels, every format):** `tools/smooth_check.sh <video.mp4> "<intended still ranges>"` must print PASS (60 fps, 4K, no freeze > 2 frames outside the intended still ranges, which you list from the spec, e.g. countdown holds). FAIL → fix and re-render; never upload a FAIL. Record the PASS line in the run report.
+- **Motion design (futuristic, "era of AI"):** something always moves — slow camera push/parallax on every hold, eased transitions (no jumps), soft motion blur, light/particle accents, glass panels, kinetic text. Static holds only for a counted thinking pause, and even then a subtle background drift.
+- Already-scheduled videos stay as they are (founder decision 2026-12-01); all NEW renders follow this section.
+
 ## 0s. Highest-definition standard for EVERYTHING (owner rule 2026-11-29)
 Applies from the next batch to every new video, character, image, thumbnail and logo on both channels and the website. Quality wins over render time (render-time budget: up to 2 h per long video is fine).
 - **Resolution:** long videos render at 3840×2160 (4K: Playwright `deviceScaleFactor: 2` on the 1920×1080 stage); Shorts at 2160×3840 (same trick on 1080×1920). Thumbnails 2560×1440 (exported, uploaded ≤2 MB) and Short covers at full frame size. Website images ≥ 2× their display size.
