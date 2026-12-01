@@ -89,6 +89,17 @@ Applies to every new video on both channels: main Shorts, main long videos, kids
 - End with the reveal + lesson, then a one-line tease of the next episode. No reveal in the title, thumbnail or first half.
 - GATE 2 "fresh eyes" reviewer must also answer: "Would I click this thumbnail? Do I know the ending before the last 20%?" (should be: yes / no).
 
+## 0u. Search and discovery for EVERY video, and getting better every week (founder, 2026-12-02: "continuous improvement is the only way")
+Both channels, every format, from the next batch. No outside SEO apps and no third-party access to the YouTube accounts: all of this is done here.
+1. **Trends (weekly, Monday run):** before writing the week's scripts, list 10 money questions people search now: YouTube search suggestions (type the start of a phrase on youtube.com and read the suggestions), Google Trends (India + worldwide, last 7 days, finance/kids-money terms), and our own top searches/traffic sources in YouTube Studio. Pick the week's topics from these; keep the list in `state/trends.json` with the date.
+2. **Script:** the main search phrase is spoken (or shown, kids) in the first 5 seconds and once more mid-video. Suspense rules of 0r still apply.
+3. **Title:** main search phrase first, then the curiosity hook; ≤ 60 characters; no clickbait the video does not pay off. Kids: the series name + episode + the question (e.g. "Pip's Money Club Ep 3: Where Did the Coins Go?").
+4. **Description and tags:** first 2 lines = the main phrase in a natural sentence + the matching moneyviel.com link (main channel only; kids: no links that lead to purchases); then a 2–3 line summary with 2–3 related phrases; chapters for long videos (0:00 first, ≥ 3 chapters, each ≥ 10 s); 5–8 exact-match tags; at most 3 hashtags (#MoneyViel + 2 topic). Never repeat words to stuff keywords.
+5. **Thumbnail (with 0r):** its words never repeat the title; they add the missing half of the question.
+6. **Extras on every upload:** captions uploaded as a proper file made from the script (not auto-captions); every video added to its series playlist (create one if missing, with a searchable playlist title and description); end screen to the next episode/playlist on long videos; main channel only: pinned first comment with a question.
+7. **Weekly learning (Monday report, add to 6e item 6):** for last week's videos read impressions, click-through rate, average view duration and % viewed, traffic sources and top search terms. Write 3 lines in `state/learnings.json`: what worked (keep doing), what did not (stop), one experiment for this week (e.g. a different hook style or title pattern). Apply it to the batch being made. Never repeat a format that lost two weeks running.
+- GATE 1 checks title/description/tags against this list; GATE 2 checks captions, playlist, end screen were really applied in Studio.
+
 ## 0t. SMOOTHNESS IS NON-NEGOTIABLE (founder, 2026-12-01: "no reminder should be needed")
 Measured on a live Short: only 407 of 1,279 frames were unique (~9.5 fps effective), 30+ freezes in 25 s. Cause: live browser screen-recording (Playwright `recordVideo`) drops frames.
 - **Live recording is banned in code:** `make_story.js` and `make_reel.js` now exit with "BLOCKED"; `make_short2.js` runs only with `--frames 60 2`. Never re-enable or work around this. Kids `render.js` defaults to 60 fps ×2; `bigtool.js` renders 60 fps PNG ×2, x264 slow crf 16. Game reels: capture with virtual time (frame-stepped) only; until such a capture exists, do not make game reels — replace them with another format.
