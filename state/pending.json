@@ -9,13 +9,12 @@
   "2026-11-25": "ejUZrAX8QLA -> uXJlwcg4KIs saved 2026-11-25 11:05 IST"
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
- "wp_login": "2026-11-30 19:40 run: opening hpanel.hostinger.com was blocked by the browser permission check; Jetpack share-status + WP comment check skipped. Owner alerted.",
+ "wp_login": "2026-12-01 10:40 run (fired 14:41 IST): hpanel.hostinger.com blocked again by the browser permission check. Skipped: Jetpack share-status for 2554/2303, pending WP comments, mv_tldr backfill, embedding the 8 Leaks video on the 52-Week Challenge page. Owner alerted.",
  "mv_tldr_backfill": "2026-11-30: added mv_tldr/mv_try/mv_quiz to 2264. Next: newest published posts without mv_tldr.",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
-  "todo": [
-   "Related video (Tools Tour) not set on the 7 new Shorts: the upload dialog did not offer the field; set it in each video's Details page when convenient."
-  ]
+  "todo": [],
+  "related_video": "2026-12-01: Related video = Tools Tour set on all 7 Shorts (3-9 Dec)."
  },
  "weekly_numbers_2026-11-30": "YouTube main 22-28 Nov: 353 views (prev week 265), 3.1 watch hours (prev 0.9), +0 net subs (36 total). Top 28d: Ritu & Sameer story 82, Grocery guessing game 51, Piggy catch 39. Browse 63%, external 7%. X/LinkedIn/IG not read (Chrome dropped)."
 }

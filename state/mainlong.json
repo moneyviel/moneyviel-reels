@@ -20,7 +20,13 @@
    "time": "11:00",
    "url": "https://youtu.be/T9ZYV2ktSFQ",
    "spec": "tools/longform/long_leaks.js",
-   "title": "8 Small Money Leaks"
+   "title": "8 Small Money Leaks",
+   "done": {
+    "public": "2026-12-01 confirmed (checked 14:45 IST)",
+    "pinned_comment": "2026-12-01 posted+pinned: 'Which leak did YOU spot in your own month? Comment your leak score out of 8 👇'",
+    "playlist": "added to MoneyViel Free Money Tools (2026-12-01)",
+    "embedded_pages": "PENDING: 52-Week Challenge tool page embed needs wp-admin (hPanel blocked by browser permission check 2026-12-01)"
+   }
   }
  ]
 }
