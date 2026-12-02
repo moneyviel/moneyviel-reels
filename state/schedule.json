@@ -425,6 +425,26 @@
      "post_id": 2678
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Buffett tribute extras",
+   "items": [
+    {
+     "date": "2026-12-03",
+     "kind": "tribute",
+     "title": "Remembering Warren Buffett: 5 Simple Money Habits",
+     "short_url": "https://youtube.com/shorts/0B01R4ywxxY",
+     "post_id": 2684
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "kids special",
+     "title": "The Boy Who Saved His Coins",
+     "short_url": "https://youtube.com/shorts/o0fKP4p8LSc",
+     "post_id": 2685
+    }
+   ]
   }
  ],
  "force_next_batch": false,

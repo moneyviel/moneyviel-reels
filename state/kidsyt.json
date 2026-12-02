@@ -230,5 +230,16 @@
    "spec": "tools/kids/big/ba002.js",
    "extras": "4K60, smooth_check PASS (19134 unique frames, 0 freezes), thumbnail 'Oh no, the STORM!', English captions file, playlist Big Adventures, made for kids, 8 tags"
   }
+ ],
+ "specials": [
+  {
+   "id": "sp001",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "title": "The Boy Who Saved His Coins",
+   "short_url": "https://youtube.com/shorts/o0fKP4p8LSc",
+   "post_id": 2685,
+   "note": "Buffett tribute special (founder request), not an episode number"
+  }
  ]
 }
