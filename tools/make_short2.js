@@ -75,7 +75,7 @@ const step=(js,dur,sfx,snap)=>{T.push({js,dur,sfx,snap});};
 const E=JSON.stringify;
 // hook
 step(`clear();add('<span class="badge">'+${E(esc(spec.label))}+'</span>');add('<div class="emo">'+${E(spec.hook.emoji||'🤔')}+'</div>');add('<div class="big">'+${E(esc(spec.hook.text))}+'</div>')`,Math.max(2.6,readT(spec.hook.text)),'slide','hook');
-if(spec.promise)step(`clear();add('<div class="emo">🎯</div>');add('<div class="mid">'+${E(esc(spec.promise))}+'</div>');add('<div class="small" style="margin-top:14px">Play along. Keep your score ✋</div>')`,Math.min(2.6,Math.max(2.2,readT(spec.promise))),'slide','promise');
+if(spec.promise)step(`clear();add('<div class="emo">'+${E(spec.promise_emoji||'🎯')}+'</div>');add('<div class="mid">'+${E(esc(spec.promise))}+'</div>');add('<div class="small" style="margin-top:14px">'+${E(esc(spec.promise_sub||'Play along. Keep your score ✋'))}+'</div>')`,Math.min(2.6,Math.max(2.2,readT(spec.promise))),'slide','promise');
 let qi=0;
 function countdown(){step(`ring(5)`,1,'tick');for(let k=4;k>=1;k--)step(`rn(${k})`,1,'tick',k===3?'countdown':null);}
 function cardsHtml(opts){return opts.map((o,i)=>`<div class="card${o.v?' sv':''}"><span class="lt">${L[i]}</span><span class="tx">${o.e?o.e+' ':''}${esc(o.t)}</span>${o.v?`<span class="v">${esc(o.v)}</span>`:''}</div>`)}
@@ -112,7 +112,7 @@ for(const s of spec.scenes){
   }
 }
 // end
-step(`clear();pill('');add('<div class="emo">🏆</div>')`,0.6,'level');
+step(`clear();pill('');add('<div class="emo">'+${E((spec.end&&spec.end.emoji)||'🏆')}+'</div>')`,0.6,'level');
 spec.end.lines.forEach((l,i)=>step(`add('<div class="mid" style="margin-bottom:14px">'+${E(esc(l))}+'</div>')`,1.1,null));
 step(`add('<div class="badge" style="font-size:22px;padding:8px 18px;margin-top:10px">'+${E(esc(spec.end.cta))}+'</div>')`,3.2,null,'end');
 step(`clear();add('<span class="badge">'+${E(esc(spec.label))}+'</span>');add('<div class="emo">'+${E(spec.hook.emoji||'🤔')}+'</div>');add('<div class="big">'+${E(esc(spec.hook.text))}+'</div>')`,0.9,null);

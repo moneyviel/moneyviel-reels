@@ -1,6 +1,6 @@
 {
  "format": "question",
- "label": "MR. HOOT REMEMBERS",
+ "label": "A MONEY TRIBUTE",
  "hook": {
   "text": "Could YOU live like Warren Buffett?",
   "emoji": "🕯️"
@@ -47,6 +47,9 @@
    "Patience. Simple living.",
    "Giving back. 💛"
   ],
-  "cta": "Pick YOUR habit 👇"
- }
+  "cta": "Pick YOUR habit 👇",
+  "emoji": "🕯️"
+ },
+ "promise_emoji": "💛",
+ "promise_sub": "Play along with his habits 🙂"
 }
