@@ -19,7 +19,13 @@ const html=`<!doctype html><meta charset=utf-8>${VSHIM}<style>
 @font-face{font-family:P;src:url(file://${__dirname}/longform/Poppins-Medium.ttf);font-weight:500}
 html{zoom:2}html,body{margin:0;width:540px;height:960px;overflow:hidden;font-family:P,"Noto Color Emoji",sans-serif;font-weight:700;color:#fff}
 body{background:#1b1340}
-.orb{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(123,63,160,.35),rgba(123,63,160,0) 70%)}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(123,63,160,.35),rgba(123,63,160,0) 70%);animation:drift 14s ease-in-out infinite alternate}
+.orb.b{animation-duration:11s;animation-direction:alternate-reverse}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}100%{transform:translate(60px,-80px) scale(1.15)}}
+.pt{position:absolute;width:4px;height:4px;border-radius:50%;background:rgba(255,212,122,.55);animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-760px);opacity:0}}
+#stage{animation:push 9s ease-in-out infinite alternate;transform-origin:30% 40%}
+@keyframes push{0%{transform:scale(1)}100%{transform:scale(1.025)}}
 #top{position:absolute;left:40px;right:90px;top:190px;height:34px;display:flex;align-items:center;justify-content:space-between}
 #top img{height:24px}
 #pill{background:#2d2266;border:2px solid #ffb020;border-radius:999px;padding:3px 12px;font-size:15px;color:#ffd47a;opacity:0;transition:opacity .4s}
@@ -47,7 +53,7 @@ body{background:#1b1340}
 .phone{font-size:20px;color:#cfc8f0;margin-bottom:12px;font-weight:500}
 .yn{float:right;font-size:20px;color:#ffd47a;margin-left:8px}
 </style><body>
-<div class="orb" style="width:420px;height:420px;left:-160px;top:40px"></div><div class="orb" style="width:360px;height:360px;right:-140px;bottom:60px"></div>
+<div class="orb" style="width:420px;height:420px;left:-160px;top:40px"></div><div class="orb b" style="width:360px;height:360px;right:-140px;bottom:60px"></div><div class="pt" style="left:10px;top:860px;animation-duration:9s;animation-delay:-0.0s"></div><div class="pt" style="left:83px;top:897px;animation-duration:16s;animation-delay:-1.7s"></div><div class="pt" style="left:156px;top:934px;animation-duration:15s;animation-delay:-3.4s"></div><div class="pt" style="left:229px;top:881px;animation-duration:14s;animation-delay:-5.1s"></div><div class="pt" style="left:302px;top:918px;animation-duration:13s;animation-delay:-6.8s"></div><div class="pt" style="left:375px;top:865px;animation-duration:12s;animation-delay:-8.5s"></div><div class="pt" style="left:448px;top:902px;animation-duration:11s;animation-delay:-1.2s"></div><div class="pt" style="left:521px;top:939px;animation-duration:10s;animation-delay:-2.9s"></div><div class="pt" style="left:74px;top:886px;animation-duration:9s;animation-delay:-4.6s"></div><div class="pt" style="left:147px;top:923px;animation-duration:16s;animation-delay:-6.3s"></div><div class="pt" style="left:220px;top:870px;animation-duration:15s;animation-delay:-8.0s"></div><div class="pt" style="left:293px;top:907px;animation-duration:14s;animation-delay:-0.7s"></div><div class="pt" style="left:366px;top:944px;animation-duration:13s;animation-delay:-2.4s"></div><div class="pt" style="left:439px;top:891px;animation-duration:12s;animation-delay:-4.1s"></div>
 <div id="top"><img src="${logo}"><span id="pill"></span></div>
 <div id="stage"></div>
 <div id="foot">© MoneyViel · moneyviel.com</div>

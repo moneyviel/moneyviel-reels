@@ -1,0 +1,52 @@
+{
+ "format": "question",
+ "label": "MR. HOOT REMEMBERS",
+ "hook": {
+  "text": "Could YOU live like Warren Buffett?",
+  "emoji": "🕯️"
+ },
+ "promise": "Remembering Warren Buffett, 1930–2026",
+ "scenes": [
+  {
+   "type": "question",
+   "q": "Where did Warren Buffett live for over 60 years?",
+   "options": [
+    {
+     "t": "A huge mansion",
+     "e": "🏰"
+    },
+    {
+     "t": "One simple family house",
+     "e": "🏠"
+    },
+    {
+     "t": "A new home every year",
+     "e": "🏗️"
+    }
+   ],
+   "answer": 1,
+   "why": "Bought in 1958, and he stayed. Simple living."
+  },
+  {
+   "type": "rate",
+   "items": [
+    "I think long term",
+    "I read a little daily",
+    "I avoid costly card debt",
+    "I help or give back"
+   ],
+   "meaning": [
+    "3–4: Buffett-style! 💛",
+    "1–2: Add one more",
+    "0: Start with one today"
+   ]
+  }
+ ],
+ "end": {
+  "lines": [
+   "Patience. Simple living.",
+   "Giving back. 💛"
+  ],
+  "cta": "Pick YOUR habit 👇"
+ }
+}

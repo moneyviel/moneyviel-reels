@@ -66,7 +66,7 @@
   window.KIT = function (spec) {
     let t = 0; const scenes = [], sfx = [];
     spec.beats.forEach(b => { const B = BEAT[b.k](b); scenes.push({ t0: t, t1: t + B.dur, draw: (ts) => B.draw(ts) }); B.sfx.forEach(([a, k]) => sfx.push([+(t + a).toFixed(2), k])); t += B.dur; });
-    window.EP = { no: spec.no, title: spec.title, bg: BG[spec.bg || 'sky'] || spec.bg, scenes, sfx, duration: +t.toFixed(2), outro: +(t - 3).toFixed(2), spec,
+    window.EP = { no: spec.no, badge: spec.badge, title: spec.title, bg: BG[spec.bg || 'sky'] || spec.bg, scenes, sfx, duration: +t.toFixed(2), outro: +(t - 3).toFixed(2), spec,
       decor: (tt) => { let s = ''; [[80, 300, 1], [700, 420, 1.3], [300, 1000, 1.1]].forEach(([x, y, k], i) => { x = (x + tt * 20 * (i + 1)) % 1300 - 150; s += `<g transform="translate(${x},${y}) scale(${k})" fill="#fff" opacity=".7"><circle r="50"/><circle cx="55" cy="-20" r="65"/><circle cx="120" r="50"/><rect width="120" height="50"/></g>`; }); return s; } };
   };
 })();

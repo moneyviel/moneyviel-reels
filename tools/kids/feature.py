@@ -21,5 +21,5 @@ y=110
 for i,l in enumerate(lines):
     d.text((40,y),l,font=F(70),fill=(59,31,143) if i==0 else (224,64,143));y+=84
 d.text((44,y+20),"A money story for kids",font=F(38),fill=(43,29,58))
-d.rounded_rectangle((40,y+90,300,y+160),radius=35,fill=(59,31,143));d.text((68,y+98),f"Episode {n}",font=F(42),fill='white')
+d.rounded_rectangle((40,y+90,300,y+160),radius=35,fill=(59,31,143));d.text((68,y+98),(f"Episode {n}" if n.isdigit() else "Special"),font=F(42),fill='white')
 bg.save(out,quality=88)
