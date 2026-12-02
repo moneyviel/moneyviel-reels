@@ -17,5 +17,17 @@
   "related_video": "2026-12-01: Related video = Tools Tour set on all 7 Shorts (3-9 Dec)."
  },
  "weekly_numbers_2026-11-30": "YouTube main 22-28 Nov: 353 views (prev week 265), 3.1 watch hours (prev 0.9), +0 net subs (36 total). Top 28d: Ritu & Sameer story 82, Grocery guessing game 51, Piggy catch 39. Browse 63%, external 7%. X/LinkedIn/IG not read (Chrome dropped).",
- "2026-12-02_evening": "Done ~21:35 IST after owner reconnected Chrome: X video + link reply + 2 kids posts, LinkedIn Page video, Quora Space post (image, link, NFR), pinned question. Still open: Jetpack share-status for 2558/2307/2311 (hPanel blocked by permission check), mv_tldr backfill (needs wp-admin)."
+ "2026-12-02_evening": "Done ~21:35 IST after owner reconnected Chrome: X video + link reply + 2 kids posts, LinkedIn Page video, Quora Space post (image, link, NFR), pinned question. Still open: Jetpack share-status for 2558/2307/2311 (hPanel blocked by permission check), mv_tldr backfill (needs wp-admin).",
+ "special_buffett_tribute": {
+  "requested": "2026-12-02 22:18 IST by the founder",
+  "status": "TODO",
+  "why": "Warren Buffett died on Tue 1 Dec 2026 (Berkshire Hathaway confirmed; age 96). Two respectful, inspiring tribute videos, published within 24-48 h.",
+  "main": "Main channel Short, 45-60 s, narrated by Mr. Hoot with the Viel Family (CAST.md): '5 money habits Warren Buffett lived by' - patience (time does the heavy lifting), living below your means (same modest house for decades), reading every day, staying away from costly debt, giving back (pledged most of his fortune to charity). One action viewers can take today. Respectful opening line (e.g. 'Remembering Warren Buffett, 1930-2026'). Title/description/tags per RUNBOOK 0u (e.g. 'Warren Buffett's 5 Money Habits | Remembering the Oracle of Omaha'), calm respectful thumbnail per 0r (no shock/sad clickbait), website post + all usual sharing. Publish ASAP (same day if possible, else next 7:30 PM slot).",
+  "kids": "Kids channel Short (current cast: Granny Owl tells Piggu & Sikka; Duggu/Chia/Mr. Hoot NOT before 1 Jan): 'The boy who saved his coins' - a boy long ago who delivered newspapers, saved his coins patiently, grew up very good with money and gave most of it away to help others. No death, no sadness, no stocks/investing, no real photos, 'coins' only, kids rules of 2a. Gentle last line: 'His name was Warren Buffett.' Kids website post too. Publish at the next 6:00 PM kids slot or as an extra Short.",
+  "rules": "No real photos, video or voice of Buffett (our original characters and text only). Quotes only if verified word-for-word on berkshirehathaway.com letters or equally reliable sources; otherwise paraphrase without quotation marks and without attributing a quote. No stock tips, no Berkshire share talk (SEBI-safe, founder's equity-research job). Facts checked by web search before use. FULL quality per 0r, 0s, 0t, 0u: 4K, 60 fps, frame-stepped, smooth_check PASS, thumbnails, captions, playlist. Interactive, engaging, exciting, attractive, respectful, motivating, inspiring. GATE 1 and GATE 2 as always.",
+  "todo": [
+   "main tribute Short + post + sharing",
+   "kids tribute Short + kids post"
+  ]
+ }
 }
