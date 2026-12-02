@@ -412,6 +412,19 @@
      "post_id": 2671
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Big Adventure 2",
+   "items": [
+    {
+     "date": "2026-12-09",
+     "kind": "big",
+     "title": "Granny's Rainy Day Jar",
+     "url": "https://youtu.be/8dbzMAhUM1s",
+     "post_id": 2678
+    }
+   ]
   }
  ],
  "force_next_batch": false,
@@ -420,7 +433,7 @@
  "kidsyt_last_ep": 22,
  "kidsyt_last_long": "2026-12-05",
  "main_long_last_date": "2026-12-01",
- "big_last_date": "2026-12-05",
- "big_last_no": 1,
+ "big_last_date": "2026-12-09",
+ "big_last_no": 2,
  "main_long_autopilot": false
 }

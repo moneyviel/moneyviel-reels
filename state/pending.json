@@ -9,8 +9,8 @@
   "2026-11-25": "ejUZrAX8QLA -> uXJlwcg4KIs saved 2026-11-25 11:05 IST"
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
- "wp_login": "2026-12-01 ~20:30 IST: hPanel still blocked by the browser permission check; owner confirmed WordPress is logged in in the MoneyViel Chrome, so wp-admin was reached directly with his session. Done: Jetpack check 2556/2305 all OK, spam 4539, mv_tldr backfill 2117 + 2115.",
- "mv_tldr_backfill": "2026-12-01: added mv_tldr/mv_try/mv_quiz to 2593, 2262, 2260, 2117, 2115. Next: 2480 (product post), 2109, 2107...",
+ "wp_login": "2026-12-02 10:40 run: hPanel still blocked by the browser permission check; WordPress reached directly with the owner's logged-in session (as on 1 Dec).",
+ "mv_tldr_backfill": "2026-12-02: added mv_tldr/mv_try/mv_quiz to 2109, 2107, 2105. Next: 2480 (product post, skipped so far), 2094, 2087, 2072...",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [],
