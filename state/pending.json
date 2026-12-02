@@ -9,7 +9,7 @@
   "2026-11-25": "ejUZrAX8QLA -> uXJlwcg4KIs saved 2026-11-25 11:05 IST"
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
- "wp_login": "2026-12-02: owner set the new login route: wordpress.com/log-in -> Continue (moneyvielcom) -> email link if asked -> WP Admin. Tested OK (session was alive, no email needed). hPanel route retired.",
+ "wp_login": "2026-12-02 15:10 IST: owner's WordPress.com email-link login tested: WordPress.com login OK (link from Gmail), but moneyviel.com/wp-admin still shows its own password page (no 'Log in with WordPress.com' button; Jetpack SSO off). Waiting for owner: log in to wp-admin once and turn on Jetpack > Settings > Security > 'Log in with WordPress.com'.",
  "mv_tldr_backfill": "2026-12-02: added mv_tldr/mv_try/mv_quiz to 2109, 2107, 2105. Next: 2480 (product post, skipped so far), 2094, 2087, 2072...",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
