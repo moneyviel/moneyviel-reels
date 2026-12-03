@@ -123,7 +123,7 @@
      "title": "Rosa's order of wishes",
      "previously": "Previously: five wishes, one broken fridge, and ₹90,000 in the pot.",
      "scene": "The notebook page rewritten as a plan with small gold pots.",
-     "text": "1) Clear the card (₹40,000): it costs about ₹1,200 a month to wait. 2) Fridge (₹30,000): a need for the whole family's kitchen, so it comes from the family pot. Victor and Mira's emergency fund is still thin, so it stays for their own emergencies. ₹20,000 left goes to Nia's laptop. 3) From the ₹10,000 the family sets aside each month: about ₹4,200 to the laptop (ready by June), ₹3,000 to the trip (ready in 10 months), ₹2,800 to the emergency fund. Ronnie's phone waits. Ronnie: 'It's used to waiting. It's on 2%.'",
+     "text": "1) Clear the card (₹40,000): it costs about ₹1,200 a month to wait.\n2) Fridge (₹30,000): a need for the whole family's kitchen, so it comes from the family pot. Victor and Mira's emergency fund is still thin, so it stays for their own emergencies. ₹20,000 left goes to Nia's laptop.\n3) From the ₹10,000 the family sets aside each month: about ₹4,200 to the laptop (ready by June), ₹3,000 to the trip (ready in 10 months), ₹2,800 to the emergency fund.\nRonnie's phone waits. Ronnie: 'It's used to waiting. It's on 2%.'",
      "question": "If only one could happen on time, would YOU choose Nia's laptop or the grandparents' trip?",
      "cliffhanger": "Ronnie looks at his phone again. The big year-end sale starts tomorrow.",
      "pin_title": "How to Prioritise Money Goals as a Family, Ep 5 | Mr. Hoot's Money Stories",
@@ -168,7 +168,11 @@
      "date": "2026-12-03",
      "verdict": "FIX (4 wording/logic fixes + 1 nit) - all applied; arithmetic recomputed correct. Both reviews passed after fixes."
     }
-   ]
+   ],
+   "accent_hex": "#E9B949",
+   "motif_emoji": "📒",
+   "series_name": "Grandma Rosa's Wish List",
+   "slug": "rosa-wishlist"
   }
  ],
  "next": "Ronnie's first paycheck (post 2663) saga Mon 14 - Sun 20 Dec, schedule by Sat 12 Dec (accent: blue, motif: payslip)"
