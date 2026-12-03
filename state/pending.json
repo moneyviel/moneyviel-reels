@@ -43,5 +43,19 @@
   "status": "DONE 3 Dec 21:45 IST: all 10 pins scheduled and verified.",
   "todo": "Sat 5 Dec evening: HEAD-check episode link; daily: confirm pin went live. Next saga: Ronnie (schedule by Sat 12 Dec)."
  },
- "run_2026-12-03_evening": "X: 2684 video+link, 2645 video+link, 2685 + 2653 kids posts. LinkedIn Page videos 2684, 2645. Quora Space posts 2684, 2645 (image, link, NFR). Pinned questions on 0B01R4ywxxY + mt3oak_rDnU. Jetpack IG retry 2685 OK. No new comments (YouTube, X, LinkedIn, website). Not done: native IG/FB Reels + Stories, Threads video, YouTube Post (Wed), X helpful replies, Quora daily draft answer, FB group drafts."
+ "run_2026-12-03_evening": "X: 2684 video+link, 2645 video+link, 2685 + 2653 kids posts. LinkedIn Page videos 2684, 2645. Quora Space posts 2684, 2645 (image, link, NFR). Pinned questions on 0B01R4ywxxY + mt3oak_rDnU. Jetpack IG retry 2685 OK. No new comments (YouTube, X, LinkedIn, website). Not done: native IG/FB Reels + Stories, Threads video, YouTube Post (Wed), X helpful replies, Quora daily draft answer, FB group drafts.",
+ "run_2026-12-03_evening_followup": {
+  "done": "Quora 1.30 crore draft: PV-annuity formula image restored (not posted). Pinterest Rosa saga: 10 pins scheduled 4-13 Dec 8 PM, verified. FB+IG reels for 2684 + 2645 (live on IG), FB+IG story (sinking fund poll frame), Threads native videos for both.",
+  "stopped": "~22:20 IST: X helpful replies - a misplaced click put the typed reply into the X page as keyboard shortcuts (opened many About-X tabs); Chrome then stopped responding. Mukesh asked to check The Money Buddy post (https://x.com/The_Money_Buddy/status/2128188185326793032) for any accidental like/repost/follow and close the extra tabs.",
+  "todo": [
+   "3 X helpful replies (texts reviewed: see below) once Chrome responds",
+   "Facebook groups shortlist (state/fb_groups.json) + 1 draft",
+   "Threads bio back to the standard bio (RUNBOOK 0n)"
+  ],
+  "x_replies_reviewed": {
+   "https://x.com/The_Money_Buddy/status/2128188185326793032": "Stocks can be down right when you need the cash, and a job loss often comes in a downturn. That's why many planners suggest 3–6 months of expenses in cash first, and investing beyond that. Selling in a dip to pay rent is the costly part. Education only, not advice.",
+   "https://x.com/Sam7will/status/2128470459226173700": "A bank account is safer from theft or fire, can earn a little interest, and in many countries deposits are insured up to a limit. A box is handy for coins and short goals, but easy to dip into. Many people use both: box for change, bank for savings. Education only, not advice.",
+   "https://x.com/Sheru_Katte/status/2128354884865098103": "Great list. One more that helps: keep a separate pot for yearly bills (insurance renewal, fees, festivals). Add them up, divide by 12, and save that monthly. That way those bills don't eat into your emergency fund."
+  }
+ }
 }
