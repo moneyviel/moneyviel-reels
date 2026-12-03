@@ -333,5 +333,34 @@
   "linkedin": "skipped (kids post)",
   "quora": "skipped (kids post)",
   "date": "2026-12-02"
+ },
+ "2684": {
+  "x": "https://x.com/moneyvielcom/status/2128494080447660035",
+  "x_note": "native video post (1080p copy of social-queue 2026-12-03-tribute.mp4, file upload)",
+  "x_link_reply": "https://x.com/moneyvielcom/status/2128494225876812095",
+  "pinned_question": "posted + pinned on Short 0B01R4ywxxY 2026-12-03 ~19:50 IST",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-03"
+ },
+ "2645": {
+  "x": "https://x.com/moneyvielcom/status/2128494409549480343",
+  "x_note": "native video post (social-queue 2026-12-03-word.mp4, file upload)",
+  "x_link_reply": "https://x.com/moneyvielcom/status/2128494543914045641",
+  "pinned_question": "posted + pinned on Short mt3oak_rDnU 2026-12-03 ~19:52 IST",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-03"
+ },
+ "2685": {
+  "x": "https://x.com/moneyvielcom/status/2128494652034814264",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "IG failed first (media fetch), retried via share-post API 19:45 IST: success",
+  "date": "2026-12-03"
+ },
+ "2653": {
+  "x": "https://x.com/moneyvielcom/status/2128494758817653038",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "date": "2026-12-03"
  }
 }
