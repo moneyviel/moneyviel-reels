@@ -1,5 +1,3 @@
-> **FOUNDER'S INSTRUCTION FOR THE RUN STARTED BY HAND ON 2 DEC 2026, ~22:20 IST:** do ONLY the Warren Buffett tribute videos in `state/pending.json` -> `special_buffett_tribute` (both Shorts, their posts and sharing). Skip every other step (new batch, queues, weekly checks, other sharing) in that run. Scheduled runs from 3 Dec 10:40 AM onward work normally and remove this note once the tribute todos are done.
-
 # MoneyViel weekly content runbook (for the scheduled task)
 
 **Golden rule: when in doubt, don't publish. Hold the item, explain why in `state/held.json`, and tell the owner. Nothing goes live without passing GATES 1–3.**
