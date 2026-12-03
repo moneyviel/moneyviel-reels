@@ -1,0 +1,17 @@
+{
+ "2072": {
+  "mv_tldr": "Start Here puts every MoneyViel guide into 6 steps, in real-life order.\nThe steps: Mindset, Plan & Budget, Save, Get Debt-Free, Protect, Grow.\nBuild an emergency fund before you invest.\nFind your step, read one guide, take one small action a week.",
+  "mv_try": "Open the Start Here page, find the step you are on today, and read just one guide from it.",
+  "mv_quiz": [{"q":"In the 6-step Money Journey, which step comes right after Plan & Budget?","o":["Grow (invest)","Save (emergency fund)","Protect (insurance)"],"a":1,"why":"Save comes next: build an emergency fund before anything else."},{"q":"What is the best way to use the 6 steps?","o":["Do all six this week","Find your step and take one small action","Start with Grow"],"a":1,"why":"Find the step you are on, read one guide and take one small action, then the next."}]
+ },
+ "2087": {
+  "mv_tldr": "Five free MoneyViel tools: Daily Quiz, Health Score, SIP, EMI, Emergency Fund.\nNo sign-up, no app, and nothing you type is stored.\nThe Health Score gives a score out of 100 plus actions to improve it.\nThe EMI calculator shows a loan's real cost and the effect of one extra EMI.",
+  "mv_try": "Take the 10-question Financial Health Score today and note the one action it says will help you most.",
+  "mv_quiz": [{"q":"What do you get from the Financial Health Score?","o":["A loan offer","A score out of 100 plus actions","A credit report"],"a":1,"why":"10 quick questions give a score out of 100 and the actions that help most."},{"q":"Do these MoneyViel tools need a sign-up?","o":["Yes, an account","Only an app download","No, and nothing you type is stored"],"a":2,"why":"They are free, need no sign-up or download, and store nothing you type."}]
+ },
+ "2094": {
+  "mv_tldr": "The MoneyViel Arcade has 7 free games that teach real money skills.\nPlay on your phone: no sign-up, no download.\nBudget Boss: survive 6 months on a ₹50,000 salary.\nYour best score saves on your phone, so you can beat it tomorrow.",
+  "mv_try": "Play one round of Needs vs Wants (12 items, 45 seconds) and see how many you sort correctly.",
+  "mv_quiz": [{"q":"In Budget Boss, how long must you survive on a ₹50,000 salary?","o":["1 month","6 months","1 year"],"a":1,"why":"Budget Boss asks you to survive 6 months, with surprise costs along the way."},{"q":"In Piggy Catch, what should your piggy bank dodge?","o":["Savings and insurance","Impulse buys, card debt and scams","Emergency funds"],"a":1,"why":"Catch savings, emergency funds and insurance; dodge impulse buys, card debt and scams."}]
+ }
+}

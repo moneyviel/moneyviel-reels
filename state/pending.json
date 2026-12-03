@@ -9,15 +9,15 @@
   "2026-11-25": "ejUZrAX8QLA -> uXJlwcg4KIs saved 2026-11-25 11:05 IST"
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
- "wp_login": "2026-12-02 15:20 IST: login route fixed and tested (owner's steps): hPanel page -> WordPress.com Continue/email link -> hPanel WP Admin button -> wp-admin dashboard OK. hPanel loads again.",
- "mv_tldr_backfill": "2026-12-02: added mv_tldr/mv_try/mv_quiz to 2109, 2107, 2105. Next: 2480 (product post, skipped so far), 2094, 2087, 2072...",
+ "wp_login": "2026-12-03: hPanel route retired (blocked by the permission check). Owner logged in once with Remember Me; Code Snippet 20 keeps it for 1 year with weekly renewal. Runs open moneyviel.com/wp-admin directly (RUNBOOK section 6).",
+ "mv_tldr_backfill": "2026-12-03: added mv_tldr/mv_try/mv_quiz to 2072, 2087, 2094 (GATE 1 PASS). Next: 1931, 1748, 1694... (2480 product post still skipped).",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [],
   "related_video": "2026-12-01: Related video = Tools Tour set on all 7 Shorts (3-9 Dec)."
  },
  "weekly_numbers_2026-11-30": "YouTube main 22-28 Nov: 353 views (prev week 265), 3.1 watch hours (prev 0.9), +0 net subs (36 total). Top 28d: Ritu & Sameer story 82, Grocery guessing game 51, Piggy catch 39. Browse 63%, external 7%. X/LinkedIn/IG not read (Chrome dropped).",
- "2026-12-02_evening": "Done ~21:35 IST after owner reconnected Chrome: X video + link reply + 2 kids posts, LinkedIn Page video, Quora Space post (image, link, NFR), pinned question. Still open: Jetpack share-status for 2558/2307/2311 (hPanel blocked by permission check), mv_tldr backfill (needs wp-admin).",
+ "2026-12-02_evening": "Done ~21:35 IST after owner reconnected Chrome: X video + link reply + 2 kids posts, LinkedIn Page video, Quora Space post (image, link, NFR), pinned question. Resolved 2026-12-03 ~12:00 IST: Jetpack share-status success (FB/IG/Threads) for 2558/2307/2311/2556/2305; mv_tldr backfill done.",
  "special_buffett_tribute": {
   "requested": "2026-12-02 22:18 IST by the founder",
   "status": "SCHEDULED 2 Dec ~23:45 IST; only sharing left (after it goes live)",
