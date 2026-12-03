@@ -1,0 +1,16 @@
+[
+ {
+  "date": "2026-12-03",
+  "question": "Why do some people in India struggle with credit card debt, and what strategies can help them avoid this trap?",
+  "link": "https://www.quora.com/unanswered/Why-do-some-people-in-India-struggle-with-credit-card-debt-and-what-strategies-can-help-them-avoid-this-trap",
+  "draft_file": "state/quora/2026-12-03-india-credit-card-debt.md",
+  "status": "saved as Quora draft (MoneyViel), waiting for Mukesh to tap Post",
+  "reviewer1": "FIX (4 wording edits, maths + RBI facts confirmed) -> applied",
+  "reviewer2": "PASS",
+  "sources": [
+   "https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx?id=12300",
+   "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12620",
+   "https://www.icici.bank.in/personal-banking/blogs/card/credit-card/interest-rates (rate + GST example only; not named in answer)"
+  ]
+ }
+]
