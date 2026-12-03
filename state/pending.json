@@ -40,8 +40,8 @@
  "growth_0v_2026-12-03_morning": "Done: Pinterest pin (2558, new board Budgeting), FB+IG Story (split rent), Quora draft answer (credit card debt India, double PASS). Comments: none new on YouTube main, X, LinkedIn Page. Skipped: X helpful replies (X automation rules forbid automated keyword-search replies; asked Mukesh), Facebook groups (needs browsing as the Page in groups; not started), YouTube Post (Mon/Wed/Fri only), Reels (today's Shorts not public yet; evening run). Still blocked: hPanel/wp-admin by the permission check, so Jetpack share-status for 2558/2307/2311 and mv_tldr backfill remain open.",
  "pinterest_saga_start": {
   "requested": "2026-12-03 11:49 IST by the founder",
-  "status": "Arc written + double-reviewed 3 Dec 20:40 IST (state/pinterest_saga.json). Pins not made/scheduled yet: next run (4 Dec 10:40) makes art + schedules; T1 due Fri 4 Dec 8 PM.",
-  "todo": "First saga = Grandma Rosa wish list (tools/CAST.md, post 2649) per RUNBOOK 0v saga rules. Schedule 3 teaser pins ('A new Viel Family story starts Monday', each revealing a little more, no spoilers) for Fri 4, Sat 5, Sun 6 Dec at 8:00 PM IST, then all 7 episodes Mon 7 to Sun 13 Dec at 8:00 PM IST, board 'Mr. Hoot and the Viel Family'. Verify the scheduled list; record everything in state/pinterest_saga.json. Ronnie's first paycheck saga = Mon 14 to Sun 20 Dec (schedule by Sat 12 Dec)."
+  "status": "DONE 3 Dec 21:45 IST: all 10 pins scheduled and verified.",
+  "todo": "Sat 5 Dec evening: HEAD-check episode link; daily: confirm pin went live. Next saga: Ronnie (schedule by Sat 12 Dec)."
  },
  "run_2026-12-03_evening": "X: 2684 video+link, 2645 video+link, 2685 + 2653 kids posts. LinkedIn Page videos 2684, 2645. Quora Space posts 2684, 2645 (image, link, NFR). Pinned questions on 0B01R4ywxxY + mt3oak_rDnU. Jetpack IG retry 2685 OK. No new comments (YouTube, X, LinkedIn, website). Not done: native IG/FB Reels + Stories, Threads video, YouTube Post (Wed), X helpful replies, Quora daily draft answer, FB group drafts."
 }

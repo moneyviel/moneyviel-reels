@@ -9,7 +9,7 @@
   },
   {
    "story": "Grandma Rosa's Wish List Notebook",
-   "status": "ARC WRITTEN + double-reviewed (all fixes applied) 3 Dec evening. TODO 4 Dec 10:40 run (before T1 at 8 PM): make 10 pins 1000x1500 in the wedding-saga look (gold accent + gold notebook motif, badge + title top, scene middle, question bottom, MoneyViel logo), GATE 2 fresh-eyes check, upload to board 'Mr. Hoot's Money Stories', schedule T1-T3 (4-6 Dec) + Ep1-7 (7-13 Dec) at 8:00 PM IST, verify the scheduled list. Wedding pin art source not in repo; Pinterest images can't be viewed here without screenshots.",
+   "status": "SCHEDULED 3 Dec ~21:45 IST: T1-T3 (4-6 Dec) + Ep1-7 (7-13 Dec), 8:00 PM IST, board Mr. Hoot's Money Stories; verified on /moneyviel/scheduled-pins/ (10 pins, right order/dates). Later runs: confirm each day's pin went live. After Sat 5 Dec 19:30 HEAD-check the episode link (post 2649).",
    "question": "Five wishes, one family, ₹90,000 in the pot: can the Viels make the right wishes come true without new debt?",
    "stake": "Nia's college laptop by June, the grandparents' trip to old friends, Victor's card balance, Ronnie's phone, and the couple's emergency fund - more wishes than money.",
    "accent": "gold #E9B949 on MoneyViel navy #1b1340",
@@ -40,7 +40,8 @@
      "text": "Old family wishes from when her children were small, each with a price tag. This week, the grown-ups have to write in it too.",
      "question": "What would YOUR family write in it?",
      "pin_title": "A New Viel Family Money Story Starts Monday | Mr. Hoot's Money Stories",
-     "desc": "Grandma Rosa's wish list notebook is back. A 7-part family money story about wishes, price tags and choosing what comes first. New episode every evening from Monday. Characters are fictional; education only."
+     "desc": "Grandma Rosa's wish list notebook is back. A 7-part family money story about wishes, price tags and choosing what comes first. New episode every evening from Monday. Characters are fictional; education only.",
+     "scheduled": "2026-12-04 20:00 IST"
     },
     {
      "id": "T2",
@@ -51,7 +52,8 @@
      "text": "She never said 'no' to a wish. She said: 'Let's put a price tag on it.'",
      "question": "Do YOU know the real price of your biggest wish?",
      "pin_title": "Every Wish Gets a Price Tag: Grandma Rosa's Money Rule | Mr. Hoot's Money Stories",
-     "desc": "The money rule that raised a whole family: no wish is refused, but every wish gets a price tag and a plan. The Viel Family wish list story starts Monday. Education only."
+     "desc": "The money rule that raised a whole family: no wish is refused, but every wish gets a price tag and a plan. The Viel Family wish list story starts Monday. Education only.",
+     "scheduled": "2026-12-05 20:00 IST"
     },
     {
      "id": "T3",
@@ -62,7 +64,8 @@
      "text": "A laptop, a trip, a phone, a card balance and a safety net. Not enough for all of them.",
      "question": "Which wish would YOU put first?",
      "pin_title": "Five Wishes, One Family Budget | Mr. Hoot's Money Stories",
-     "desc": "Tomorrow the Viel Family opens Grandma Rosa's notebook and finds more wishes than money. Follow the 7-part story, one episode each evening. Amounts in ₹. The same maths works in any currency. Education only."
+     "desc": "Tomorrow the Viel Family opens Grandma Rosa's notebook and finds more wishes than money. Follow the 7-part story, one episode each evening. Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-06 20:00 IST"
     },
     {
      "id": "Ep1",
@@ -75,7 +78,8 @@
      "question": "Would YOU put your family's money wishes on one shared list, or keep them private?",
      "cliffhanger": "Then Rosa adds up the price tags.",
      "pin_title": "Wish List with Price Tags for the Whole Family, Ep 1 | Mr. Hoot's Money Stories",
-     "desc": "Episode 1: Grandma Rosa brings back her wish list notebook, and this time the grown-ups write too. A family money story about choosing what comes first. Education only; characters are fictional."
+     "desc": "Episode 1: Grandma Rosa brings back her wish list notebook, and this time the grown-ups write too. A family money story about choosing what comes first. Education only; characters are fictional.",
+     "scheduled": "2026-12-07 20:00 IST"
     },
     {
      "id": "Ep2",
@@ -88,7 +92,8 @@
      "question": "Clear Victor's whole ₹40,000 card balance now, or clear half and keep ₹20,000 as a cash cushion?",
      "cliffhanger": "Before anyone answers, Ronnie holds up his phone: 'There's a pay-later deal...'",
      "pin_title": "Pay Off the Credit Card or Save for a Goal First? Ep 2 | Mr. Hoot's Money Stories",
-     "desc": "Episode 2: five wishes add up to ₹200,000 and the family pot holds ₹90,000. A ₹40,000 card balance at about 3% a month costs about ₹1,200 a month. Which comes first? Amounts in ₹. The same maths works in any currency. Education only."
+     "desc": "Episode 2: five wishes add up to ₹200,000 and the family pot holds ₹90,000. A ₹40,000 card balance at about 3% a month costs about ₹1,200 a month. Which comes first? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-08 20:00 IST"
     },
     {
      "id": "Ep3",
@@ -101,7 +106,8 @@
      "question": "Pay ₹2,400 a month for 12 months now, or wait and pay ₹25,000 once?",
      "cliffhanger": "Then the kitchen goes quiet. The fridge has stopped humming.",
      "pin_title": "Pay Later or Wait and Pay Cash? The Real Cost, Ep 3 | Mr. Hoot's Money Stories",
-     "desc": "Episode 3: a ₹25,000 phone at ₹2,400 a month for 12 months costs ₹28,800 in total. Is having it today worth ₹3,800? Amounts in ₹. The same maths works in any currency. Education only."
+     "desc": "Episode 3: a ₹25,000 phone at ₹2,400 a month for 12 months costs ₹28,800 in total. Is having it today worth ₹3,800? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-09 20:00 IST"
     },
     {
      "id": "Ep4",
@@ -114,7 +120,8 @@
      "question": "Pay for the fridge from the wish pot, or from Victor and Mira's emergency fund?",
      "cliffhanger": "Rosa picks up her pen. 'Now we put the wishes in order.'",
      "pin_title": "Unexpected Expense: Wish Fund or Emergency Fund? Ep 4 | Mr. Hoot's Money Stories",
-     "desc": "Episode 4: the fridge breaks and costs ₹30,000. Do you use savings meant for wishes or the emergency fund? A family money story about needs vs wants. Amounts in ₹. The same maths works in any currency. Education only."
+     "desc": "Episode 4: the fridge breaks and costs ₹30,000. Do you use savings meant for wishes or the emergency fund? A family money story about needs vs wants. Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-10 20:00 IST"
     },
     {
      "id": "Ep5",
@@ -127,7 +134,8 @@
      "question": "If only one could happen on time, would YOU choose Nia's laptop or the grandparents' trip?",
      "cliffhanger": "Ronnie looks at his phone again. The big year-end sale starts tomorrow.",
      "pin_title": "How to Prioritise Money Goals as a Family, Ep 5 | Mr. Hoot's Money Stories",
-     "desc": "Episode 5: Grandma Rosa orders the wishes: clear costly debt, pay for needs, then a monthly pot for each goal. ₹45,000 laptop by June at about ₹4,200 a month. Amounts in ₹. The same maths works in any currency. Education only."
+     "desc": "Episode 5: Grandma Rosa orders the wishes: clear costly debt, pay for needs, then a monthly pot for each goal. ₹45,000 laptop by June at about ₹4,200 a month. Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-11 20:00 IST"
     },
     {
      "id": "Ep6",
@@ -140,7 +148,8 @@
      "question": "Real bargain or budget breaker: what is YOUR rule for 'today only' sales?",
      "cliffhanger": "Ronnie puts the phone down. 'My first pay comes soon. I'll decide then.' Will he?",
      "pin_title": "Is a Today-Only Sale Really a Saving? Ep 6 | Mr. Hoot's Money Stories",
-     "desc": "Episode 6: ₹5,001 off a phone the plan has no money for yet. A family money story about sale pressure and sticking to a plan. Amounts in ₹. The same maths works in any currency. Education only."
+     "desc": "Episode 6: ₹5,001 off a phone the plan has no money for yet. A family money story about sale pressure and sticking to a plan. Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-12 20:00 IST"
     },
     {
      "id": "Ep7",
@@ -153,7 +162,8 @@
      "question": "Which of YOUR wishes needs a price tag this week?",
      "cliffhanger": "Next Monday: Ronnie's first paycheck lands. ₹20,000. What will he do first?",
      "pin_title": "Family Wish List Money Plan: The Finale | Mr. Hoot's Money Stories",
-     "desc": "Finale: how one family turned five wishes and ₹90,000 into a plan with no new debt. Read the full wish list story and try it with your family on MoneyViel. Amounts in ₹. The same maths works in any currency. Education only, not financial advice."
+     "desc": "Finale: how one family turned five wishes and ₹90,000 into a plan with no new debt. Read the full wish list story and try it with your family on MoneyViel. Amounts in ₹. The same maths works in any currency. Education only, not financial advice.",
+     "scheduled": "2026-12-13 20:00 IST"
     }
    ],
    "reviews": "see 'review_log'",
@@ -172,7 +182,8 @@
    "accent_hex": "#E9B949",
    "motif_emoji": "📒",
    "series_name": "Grandma Rosa's Wish List",
-   "slug": "rosa-wishlist"
+   "slug": "rosa-wishlist",
+   "episode_link": "https://moneyviel.com/learn/smart-money-habits/family-money-grandma-rosa-wish-list-talk/ (WP permalink_template + slug of post 2649; verify 200 after 5 Dec 19:30)"
   }
  ],
  "next": "Ronnie's first paycheck (post 2663) saga Mon 14 - Sun 20 Dec, schedule by Sat 12 Dec (accent: blue, motif: payslip)"
