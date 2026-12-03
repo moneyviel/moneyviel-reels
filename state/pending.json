@@ -46,6 +46,6 @@
  "pinterest_saga_start": {
   "requested": "2026-12-03 11:49 IST by the founder",
   "status": "TODO (top priority)",
-  "todo": "Plan the full Grandma Rosa wish-list saga (tools/CAST.md, post 2649) per RUNBOOK 0v saga rules: 5-7 episodes, adult-level dilemma in each, cliffhangers, maths in code, two reviews; make all pins at highest quality; schedule every episode at once in Pinterest (board 'Mr. Hoot and the Viel Family', one a day 8:00 PM IST, starting 4 Dec); verify the scheduled list; record in state/pinterest_saga.json. Then queue Ronnie's first paycheck saga."
+  "todo": "First saga = Grandma Rosa wish list (tools/CAST.md, post 2649) per RUNBOOK 0v saga rules. Schedule 3 teaser pins ('A new Viel Family story starts Monday', each revealing a little more, no spoilers) for Fri 4, Sat 5, Sun 6 Dec at 8:00 PM IST, then all 7 episodes Mon 7 to Sun 13 Dec at 8:00 PM IST, board 'Mr. Hoot and the Viel Family'. Verify the scheduled list; record everything in state/pinterest_saga.json. Ronnie's first paycheck saga = Mon 14 to Sun 20 Dec (schedule by Sat 12 Dec)."
  }
 }
