@@ -48,8 +48,7 @@
   "done": "Quora 1.30 crore draft: PV-annuity formula image restored (not posted). Pinterest Rosa saga: 10 pins scheduled 4-13 Dec 8 PM, verified. FB+IG reels for 2684 + 2645 (live on IG), FB+IG story (sinking fund poll frame), Threads native videos for both.",
   "stopped": "~22:20 IST: X helpful replies - a misplaced click put the typed reply into the X page as keyboard shortcuts (opened many About-X tabs); Chrome then stopped responding. Mukesh asked to check The Money Buddy post (https://x.com/The_Money_Buddy/status/2128188185326793032) for any accidental like/repost/follow and close the extra tabs.",
   "todo": [
-   "Facebook groups shortlist (state/fb_groups.json) + 1 draft",
-   "Threads bio back to the standard bio (RUNBOOK 0n)"
+   "Facebook groups shortlist (state/fb_groups.json) + 1 draft"
   ],
   "x_replies_reviewed": {
    "https://x.com/The_Money_Buddy/status/2128188185326793032": "Stocks can be down right when you need the cash, and a job loss often comes in a downturn. That's why many planners suggest 3–6 months of expenses in cash first, and investing beyond that. Selling in a dip to pay rent is the costly part. Education only, not advice.",
@@ -64,5 +63,15 @@
    ],
    "money_buddy_check": "4 Dec: The Money Buddy post not liked, reposted, bookmarked or followed by @moneyvielcom; no stray tabs left in this session."
   }
+ },
+ "run_2026-12-04_morning": {
+  "done": [
+   "GATE 4: 2645 + 2653 live, Jetpack FB/IG/Threads success",
+   "3 X helpful replies (see run_2026-12-03_evening_followup.x_replies_done)",
+   "Quora draft answer: 60-70k salary in Delhi NCR (double review, saved as draft)",
+   "YouTube Post (Fri 'which would you choose?' + image): https://www.youtube.com/post/Ugkx--ohjA9SslOtTB-JrBY-acI-eB-bBJGt",
+   "Threads bio set back to the standard bio (0n)",
+   "No new comments: YouTube main, X mentions, website"
+  ]
  }
 }
