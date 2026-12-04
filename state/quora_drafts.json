@@ -12,5 +12,17 @@
    "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12620",
    "https://www.icici.bank.in/personal-banking/blogs/card/credit-card/interest-rates (rate + GST example only; not named in answer)"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "question": "Is it possible to save money on a 60k-70k salary in Delhi NCR while still enjoying dining out and leisure activities? How do people usually manage it?",
+  "link": "https://www.quora.com/unanswered/Is-it-possible-to-save-money-on-a-60k-70k-salary-in-Delhi-NCR-while-still-enjoying-dining-out-and-leisure-activities-How-do-people-usually-manage-it",
+  "draft_file": "state/quora/2026-12-04-save-on-60k-70k-delhi-ncr.md",
+  "status": "saved as Quora draft (MoneyViel), waiting for Mukesh to tap Post. Headings bold, table shown as bullet lines (Quora editor has no tables).",
+  "reviewer1": "FIX (5 small wording edits; all maths confirmed) -> applied",
+  "reviewer2": "FIX (5 minor edits, incl. lighter closing promo; 'would pass after these') -> applied",
+  "sources": [
+   "No time-sensitive rates or rules used; only rules of thumb (3-6 month emergency fund, 50/30/20) and example numbers computed in code."
+  ]
  }
 ]
