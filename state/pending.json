@@ -10,7 +10,7 @@
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
  "wp_login": "2026-12-03: hPanel route retired (blocked by the permission check). Owner logged in once with Remember Me; Code Snippet 20 keeps it for 1 year with weekly renewal. Runs open moneyviel.com/wp-admin directly (RUNBOOK section 6).",
- "mv_tldr_backfill": "2026-12-04: added mv_tldr/mv_try/mv_quiz to 1931 (GATE 1 FIX applied). Next: 1748, 1694 (2480 product post still skipped).",
+ "mv_tldr_backfill": "2026-12-05 10:40 run: added mv_tldr/mv_try/mv_quiz to 1694 (GATE 1 FIX applied). Next: 1748 (long story post), then 1674, 1611 (2480 product post still skipped).",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [],
@@ -92,5 +92,17 @@
    "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec once the Rosa queue has room"
   ],
   "evening_todo": "19:40 run: share 2649 (Family Money: Grandma Rosa) + 2657 (kids Ep 18) on X/LinkedIn/Quora, Reel/Threads for social-queue/2026-12-05-family.mp4, pinned question, HEAD-check post 2649 link for the Rosa saga; Big Adventure 1 goes live 17:00."
+ },
+ "run_2026-12-05_1040": {
+  "done": [
+   "Nothing published since the 07:15 GATE 4 (today's posts go live 17:05/18:05/19:30)",
+   "Comments: none pending on website, none unresponded on YouTube main, no X mentions",
+   "mv_tldr backfill: 1694"
+  ],
+  "not_done": [
+   "Facebook groups shortlist (needs group browsing as the Page; still open)",
+   "Daily IG/FB Story: left for the 19:40 run so it can link tonight's post 2649"
+  ],
+  "note": "X helpful replies (3) and Quora draft already done today in the morning run."
  }
 }
