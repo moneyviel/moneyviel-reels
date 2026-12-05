@@ -24,5 +24,17 @@
   "sources": [
    "No time-sensitive rates or rules used; only rules of thumb (3-6 month emergency fund, 50/30/20) and example numbers computed in code."
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "question": "What are the easiest ways to save money on a low income?",
+  "link": "https://www.quora.com/What-are-the-easiest-ways-to-save-money-on-a-low-income",
+  "draft_file": "state/quora/2026-12-05-save-on-low-income.md",
+  "status": "saved as Quora draft (MoneyViel), waiting for Mukesh to tap Post. Headings bold, real bullet/numbered lists.",
+  "reviewer1": "FIX (6 edits: 52-week ladder realism + ₹2-step option, 'worked example', move the saved ₹500, no locked deposit for buffer, debt-first + never skip food/medicine/rent, softer 'first cushion') -> applied",
+  "reviewer2": "FIX (missing ₹1,000 ÷ 2 line) -> applied; kept 'Not for reproduction' (brand rule)",
+  "sources": [
+   "No time-sensitive rates or rules used; only rules of thumb and example numbers computed in code."
+  ]
  }
 ]

@@ -75,5 +75,22 @@
    "Weekly copy check: no copies found",
    "mv_tldr backfill: 1931"
   ]
+ },
+ "run_2026-12-05_morning": {
+  "done": [
+   "GATE 4: 2647 + 2655 live (200), Jetpack FB/IG/Threads success; spam comment 4543 marked spam",
+   "2647 (4 Dec main): X video + link reply, LinkedIn Page video, Quora Space post (image, link, NFR), pinned question on gB5sXF_sH-U, FB+IG Reel (+FB story), Threads video; social-queue mp4 deleted",
+   "2655 kids post shared on X",
+   "3 X helpful replies (reviewer 1 fixes applied)",
+   "Quora draft answer: easiest ways to save on a low income (double review)",
+   "Pinterest: Rosa saga T1 (4 Dec) is live",
+   "Comments: none new on YouTube main, X, LinkedIn Page"
+  ],
+  "not_done": [
+   "Facebook groups shortlist + draft (state/fb_groups.json still missing)",
+   "IG/FB daily Story with poll/link sticker (only the Reel's auto FB story today)",
+   "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec once the Rosa queue has room"
+  ],
+  "evening_todo": "19:40 run: share 2649 (Family Money: Grandma Rosa) + 2657 (kids Ep 18) on X/LinkedIn/Quora, Reel/Threads for social-queue/2026-12-05-family.mp4, pinned question, HEAD-check post 2649 link for the Rosa saga; Big Adventure 1 goes live 17:00."
  }
 }
