@@ -229,6 +229,16 @@
    "post_id": 2678,
    "spec": "tools/kids/big/ba002.js",
    "extras": "4K60, smooth_check PASS (19134 unique frames, 0 freezes), thumbnail 'Oh no, the STORM!', English captions file, playlist Big Adventures, made for kids, 8 tags"
+  },
+  {
+   "no": 3,
+   "date": "2026-12-12",
+   "time": "17:00",
+   "title": "Mr Hop's Busy Shop",
+   "url": "https://youtu.be/ET_uAdlRhJA",
+   "post_id": null,
+   "spec": "tools/kids/big/ba003.js",
+   "extras": "4K60, smooth_check PASS (18774 unique frames, 0 freezes), GATE 1 FIX applied (child-labour framing, quiz wording), thumbnail 'Can Piggu EARN coins?', English captions, playlist Big Adventures, made for kids, 8 tags, new 'shop' world in big.html. Website post (17:05, cat 67) PENDING: WP login expired 6 Dec."
   }
  ],
  "specials": [

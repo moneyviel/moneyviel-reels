@@ -118,5 +118,25 @@
    "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec once the Rosa queue has room"
   ],
   "note": "X: a duplicate kids post from the 5 Dec morning run exists (status 2129029937978068995 and 2129030224717414714, same 'school fair' text); left for Mukesh to decide. Tip: on X, click Post once and check the profile; extra clicks are silently rejected as duplicates."
+ },
+ "run_2026-12-06_1040": {
+  "done": [
+   "Big Adventure 3 'Mr Hop's Busy Shop' scheduled Sat 12 Dec 17:00 on MoneyViel Kids: https://youtu.be/ET_uAdlRhJA (4K60, smooth PASS, thumbnail, captions, playlist)",
+   "3 X helpful replies (reviewer 1)",
+   "Quora draft answer: emergency fund how much / where (double review)",
+   "Pinterest Rosa saga T2 (5 Dec) live",
+   "Comments: none new on YouTube main, X mentions, LinkedIn Page"
+  ],
+  "blocked": "WordPress login expired (wp-admin shows the login page) - PushNotification sent to Mukesh 10:45 IST. Skipped: GATE 4 share-status, website comments + weekly spam sweep (due), mv_tldr backfill, BA3 website post.",
+  "todo_when_wp_back": [
+   "BA3 kids website post: 2026-12-12 17:05, cat 67, comments/pings closed, embed https://youtu.be/ET_uAdlRhJA, story/games/activity from tools/kids/big/ba003.js post fields, parents' note + disclaimer; featured image 1200x675",
+   "Weekly comment spam sweep (comments_swept 2026-11-29)",
+   "mv_tldr backfill: 1748, 1674, 1611"
+  ],
+  "not_done": [
+   "Facebook groups shortlist + draft (state/fb_groups.json still missing)",
+   "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec",
+   "Daily IG/FB Story: evening run (tonight's quiz post)"
+  ]
  }
 }
