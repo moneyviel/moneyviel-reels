@@ -1,7 +1,19 @@
 {
- "note": "Founder rule 6 Dec 2026: complete these old Quora drafts one a day, top first; max 2 finished drafts waiting. Mark done with date.",
+ "note": "Founder rule 6 Dec 2026: complete these old Quora drafts one a day, top first; max 2 finished drafts waiting. Mark done with date. Priority: founder asked on 6 Dec to start 7 Dec with the two linked questions at the top (both that day); then continue the old drafts one a day.",
  "source": "https://www.quora.com/drafts",
  "items": [
+  {
+   "q": "Should I pay off debt, build savings, or invest first?",
+   "link": "https://www.quora.com/Should-I-pay-off-debt-build-savings-or-invest-first",
+   "status": "todo",
+   "when": "2026-12-07 (founder request 6 Dec: do BOTH priority questions on 7 Dec, even if the 1.30 crore draft is still waiting)"
+  },
+  {
+   "q": "How do I build an emergency fund?",
+   "link": "https://www.quora.com/How-do-I-build-an-emergency-fund",
+   "status": "todo",
+   "when": "2026-12-07 (founder request). Our answer to 'How much emergency fund do I really need, and where should I keep it?' was posted 6 Dec: write this one fresh, focused on HOW to build it step by step; no copied paragraphs, different worked example."
+  },
   {
    "q": "Are mutual funds in India giving any good returns?",
    "status": "todo"
