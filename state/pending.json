@@ -148,7 +148,8 @@
   "notes": [
    "X now uses a plain textarea for the reply box; set the value with the native setter + input event. Typing with the computer tool when focus is not in the box sends X keyboard shortcuts (happened once tonight: text went into the search box, nothing liked/reposted/posted; search cleared).",
    "Videos > 10.4 MB cannot go through file_upload: make a 1080x1920 copy (ffmpeg scale, crf 19, maxrate 1400k) in the scratchpad.",
-   "Meta reels composer: a pasted caption showed in the box but was NOT saved on publish (IG and FB reel came out captionless). Fixed by Edit afterwards (IG: More options -> Edit, real typing; FB: Business Suite Content -> reel -> Actions -> Edit post, real typing). Next time: click into the caption box and type with the computer tool, never paste/execCommand."
+   "Meta reels composer: a pasted caption showed in the box but was NOT saved on publish (IG and FB reel came out captionless). Fixed by Edit afterwards (IG: More options -> Edit, real typing; FB: Business Suite Content -> reel -> Actions -> Edit post, real typing). Next time: click into the caption box and type with the computer tool, never paste/execCommand.",
+   "Quora: always check quora.com/drafts and the question page before reporting a draft as waiting; the state file alone was wrong on 6 Dec (low-income was already posted, 1.30 crore draft had vanished and was re-saved)."
   ],
   "not_done": [
    "Instagram Story with poll/link sticker (only the reel's auto FB story)",
