@@ -42,13 +42,25 @@
   "question": "How much emergency fund do I really need, and where should I keep it?",
   "link": "https://www.quora.com/How-much-emergency-fund-do-I-really-need-and-where-should-I-keep-it",
   "draft_file": "state/quora/2026-12-06-emergency-fund-how-much-where.md",
-  "status": "saved as Quora draft (MoneyViel), waiting for Mukesh to tap Post. Bold headings + real lists. Calculator link is plain text (Quora's link box did not attach the link; Mukesh can link it or leave it).",
+  "status": "POSTED by Mukesh on 6 Dec 2026",
   "reviewer1": "FIX (5: tax-saver FD lock-in, 'usually within a day', DICGC same-capacity + interest, softer one-earner line, payout takes time) -> applied",
   "reviewer2": "FIX (3: split sweep-in sentence, separate banks/branches/UK brands note, 'some people split') -> applied",
   "sources": [
    "dicgc.org.in FAQs / A Guide to Deposit Insurance (Rs 5 lakh per depositor per bank)",
    "fdic.gov Deposit Insurance at a Glance ($250,000 per depositor, per insured bank, per ownership category)",
    "bankofengland.co.uk Nov 2025: PRA confirms FSCS deposit limit GBP 120,000 from 1 Dec 2025"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "question": "I have managed to save 1.30 crore through my job. I am now 35 years old. How soon can I retire?",
+  "link": "https://makesearnmoneyspace1.quora.com/I-have-managed-to-save-1-30-crore-through-my-job-I-am-now-35-years-old-How-soon-can-I-retire",
+  "draft_file": "state/quora/2026-12-06-retire-1-30-crore-at-35.md",
+  "status": "old unfinished draft fully rewritten and saved as Quora draft (founder request 6 Dec); waiting for Mukesh to tap Post. Old version stopped mid-calculation and used a flat withdrawal; new one uses inflation-rising withdrawals (maths in /tmp/ret.py logic, reproduced in the file).",
+  "reviewer1": "FIX (tax bullet, fixed-SIP note, medical inflation) -> applied",
+  "reviewer2": "FIX (Step 2 example aligned to table, last-to-90 note +8%) -> applied",
+  "sources": [
+   "No time-sensitive rules; all figures computed in code from stated assumptions (6% inflation, 10% pre / 8% post-retirement assumed returns, to age 85)."
   ]
  }
 ]
