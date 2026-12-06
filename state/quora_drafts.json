@@ -36,5 +36,19 @@
   "sources": [
    "No time-sensitive rates or rules used; only rules of thumb and example numbers computed in code."
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "question": "How much emergency fund do I really need, and where should I keep it?",
+  "link": "https://www.quora.com/How-much-emergency-fund-do-I-really-need-and-where-should-I-keep-it",
+  "draft_file": "state/quora/2026-12-06-emergency-fund-how-much-where.md",
+  "status": "saved as Quora draft (MoneyViel), waiting for Mukesh to tap Post. Bold headings + real lists. Calculator link is plain text (Quora's link box did not attach the link; Mukesh can link it or leave it).",
+  "reviewer1": "FIX (5: tax-saver FD lock-in, 'usually within a day', DICGC same-capacity + interest, softer one-earner line, payout takes time) -> applied",
+  "reviewer2": "FIX (3: split sweep-in sentence, separate banks/branches/UK brands note, 'some people split') -> applied",
+  "sources": [
+   "dicgc.org.in FAQs / A Guide to Deposit Insurance (Rs 5 lakh per depositor per bank)",
+   "fdic.gov Deposit Insurance at a Glance ($250,000 per depositor, per insured bank, per ownership category)",
+   "bankofengland.co.uk Nov 2025: PRA confirms FSCS deposit limit GBP 120,000 from 1 Dec 2025"
+  ]
  }
 ]

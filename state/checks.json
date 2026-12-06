@@ -9,7 +9,7 @@
  "copies_checked": "2026-12-04",
  "copies_checked_note": "2026-12-04: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video, newest titles) + YouTube search \"Piggu Sikka\": only our own uploads; no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-05T20:05+05:30",
+ "replies_last": "2026-12-06T11:00+05:30",
  "replies_log": [
   {
    "date": "2026-11-23",
@@ -95,6 +95,11 @@
    "date": "2026-12-05",
    "count": 0,
    "note": "07:55 run: no unresponded YouTube main comments, no X mentions, LinkedIn Page only an old reaction, website: 1 spam (marked)."
+  },
+  {
+   "date": "2026-12-06",
+   "count": 0,
+   "note": "10:40 run: no unresponded YouTube main comments, no X mentions, no LinkedIn Page comments. Website comments not checked (WP login expired)."
   }
  ],
  "numbers_week": "2026-11-30",
@@ -167,6 +172,21 @@
     "https://x.com/sumitkbehal/status/2128707837685841955",
     "https://x.com/JustDirmax/status/2128782187558220028",
     "https://x.com/fwTyo/status/2128808557072240784"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "count": 3,
+   "reviewer": "reviewer 1: PASS / 2 FIX (due-date wording, softer phrasing) applied",
+   "links": [
+    "https://x.com/moneyvielcom/status/2129448601290195214",
+    "https://x.com/moneyvielcom/status/2129448805670289694",
+    "https://x.com/moneyvielcom/status/2129448967868174411"
+   ],
+   "replied_to": [
+    "https://x.com/CGInvesting10/status/2129382269399777498",
+    "https://x.com/TonyChanBuilds/status/2129393389070164417",
+    "https://x.com/NoDegreeAE/status/2129364725616267544"
    ]
   }
  ],

@@ -61,6 +61,19 @@ const WORLD={
    s+=`<rect x="0" y="900" width="1920" height="10" fill="#6aa065" opacity=".6"/>`;
    for(let i=0;i<90;i++){const x=((i*173)%1960)-20+((t*120)%40),y=((i*97)%1100+t*900)%1100-40;s+=`<line x1="${x}" y1="${y}" x2="${x-10}" y2="${y+38}" stroke="#eaf2ff" stroke-width="4" stroke-linecap="round" opacity=".7"/>`;}
    return s+`</svg>`;},
+ shop:(t)=>{ // Mr Hop's shop: striped awning, swinging sign, shelves of carrots and apples, window with moving clouds, counter
+   let s=`<div class="abs" style="inset:0;background:linear-gradient(180deg,#fff3dc 0%,#ffe2c4 100%)"></div><svg class="abs" style="left:0;top:0" width="1920" height="1080">`;
+   s+=`<rect x="760" y="230" width="400" height="260" rx="24" fill="#a9e4ff" stroke="#c98a5a" stroke-width="16"/>`;
+   [[0,300,.7],[260,270,.9]].forEach(([x,y,k],i)=>{x=760+((x+t*16*(i+1))%520)-60;s+=`<g transform="translate(${x},${y}) scale(${k})" fill="#fff" opacity=".9"><circle r="30"/><circle cx="34" cy="-12" r="38"/><circle cx="70" r="30"/><rect width="70" height="30"/></g>`});
+   s+=`<rect x="744" y="214" width="432" height="292" rx="28" fill="none" stroke="#c98a5a" stroke-width="16"/><path d="M960 230 V490 M760 360 H1160" stroke="#c98a5a" stroke-width="10"/>`;
+   const shelf=(y)=>{let r=`<rect x="70" y="${y}" width="560" height="22" rx="8" fill="#b9773f"/>`;for(let i=0;i<7;i++){const x=105+i*76,b=Math.sin(t*2+i)*3;r+=`<g transform="translate(${x},${y-6+b})"><path d="M-14 0 L14 0 L0 -70 Z" fill="#ff8a2b" transform="rotate(180 0 -35)"/><path d="M0 -70 l-14 -26 M0 -70 l0 -32 M0 -70 l14 -26" stroke="#2fa84f" stroke-width="7" stroke-linecap="round"/></g>`;}return r;};
+   s+=shelf(330)+shelf(500);
+   s+=`<rect x="70" y="560" width="560" height="22" rx="8" fill="#b9773f"/>`;for(let i=0;i<8;i++)s+=`<circle cx="${110+i*68}" cy="${532+Math.sin(t*2.2+i)*2}" r="26" fill="${i%3?'#e53935':'#7cc24a'}"/><path d="M${110+i*68} ${508} q6 -14 16 -12" stroke="#2fa84f" stroke-width="5" fill="none"/>`;
+   s+=`<rect x="1240" y="770" width="680" height="140" rx="16" fill="#c98a5a"/><rect x="1240" y="760" width="680" height="26" rx="10" fill="#e0a774"/>`;
+   s+=`<g transform="translate(1290,690)"><rect width="120" height="80" rx="12" fill="#ffc533"/><text x="60" y="56" text-anchor="middle" font-family="F" font-weight="700" font-size="40" fill="#3b1f8f">🪙</text></g>`;
+   s+=`<rect x="0" y="900" width="1920" height="180" fill="#f2c79a"/>`;for(let i=0;i<16;i++)s+=`<rect x="${i*120}" y="900" width="60" height="180" fill="#ebb985"/>`;
+   s+=`<path d="M0 0 H1920 V110 ${Array.from({length:16},(_,i)=>`L${1920-i*120-60} 165 L${1920-(i+1)*120} 110`).join(' ')} Z" fill="#ff8a2b"/>`;for(let i=0;i<16;i+=2)s+=`<rect x="${i*120}" y="0" width="120" height="110" fill="#fff" opacity=".85"/>`;
+   return s+`</svg>`;},
  home:(t)=>`<div class="abs" style="inset:0;background:linear-gradient(180deg,#ffe8c7 0%,#ffd6e5 100%)"></div><svg class="abs" style="left:0;top:0" width="1920" height="1080"><rect x="140" y="140" width="380" height="300" rx="20" fill="#bfe8ff" stroke="#fff" stroke-width="18"/><path d="M330 140 V440 M140 290 H520" stroke="#fff" stroke-width="12"/><rect x="1300" y="200" width="420" height="40" rx="10" fill="#c98a5a"/><rect x="1340" y="120" width="70" height="80" rx="10" fill="#ff5c8a"/><rect x="1430" y="140" width="60" height="60" rx="10" fill="#5bc0ff"/><circle cx="1550" cy="165" r="35" fill="#ffc533"/><path d="M150 140 q${40+10*Math.sin(t*1.2)} 150 0 300" fill="#ff9dbd" opacity=".8"/><path d="M510 140 q${-40-10*Math.sin(t*1.2+1)} 150 0 300" fill="#ff9dbd" opacity=".8"/><text x="1650" y="198" text-anchor="middle" font-size="78">🫙</text><rect x="0" y="900" width="1920" height="180" fill="#e3b98f"/></svg>`,
 };
 // ---------- beats ----------
