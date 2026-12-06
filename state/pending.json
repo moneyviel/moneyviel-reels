@@ -127,11 +127,9 @@
    "Pinterest Rosa saga T2 (5 Dec) live",
    "Comments: none new on YouTube main, X mentions, LinkedIn Page"
   ],
-  "blocked": "WordPress login expired (wp-admin shows the login page) - PushNotification sent to Mukesh 10:45 IST. Skipped: GATE 4 share-status, website comments + weekly spam sweep (due), mv_tldr backfill, BA3 website post.",
+  "blocked": "WordPress login had expired at 10:45 IST (push sent); it worked again by ~13:15 IST (Mukesh logged in). Then done: BA3 website post 2699 (12 Dec 17:05), weekly comment sweep (0 pending).",
   "todo_when_wp_back": [
-   "BA3 kids website post: 2026-12-12 17:05, cat 67, comments/pings closed, embed https://youtu.be/ET_uAdlRhJA, story/games/activity from tools/kids/big/ba003.js post fields, parents' note + disclaimer; featured image 1200x675",
-   "Weekly comment spam sweep (comments_swept 2026-11-29)",
-   "mv_tldr backfill: 1748, 1674, 1611"
+   "mv_tldr backfill: 1748 (very long story, ~28k chars), then 1674, 1611"
   ],
   "not_done": [
    "Facebook groups shortlist + draft (state/fb_groups.json still missing)",
