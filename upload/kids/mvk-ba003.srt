@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:06,950
+Oh no! Mr Hop's shop is SO busy… Who can help him? 🥕
+
+2
+00:00:07,000 --> 00:00:14,950
+Piggu & Sikka. Big Adventure 3: Mr Hop's Busy Shop
+
+3
+00:00:15,000 --> 00:00:20,950
+So many shoppers today! I need a helper! 🥕
+
+4
+00:00:21,000 --> 00:00:26,950
+Can I help, Mr Hop? I want to earn coins! 🪙
+
+5
+00:00:27,000 --> 00:00:33,950
+Yes! 10 coins for each little job. There are 4 little jobs! 🧺
+
+6
+00:00:34,000 --> 00:00:40,950
+Job 1: Stack the carrots 🥕 Job 2: Sweep the floor 🧹
+
+7
+00:00:41,000 --> 00:00:47,950
+But then… look, Piggu! Friends are playing ball! ⚽
+
+8
+00:00:48,000 --> 00:00:55,700
+Choose the door! Piggu has 2 jobs left. What should Piggu do?
+
+9
+00:00:55,750 --> 00:01:00,450
+Finish your jobs, then play! 👍
+
+10
+00:01:00,500 --> 00:01:07,450
+Job 3: Fold the paper bags 🛍️ Job 4: Water the plants 🌱
+
+11
+00:01:07,500 --> 00:01:15,450
+4 jobs done! 🎉 10 + 10 + 10 + 10 = 40 coins! 🪙
+
+12
+00:01:15,500 --> 00:01:21,450
+Thank you, Piggu! Here are your 40 coins. 🪙
+
+13
+00:01:21,500 --> 00:01:28,450
+I EARNED these coins! Can I buy something for Granny Owl? 🤩
+
+14
+00:01:28,500 --> 00:01:39,450
+Mr Hop's Busy Shop: Piggu has 40 coins. Pick things that add up to 40 or less! Budget: 40 coins.
+
+15
+00:01:39,500 --> 00:01:48,450
+Exactly 40! Other picks work too, like scarf 30 + apples 10.
+
+16
+00:01:48,500 --> 00:01:55,450
+Sunflowers for Granny! Apples and cookies to share! 🍎🍪
+
+17
+00:01:55,500 --> 00:02:03,595
+How many carrots? A: 5 or B: 4
+
+18
+00:02:03,645 --> 00:02:09,025
+5 carrots!
+
+19
+00:02:09,075 --> 00:02:17,170
+Which costs MORE? A: 🌻 Sunflowers or B: 🍎 Apples
+
+20
+00:02:17,220 --> 00:02:22,600
+20 is more than 10!
+
+21
+00:02:22,650 --> 00:02:30,745
+4 jobs × 10 coins = ? A: 40 or B: 14
+
+22
+00:02:30,795 --> 00:02:36,175
+4 × 10 = 40
+
+23
+00:02:36,225 --> 00:02:44,320
+Piggu has 40 coins. If Piggu buys only sunflowers (20), how many are left? A: 20 or B: 30
+
+24
+00:02:44,370 --> 00:02:49,750
+40 − 20 = 20
+
+25
+00:02:49,800 --> 00:03:07,750
+Move break! Stand up and jump every time you see the golden coin!
+
+26
+00:03:07,800 --> 00:03:13,750
+Look! Two shops sell cookies. Let's compare! 🔍
+
+27
+00:03:13,800 --> 00:03:21,500
+Spot the difference! The SAME cookies at two shops. Which costs less?
+
+28
+00:03:21,550 --> 00:03:26,250
+Mr Hop's cookies cost 5 coins less!
+
+29
+00:03:26,300 --> 00:03:33,250
+Next I want a kite. It costs 45 coins! 🪁
+
+30
+00:03:33,300 --> 00:03:41,000
+Choose the door! How can Piggu get more coins for the kite?
+
+31
+00:03:41,050 --> 00:03:45,750
+Helping and saving up gets you coins! 💪
+
+32
+00:03:45,800 --> 00:03:51,750
+These sunflowers are for YOU, Granny! 🌻
+
+33
+00:03:51,800 --> 00:03:57,750
+You earned the coins by helping. Well done, Piggu! 🦉
+
+34
+00:03:57,800 --> 00:04:03,750
+Helping made me happy AND earned me coins! 🥕🪙
+
+35
+00:04:03,800 --> 00:04:15,750
+Move break! Stand up and jump every time you see the golden coin!
+
+36
+00:04:15,800 --> 00:04:23,970
+How many coins for each job? A: 10 or B: 5
+
+37
+00:04:24,020 --> 00:04:29,450
+10 coins for each job!
+
+38
+00:04:29,500 --> 00:04:37,670
+Where did Piggu help? A: 🥕 Mr Hop's shop or B: 🎡 The fair
+
+39
+00:04:37,720 --> 00:04:43,150
+At Mr Hop's shop!
+
+40
+00:04:43,200 --> 00:04:51,370
+How many coins for 4 jobs? A: 40 or B: 44
+
+41
+00:04:51,420 --> 00:04:56,850
+4 × 10 = 40 coins!
+
+42
+00:04:56,900 --> 00:05:03,850
+Count your stars! Did you get all 11? You are a Money Star!
+
+43
+00:05:03,900 --> 00:05:12,850
+Help out and earn your coins! 🥕 Next Big Adventure: The Birthday Party Plan 🎂
