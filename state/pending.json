@@ -136,5 +136,26 @@
    "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec",
    "Daily IG/FB Story: evening run (tonight's quiz post)"
   ]
+ },
+ "run_2026-12-06_evening": {
+  "done": [
+   "GATE 4: 2659 (kids Ep 19, 18:05) and 2669 (Quiz, 19:30) live, HEAD 200, Jetpack FB/IG/Threads success; no pending website comments",
+   "2669: pinned question on 1Gfw8-Wushc, X video + link reply, LinkedIn Page video, Quora Space post (image, link, NFR), FB+IG Reel (remix off, FB story), Threads video; social-queue mp4 deleted",
+   "2659 kids post shared on X",
+   "Pinterest Rosa saga T3 (6 Dec) live",
+   "Comments: none new on YouTube main, X mentions, LinkedIn Page"
+  ],
+  "notes": [
+   "X now uses a plain textarea for the reply box; set the value with the native setter + input event. Typing with the computer tool when focus is not in the box sends X keyboard shortcuts (happened once tonight: text went into the search box, nothing liked/reposted/posted; search cleared).",
+   "Videos > 10.4 MB cannot go through file_upload: make a 1080x1920 copy (ffmpeg scale, crf 19, maxrate 1400k) in the scratchpad.",
+   "Meta reels composer: a pasted caption showed in the box but was NOT saved on publish (IG and FB reel came out captionless). Fixed by Edit afterwards (IG: More options -> Edit, real typing; FB: Business Suite Content -> reel -> Actions -> Edit post, real typing). Next time: click into the caption box and type with the computer tool, never paste/execCommand."
+  ],
+  "not_done": [
+   "Instagram Story with poll/link sticker (only the reel's auto FB story)",
+   "Facebook groups shortlist + draft (state/fb_groups.json still missing)",
+   "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec",
+   "mv_tldr backfill: 1748, 1674, 1611"
+  ],
+  "next_run": "7 Dec 10:40: main batch is due (last_scheduled_date 9 Dec) and the kids-channel batch (kidsyt_last_date 9 Dec) - both 10-16 Dec."
  }
 }
