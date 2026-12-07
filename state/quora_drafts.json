@@ -56,11 +56,35 @@
   "question": "I have managed to save 1.30 crore through my job. I am now 35 years old. How soon can I retire?",
   "link": "https://makesearnmoneyspace1.quora.com/I-have-managed-to-save-1-30-crore-through-my-job-I-am-now-35-years-old-How-soon-can-I-retire",
   "draft_file": "state/quora/2026-12-06-retire-1-30-crore-at-35.md",
-  "status": "6 Dec evening: draft was missing from quora.com/drafts and not posted; re-saved from the reviewed file on the main question https://www.quora.com/I-have-managed-to-save-1-30-crore-through-my-job-I-am-now-35-years-old-How-soon-can-I-retire (top of Drafts, 13 drafts). Waiting for Mukesh to tap Post.",
+  "status": "Posted by Mukesh (question page shows our answer, checked 7 Dec 2026)",
   "reviewer1": "FIX (tax bullet, fixed-SIP note, medical inflation) -> applied",
   "reviewer2": "FIX (Step 2 example aligned to table, last-to-90 note +8%) -> applied",
   "sources": [
    "No time-sensitive rules; all figures computed in code from stated assumptions (6% inflation, 10% pre / 8% post-retirement assumed returns, to age 85)."
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "question": "Should I pay off debt, build savings, or invest first?",
+  "link": "https://www.quora.com/Should-I-pay-off-debt-build-savings-or-invest-first",
+  "draft_file": "state/quora/2026-12-07-debt-savings-invest-order.md",
+  "status": "Draft saved on Quora (top of quora.com/drafts), waiting for Mukesh to tap Post",
+  "reviewer1": "PASS with small fixes -> applied",
+  "reviewer2": "FIX (debt: trim to <1,000 words, Rs 200 min floor; EF: card-balance line) -> applied",
+  "sources": [
+   "Card rates/GST: icici.bank.in, au.bank.in (Jul 2026), paisabazaar; all figures computed in code"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "question": "How do I build an emergency fund?",
+  "link": "https://www.quora.com/How-do-I-build-an-emergency-fund",
+  "draft_file": "state/quora/2026-12-07-build-emergency-fund.md",
+  "status": "Draft saved on Quora (top of quora.com/drafts), waiting for Mukesh to tap Post",
+  "reviewer1": "PASS with small fixes -> applied",
+  "reviewer2": "FIX (debt: trim to <1,000 words, Rs 200 min floor; EF: card-balance line) -> applied",
+  "sources": [
+   "DICGC May 2026 newsletter (Rs 5 lakh); figures computed in code"
   ]
  }
 ]

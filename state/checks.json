@@ -1,11 +1,11 @@
 {
- "kids_ads_note": "2026-11-30: snippets 5+7 active; newest kids post, /kids/, /wonder-trail/, /kids-money-corner/ have no AdSense or gtag; normal post has both.",
+ "kids_ads_note": "2026-12-07: snippets 5+7 active; newest kids post (ep19), /kids/, /wonder-trail/, /kids-money-corner/ have no AdSense or gtag; normal post has both.",
  "gate4_last": "2026-12-05 19:45 IST: 2315, 2657, 2649 live (200), Jetpack FB/IG/Threads success; 3 pending spam comments (4544-4546) marked spam.",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
  "comments_swept": "2026-12-06",
  "comments_swept_count": 0,
- "kids_ads_checked": "2026-11-30",
+ "kids_ads_checked": "2026-12-07",
  "copies_checked": "2026-12-04",
  "copies_checked_note": "2026-12-04: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video, newest titles) + YouTube search \"Piggu Sikka\": only our own uploads; no copies found.",
  "profiles_tidied": null,
@@ -102,7 +102,7 @@
    "note": "10:40 run: no unresponded YouTube main comments, no X mentions, no LinkedIn Page comments. Website comments not checked (WP login expired)."
   }
  ],
- "numbers_week": "2026-11-30",
+ "numbers_week": "2026-12-07",
  "numbers_log": [
   {
    "week_to": "2026-11-23",
@@ -145,10 +145,29 @@
    "x_followers": 5,
    "linkedin_page_followers": 0,
    "ig_fb": "not read (Meta off-limits)"
+  },
+  {
+   "week_to": "2026-12-06",
+   "youtube_main": {
+    "views_7d": 192,
+    "prev_week_views": 353,
+    "watch_hours_7d": 1.4,
+    "prev_watch_hours": 3.1,
+    "subs_gained_7d": 0,
+    "subs_total": 36,
+    "views_28d": 956,
+    "top_28d": [
+     "Ritu & Sameer trip story 82",
+     "Teach Kids About Money: Rate YOUR Family Money Habits 68",
+     "Grocery Price Guessing Game 51"
+    ],
+    "traffic_28d": "Browse 58%, External 10%, Direct 7%"
+   },
+   "note": "X/LinkedIn/IG/FB analytics not read this run (time spent on batch uploads)."
   }
  ],
  "quora_nfr_last": "2026-12-05 ~07:40 IST: Space post (bank statement check) marked Not for Reproduction.",
- "comments_hold_checked": "2026-12-06: 0 pending",
+ "comments_hold_checked": "2026-12-07: 3 spam (4547-4549) marked spam",
  "x_replies_log": [
   {
    "date": "2026-12-04",
@@ -188,6 +207,16 @@
     "https://x.com/TonyChanBuilds/status/2129393389070164417",
     "https://x.com/NoDegreeAE/status/2129364725616267544"
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "count": 3,
+   "reviewer": "reviewer 1 FIX applied",
+   "links": [
+    "https://x.com/moneyvielcom/status/2129888211745014130",
+    "https://x.com/moneyvielcom/status/2129888328501911650",
+    "https://x.com/moneyvielcom/status/2129888408273293684"
+   ]
   }
  ],
  "yt_posts_log": [
@@ -196,6 +225,12 @@
    "type": "Fri which-would-you-choose (image)",
    "url": "https://www.youtube.com/post/Ugkx--ohjA9SslOtTB-JrBY-acI-eB-bBJGt",
    "tied_to": "Sinking Fund Short mt3oak_rDnU"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Mon poll (sale rule)",
+   "url": "https://www.youtube.com/post/Ugkx8L5iHCrcg8YlB6b8iR-3V0yOBgo5OYOh",
+   "tied_to": "Discount Myth Short (7 Dec)"
   }
  ]
 }
