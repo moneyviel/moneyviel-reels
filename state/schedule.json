@@ -1,7 +1,7 @@
 {
  "timezone": "Asia/Kolkata",
  "publish_time": "19:30",
- "last_scheduled_date": "2026-12-09",
+ "last_scheduled_date": "2026-12-16",
  "log": [
   {
    "date": "2026-11-04",
@@ -443,6 +443,61 @@
      "title": "The Boy Who Saved His Coins",
      "short_url": "https://youtube.com/shorts/o0fKP4p8LSc",
      "post_id": 2685
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "note": "main batch b1210 (4K60 make_short2, GATE 1 double review PASS)",
+   "items": [
+    {
+     "date": "2026-12-10",
+     "kind": "word",
+     "title": "Money Word: Credit Score explained",
+     "short_url": "https://youtube.com/shorts/3JpQ4S1EEOM",
+     "post_id": 2706
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "challenge",
+     "title": "Weekend Challenge: Map Next Year's Big Bills on One Page",
+     "short_url": "https://youtube.com/shorts/VV0skMhmQpk",
+     "post_id": 2708
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "family",
+     "title": "Family Money: Grandpa Soren's Gift Envelope Game",
+     "short_url": "https://youtube.com/shorts/xc5t47S-ggY",
+     "post_id": 2710
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "quiz",
+     "title": "Quiz: 3 Questions on Inflation and Your Money",
+     "short_url": "https://youtube.com/shorts/HSCBnWHJMiU",
+     "post_id": 2712
+    },
+    {
+     "date": "2026-12-14",
+     "kind": "myth",
+     "title": "Myth or Fact: Small EMIs Never Hurt Your Budget",
+     "short_url": "https://youtube.com/shorts/vKJXb9mDhcg",
+     "post_id": 2714
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "story",
+     "title": "Story: Ronnie's ₹5,000 'Easy Task' Message",
+     "short_url": "https://youtube.com/shorts/IzWtliaK2_U",
+     "post_id": 2716
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "guide",
+     "title": "SIP vs Lump Sum Explained With a Simple Example",
+     "short_url": "https://youtube.com/shorts/Ccnz1h7kNZo",
+     "post_id": 2718
     }
    ]
   }
