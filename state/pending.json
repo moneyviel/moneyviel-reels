@@ -158,5 +158,24 @@
    "mv_tldr backfill: 1748, 1674, 1611"
   ],
   "next_run": "7 Dec 10:40: main batch is due (last_scheduled_date 9 Dec) and the kids-channel batch (kidsyt_last_date 9 Dec) - both 10-16 Dec."
+ },
+ "run_2026-12-07_1040": {
+  "done": [
+   "Main batch b1210 (10-16 Dec): 7 Shorts 4K60 scheduled 19:30 + 7 posts 2706-2718 (GATE 1 double PASS, GATE 3 checked)",
+   "Kids Ep 23-29: 7 Shorts scheduled 18:00 on MoneyViel Kids + posts 2720-2732 at 18:05",
+   "Quora: 2 backlog drafts saved (debt/savings/invest order; build emergency fund), double review; 1.30 crore answer was posted by Mukesh",
+   "3 X helpful replies (reviewer 1)",
+   "YouTube Mon poll https://www.youtube.com/post/Ugkx8L5iHCrcg8YlB6b8iR-3V0yOBgo5OYOh",
+   "Weekly: kids no-ads check OK, 3 spam comments, numbers (YT only), learnings"
+  ],
+  "not_done": [
+   "Main Shorts: 'Related video' field not offered in the upload dialog; captions files not made for this batch",
+   "Stray YouTube draft '2026 12 10 word' (duplicate upload, never scheduled) left in Studio for Mukesh to delete",
+   "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec",
+   "Facebook groups shortlist (state/fb_groups.json)",
+   "mv_tldr backfill 1748/1674/1611",
+   "X/LinkedIn/IG analytics for weekly numbers"
+  ],
+  "next_run": "7 Dec 19:40: share 2651 (Myth, 7 Dec) + kids 2661 on X/LinkedIn/Quora, Reels/Threads for social-queue/2026-12-07-myth.mp4, Story, pinned question, Pinterest Rosa T4."
  }
 }
