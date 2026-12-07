@@ -43,8 +43,8 @@
    "scenes": [
     {
      "type": "spot",
-     "title": "Deepa's month",
-     "q": "What hurts her score?",
+     "title": "Your month",
+     "q": "What hurts YOUR score?",
      "lines": [
       {
        "t": "EMI paid on time",
@@ -214,7 +214,7 @@
       }
      ],
      "answer": 0,
-     "why": "Monthly is steady. A bonus must surely come."
+     "why": "Monthly is steady. A bonus plan needs a sure bonus."
     }
    ],
    "end": {
@@ -280,7 +280,7 @@
   "title": "Family Money: Grandpa Soren's Gift Envelope Game",
   "slug": "family-money-grandpa-soren-gift-envelope",
   "excerpt": "Give each child one envelope with a fixed gift budget for the whole family. They plan, choose and learn that one big buy shrinks the rest.",
-  "content_html": "<p>Here is a 15-minute money activity for the gift season: <strong>the gift envelope.</strong> Give each child one envelope with a fixed amount for ALL the gifts they want to give. They write the list, split the money, and choose. When the envelope is empty, it is empty.</p>\n<p>Children learn three big ideas in one evening: money is limited, every choice changes the next one, and a thoughtful gift does not need to be expensive.</p>\n<h2>How Grandpa Soren did it</h2>\n<p>Mr. Hoot remembers this one fondly. Every December, when the Viel children were small, Grandpa Soren handed each of them a paper envelope. Inside was ₹500, and on the front he wrote: \"Gifts for 5 people. Plan first.\"</p>\n<p>The year Ronnie was about nine, he skipped the planning. On the first shopping trip he saw a remote-control car for his big brother Victor and spent ₹400 on it, all in one go. On the way home he counted: ₹500 − ₹400 = <strong>₹100 left</strong> for four more people. That is ₹25 each.</p>\n<p>Soren did not rescue him, and did not scold him either. He just asked, \"So what can you make for ₹25?\" Ronnie spent that weekend baking biscuits with Grandma Rosa and drawing cards. Nia still has hers. \"Best card I ever got,\" Victor admits, \"and the car broke in a week.\" Mr. Hoot adds: \"The cheapest gift in the house lasted the longest.\"</p>\n<h2>The 15-minute game, step by step</h2>\n<ol>\n<li><strong>Pick the amount.</strong> Something your family is comfortable with. Put it in an envelope (or write it on one, for older children who pay online with you).</li>\n<li><strong>Write the list.</strong> Who gets a gift? Write each name.</li>\n<li><strong>Split it first.</strong> Even split: ₹500 ÷ 5 people = ₹100 each. Or a planned split, if one gift matters more.</li>\n<li><strong>Shop with the list.</strong> The envelope comes along; the list decides.</li>\n<li><strong>Talk after.</strong> What went well? What would they change next year?</li>\n</ol>\n<h2>Tips by age</h2>\n<ul>\n<li><strong>Ages 5–8:</strong> use real notes and coins and only 2–3 names. Let them hold the envelope.</li>\n<li><strong>Ages 9–12:</strong> let them do the split and compare two shops. Suggest one handmade gift.</li>\n<li><strong>Ages 13+:</strong> let them add their own savings if they want a bigger gift, and keep a small written record of what they spent.</li>\n</ul>\n<h2>Your call: step in, or let them learn?</h2>\n<p>If your child is about to spend most of the envelope on the first gift, do you stop them, or let it happen, as Soren did? Both are fair. Stepping in protects the plan and avoids tears. Letting it happen teaches the lesson for life while the amounts are small. Many parents choose a middle way: one gentle question (\"How much will be left for the others?\") and then let the child decide.</p>\n<p>Never laugh at a choice or compare children. The point is practice, not perfection.</p>\n<p>Find more money games for children on <a href=\"https://moneyviel.com/kids/\">Pip's Money Club</a>, and plan the whole season's costs with the <a href=\"https://moneyviel.com/money-tools/festival-budget-planner/\">Festival Budget Planner</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "content_html": "<p>Here is a 15-minute money activity for the gift season: <strong>the gift envelope.</strong> Give each child one envelope with a fixed amount for ALL the gifts they want to give. They write the list, split the money, and choose. When the envelope is empty, it is empty.</p>\n<p>Children learn three big ideas in one evening: money is limited, every choice changes the next one, and a thoughtful gift does not need to be expensive.</p>\n<h2>How Grandpa Soren did it</h2>\n<p>Mr. Hoot remembers this one fondly. Every December, when the Viel children were small, Grandpa Soren handed each of them a paper envelope. Inside was ₹500, and on the front he wrote: \"Gifts for 5 people. Plan first.\"</p>\n<p>The year Ronnie was about nine, he skipped the planning. On the first shopping trip he saw a remote-control car for his big brother Victor and spent ₹400 on it, all in one go. On the way home he counted: ₹500 − ₹400 = <strong>₹100 left</strong> for four more people. That is ₹25 each.</p>\n<p>Soren did not rescue him, and did not scold him either. He just asked, \"So what can you make for ₹25?\" Ronnie spent that weekend baking biscuits with Grandma Rosa and drawing cards. Nia still has hers. \"Best card I ever got,\" she says. Victor laughs: \"And the car broke in a week.\" Mr. Hoot adds: \"The cheapest gift in the house lasted the longest.\"</p>\n<h2>The 15-minute game, step by step</h2>\n<ol>\n<li><strong>Pick the amount.</strong> Something your family is comfortable with. Put it in an envelope (or write it on one, for older children who pay online with you).</li>\n<li><strong>Write the list.</strong> Who gets a gift? Write each name.</li>\n<li><strong>Split it first.</strong> Even split: ₹500 ÷ 5 people = ₹100 each. Or a planned split, if one gift matters more.</li>\n<li><strong>Shop with the list.</strong> The envelope comes along; the list decides.</li>\n<li><strong>Talk after.</strong> What went well? What would they change next year?</li>\n</ol>\n<h2>Tips by age</h2>\n<ul>\n<li><strong>Ages 5–8:</strong> use real notes and coins and only 2–3 names. Let them hold the envelope.</li>\n<li><strong>Ages 9–12:</strong> let them do the split and compare two shops. Suggest one handmade gift.</li>\n<li><strong>Ages 13+:</strong> let them add their own savings if they want a bigger gift, and keep a small written record of what they spent.</li>\n</ul>\n<h2>Your call: step in, or let them learn?</h2>\n<p>If your child is about to spend most of the envelope on the first gift, do you stop them, or let it happen, as Soren did? Both are fair. Stepping in protects the plan and avoids tears. Letting it happen teaches the lesson for life while the amounts are small. Many parents choose a middle way: one gentle question (\"How much will be left for the others?\") and then let the child decide.</p>\n<p>Never laugh at a choice or compare children. The point is practice, not perfection.</p>\n<p>Find more money games for children on <a href=\"https://moneyviel.com/kids/\">Pip's Money Club</a>, and plan the whole season's costs with the <a href=\"https://moneyviel.com/money-tools/festival-budget-planner/\">Festival Budget Planner</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
   "small_step": "Tonight, give each child an envelope with a fixed gift budget and a list of names. Ask them to split it before they shop.",
   "jetpack_message": "Your child spends most of the gift money on gift #1. Do YOU step in, or let them learn? 🎁\n\nGrandpa Soren's envelope: ₹500 for 5 gifts. Ronnie spent ₹400 on one, leaving ₹25 each for the rest. Cue homemade biscuits and the best cards ever.\n\nWhat would you do? 👇\n\n#MoneyViel #PersonalFinance #KidsAndMoney #FamilyMoney",
   "x_caption": "Your child spends ₹400 of a ₹500 gift envelope on gift #1. Step in, or let them learn? Grandpa Soren let Ronnie learn. The homemade cards won. What would you do? #MoneyViel #PersonalFinance",
@@ -318,7 +318,7 @@
     {
      "type": "thisorthat",
      "open": true,
-     "q": "₹400 of ₹500 gone on gift 1. Four left.",
+     "q": "₹400 of ₹500 spent on gift 1. 4 gifts to go.",
      "a": {
       "e": "✋",
       "title": "Step in now",
@@ -518,7 +518,7 @@
       }
      ],
      "answer": 0,
-     "why": "Waiting may cost ₹6,180 more (assumed 6%)."
+     "why": "Trip may cost ₹6,180 more later (assumed 6%). Waiting avoids debt."
     }
    ],
    "end": {
@@ -606,7 +606,7 @@
   "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #DebtFree",
   "yt_title": "Small EMIs Myth: Guess What 3 EMIs Cost YOU a Year #MoneyViel #shorts",
   "yt_desc_hook": "Small EMIs never hurt your budget? Guess what three small EMIs really cost in a year, then make one real choice.",
-  "tool_name": "Before You Borrow",
+  "tool_name": "Before You Borrow tool",
   "tool_path": "moneyviel.com/money-tools/before-you-borrow",
   "yt_hashtags": "#EMI #MythOrFact",
   "yt_tags": "small emis, emi budget, too many emis, no cost emi, emi to income ratio, buy now pay later, debt free tips, myth or fact",
@@ -646,7 +646,7 @@
      "q": "EMIs take 15% of pay. New phone EMI?",
      "options": [
       {
-       "t": "Take it: 20%",
+       "t": "Take it (EMIs hit 20%)",
        "e": "📱"
       },
       {
@@ -757,7 +757,7 @@
    "format": "chat",
    "label": "STORY",
    "hook": {
-    "text": "Paid ₹450. Now they want ₹5,000.",
+    "text": "They paid YOU ₹450. Now they want ₹5,000.",
     "emoji": "🚩"
    },
    "promise": "Make the smart move",
@@ -785,7 +785,7 @@
        "e": "💸"
       },
       {
-       "t": "Withdraw first",
+       "t": "Test with ₹1,000",
        "e": "🤔"
       },
       {

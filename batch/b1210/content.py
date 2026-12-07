@@ -69,7 +69,7 @@ ITEMS.append(dict(
  theme='debt and credit',
  short=dict(format='spot', label='MONEY WORD', hook=dict(text='Is YOUR card hurting your score?', emoji='📊'),
   promise='Spot it in 10 seconds',
-  scenes=[dict(type='spot', title="Deepa's month", q='What hurts her score?', lines=[{'t': 'EMI paid on time', 'v': r(5000)}, {'t': f'Card: {use_pct}% of limit', 'v': r(spent)}, {'t': 'Checked own score', 'v': r(0)}, {'t': 'Phone bill paid', 'v': r(499)}], answer=1, why=f'{use_pct}% of the limit used looks stretched. Aim under {rule}%.'),
+  scenes=[dict(type='spot', title='Your month', q='What hurts YOUR score?', lines=[{'t': 'EMI paid on time', 'v': r(5000)}, {'t': f'Card: {use_pct}% of limit', 'v': r(spent)}, {'t': 'Checked own score', 'v': r(0)}, {'t': 'Phone bill paid', 'v': r(499)}], answer=1, why=f'{use_pct}% of the limit used looks stretched. Aim under {rule}%.'),
           dict(type='question', open=True, q='Old unused card, no fee. Close or keep?', options=[{'t': 'Close it: less temptation', 'e': '✂️'}, {'t': 'Keep it: longer history', 'e': '🕰️'}], answer=0, why='Both can be right. Keep it if it never tempts you.')],
   end=dict(lines=['Spotted it? Nice 💪', 'Missed it? Save this'], cta='Comment A or B 👇')),
  mv_tldr=['A credit score shows lenders how reliably you repay.', 'In India it usually runs from 300 to 900 (as of December 2026).', f'Pay on time and keep card use well under {rule}% of the limit.', 'Checking your own score does not lower it.'],
@@ -126,7 +126,7 @@ ITEMS.append(dict(
  short=dict(format='rate', label='WEEKEND CHALLENGE', hook=dict(text="Will 2027's bills surprise YOU?", emoji='🗓️'),
   promise='Rate yourself in 20 seconds',
   scenes=[dict(type='rate', items=['I know my renewals', "I know 2027's fees", 'I save for big bills', 'I know my peak month'], meaning=['4? You plan ahead 💪', '2–3? Almost there', '0–1? Start the map']),
-          dict(type='question', open=True, q=f'Yearly bills: {r(big_y)}. How will YOU pay?', options=[{'t': f'{r(big_m)} a month', 'e': '🔁'}, {'t': 'All from a bonus', 'e': '🎁'}], answer=0, why='Monthly is steady. A bonus must surely come.')],
+          dict(type='question', open=True, q=f'Yearly bills: {r(big_y)}. How will YOU pay?', options=[{'t': f'{r(big_m)} a month', 'e': '🔁'}, {'t': 'All from a bonus', 'e': '🎁'}], answer=0, why='Monthly is steady. A bonus plan needs a sure bonus.')],
   end=dict(emoji='🗓️', lines=['12 boxes. Every big bill. One page.'], cta='Comment A or B 👇')),
  mv_tldr=['List every big 2027 bill on one page, with its month.', f'Add them up and divide by 12: {r(big_y)} ÷ 12 = {r(big_m)}.', 'Circle your most expensive month and prepare for it first.', 'Keep the page where you will see it.'],
  mv_try='Draw 12 boxes for 2027, write each big bill in its month, add them up and divide by 12.',
@@ -151,7 +151,7 @@ ITEMS.append(dict(
 <h2>How Grandpa Soren did it</h2>
 <p>Mr. Hoot remembers this one fondly. Every December, when the Viel children were small, Grandpa Soren handed each of them a paper envelope. Inside was {g(env)}, and on the front he wrote: "Gifts for 5 people. Plan first."</p>
 <p>The year Ronnie was about nine, he skipped the planning. On the first shopping trip he saw a remote-control car for his big brother Victor and spent {g(first)} on it, all in one go. On the way home he counted: {g(env)} − {g(first)} = <strong>{g(left)} left</strong> for four more people. That is {g(each_rest)} each.</p>
-<p>Soren did not rescue him, and did not scold him either. He just asked, "So what can you make for {g(each_rest)}?" Ronnie spent that weekend baking biscuits with Grandma Rosa and drawing cards. Nia still has hers. "Best card I ever got," Victor admits, "and the car broke in a week." Mr. Hoot adds: "The cheapest gift in the house lasted the longest."</p>
+<p>Soren did not rescue him, and did not scold him either. He just asked, "So what can you make for {g(each_rest)}?" Ronnie spent that weekend baking biscuits with Grandma Rosa and drawing cards. Nia still has hers. "Best card I ever got," she says. Victor laughs: "And the car broke in a week." Mr. Hoot adds: "The cheapest gift in the house lasted the longest."</p>
 <h2>The 15-minute game, step by step</h2>
 <ol>
 <li><strong>Pick the amount.</strong> Something your family is comfortable with. Put it in an envelope (or write it on one, for older children who pay online with you).</li>
@@ -187,7 +187,7 @@ ITEMS.append(dict(
  theme='family money tools',
  short=dict(format='thisorthat', label='FAMILY MONEY', hook=dict(text='Gift money gone on gift 1. Now what?', emoji='🎁'),
   promise='Two real parent choices', promise_sub='No wrong answers. Just YOU ✋',
-  scenes=[dict(type='thisorthat', open=True, q=f'{g(first)} of {g(env)} gone on gift 1. Four left.',
+  scenes=[dict(type='thisorthat', open=True, q=f'{g(first)} of {g(env)} spent on gift 1. 4 gifts to go.',
    a=dict(e='✋', title='Step in now', lines=['Rescue the plan'], result='Plan saved'), b=dict(e='🌱', title='Let them learn', lines=[f'{g(each_rest)} each for the rest'], result='Cheap lesson'),
    answer='a', why='Both are fair. Small sums, cheap lessons.'),
           dict(type='thisorthat', open=True, q='Who pays for a bigger gift?',
@@ -257,7 +257,7 @@ ITEMS.append(dict(
   promise='2 questions + 1 big choice',
   scenes=[dict(type='question', q=f'At an assumed {infl}%, prices double in…?', options=[{'t': '6 years', 'e': '⏱️'}, {'t': f'{dbl} years', 'e': '⏱️'}, {'t': '30 years', 'e': '⏱️'}], answer=1, why=f'Rule of 72: 72 ÷ {infl} = about {dbl} years.'),
           dict(type='question', q=f'Savings {sav}%, prices {infl}%. Buying power?', options=[{'t': f'Grows {sav}% a year', 'e': '📈'}, {'t': 'Stays the same', 'e': '➖'}, {'t': 'Falls ~2% a year', 'e': '📉'}], answer=2, why='The balance grows, but prices grow faster.'),
-          dict(type='question', open=True, q=f'{r(trip)} trip. Go now, or wait 2 years?', options=[{'t': 'Go this year', 'e': '✈️'}, {'t': 'Wait, save more', 'e': '⏳'}], answer=0, why=f'Waiting may cost {r(trip_gap)} more (assumed {infl}%).')],
+          dict(type='question', open=True, q=f'{r(trip)} trip. Go now, or wait 2 years?', options=[{'t': 'Go this year', 'e': '✈️'}, {'t': 'Wait, save more', 'e': '⏳'}], answer=0, why=f'Trip may cost {r(trip_gap)} more later (assumed {infl}%). Waiting avoids debt.')],
   end=dict(lines=["2/2? You're ready 💪", '1/2? Almost there', '0/2? Save and retry'], cta='Comment your score 👇')),
  mv_tldr=['Inflation means the same money buys a little less each year.', f'At an assumed {infl}%, a {r(basket)} basket costs {r(next_yr)} next year.', f'Rule of 72: 72 ÷ {infl} = about {dbl} years for prices to double.', f'Savings at {sav}% with prices at {infl}% lose about 2% buying power a year.'],
  mv_try='Pick one goal 5+ years away and use the rule of 72 with an assumed rate to see how much its price might grow.',
@@ -311,7 +311,7 @@ ITEMS.append(dict(
  linkedin_tags='#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #DebtFree',
  yt_title='Small EMIs Myth: Guess What 3 EMIs Cost YOU a Year #MoneyViel #shorts',
  yt_desc_hook=f'Small EMIs never hurt your budget? Guess what three small EMIs really cost in a year, then make one real choice.',
- tool_name='Before You Borrow', tool_path='moneyviel.com/money-tools/before-you-borrow',
+ tool_name='Before You Borrow tool', tool_path='moneyviel.com/money-tools/before-you-borrow',
  yt_hashtags='#EMI #MythOrFact',
  yt_tags='small emis, emi budget, too many emis, no cost emi, emi to income ratio, buy now pay later, debt free tips, myth or fact',
  featured=dict(title='Small EMIs Never Hurt?', emoji='📱', badge='MYTH OR FACT', lines='Small EMIs Never|Hurt Your Budget?'),
@@ -320,7 +320,7 @@ ITEMS.append(dict(
  short=dict(format='guess', label='MYTH OR FACT', hook=dict(text='Are YOUR "small" EMIs really small?', emoji='📱'),
   promise='Guess the yearly total',
   scenes=[dict(type='guess', q=f'3 small EMIs = {r(emi_m)} a month. A year?', options=[r(6000), r(54000), r(emi_y)], answer=2, value=emi_y, prefix='₹', why=f'{r(emi_m)} a month × 12 = {r(emi_y)} a year.'),
-          dict(type='question', open=True, q=f'EMIs take {pct_now}% of pay. New phone EMI?', options=[{'t': f'Take it: {pct_new}%', 'e': '📱'}, {'t': 'Wait for now', 'e': '⏳'}], answer=0, why='It fits a common rule, but the safety fund is thin.')],
+          dict(type='question', open=True, q=f'EMIs take {pct_now}% of pay. New phone EMI?', options=[{'t': f'Take it (EMIs hit {pct_new}%)', 'e': '📱'}, {'t': 'Wait for now', 'e': '⏳'}], answer=0, why='It fits a common rule, but the safety fund is thin.')],
   end=dict(lines=['Small EMIs add up. Know your total %.'], cta='Comment A or B 👇')),
  mv_tldr=['Small EMIs add up and book future salary in advance.', f'{r(e1)} + {r(e2)} + {r(e3)} a month = {r(emi_y)} a year.', 'Add up every EMI and know your share of take-home pay.', 'Check the full cost, not only the monthly number.'],
  mv_try='Add up every EMI you pay today and divide by your take-home pay. Keep that percentage in mind before your next purchase.',
@@ -380,10 +380,10 @@ ITEMS.append(dict(
  featured=dict(title="Ronnie's 'Easy Task' Message", emoji='🚩', badge='STORY', lines="Ronnie's ₹5,000|'Easy Task' Message"),
  pinned_question='Warn the family group, or keep quiet to spare a friend? What would YOU do? 👇',
  theme='scams and safety',
- short=dict(format='chat', label='STORY', hook=dict(text=f'Paid {g(paid)}. Now they want {g(dep)}.', emoji='🚩'),
+ short=dict(format='chat', label='STORY', hook=dict(text=f'They paid YOU {g(paid)}. Now they want {g(dep)}.', emoji='🚩'),
   promise='Make the smart move',
   scenes=[dict(type='chat', bubbles=[{'from': 'them', 't': 'Like 3 videos, earn daily! 👍'}, {'from': 'them', 't': f'{g(t1)} + {g(t2)} paid to you ✅'}, {'from': 'them', 't': f'VIP task: deposit {g(dep)}, get {g(promised)}! ⏰'}],
-   q='What should he do?', options=[{'t': f'Pay {g(dep)} fast', 'e': '💸'}, {'t': 'Withdraw first', 'e': '🤔'}, {'t': 'Block and report', 'e': '🚫'}], answer=2, why=f'Never pay to get paid. The {g(paid)} was bait.'),
+   q='What should he do?', options=[{'t': f'Pay {g(dep)} fast', 'e': '💸'}, {'t': 'Test with ₹1,000', 'e': '🤔'}, {'t': 'Block and report', 'e': '🚫'}], answer=2, why=f'Never pay to get paid. The {g(paid)} was bait.'),
           dict(type='question', open=True, q='A friend lost ₹5,000. Warn the family chat?', options=[{'t': 'Yes, no names', 'e': '📣'}, {'t': 'No, keep quiet', 'e': '🤐'}], answer=0, why='Both care: one warns others, one protects him.')],
   end=dict(lines=['Got it? Scam-smart 💪', 'Missed it? Save and share'], cta='Comment A or B 👇')),
  mv_tldr=['A real job never asks you to pay to get paid.', f'Small early payouts ({g(paid)} here) are bait, not proof.', 'Deposits to "unlock" tasks or withdrawals are the trap.', 'Stop, block, report, and talk to someone you trust.'],

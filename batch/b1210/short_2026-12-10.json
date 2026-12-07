@@ -9,8 +9,8 @@
  "scenes": [
   {
    "type": "spot",
-   "title": "Deepa's month",
-   "q": "What hurts her score?",
+   "title": "Your month",
+   "q": "What hurts YOUR score?",
    "lines": [
     {
      "t": "EMI paid on time",

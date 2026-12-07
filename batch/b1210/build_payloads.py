@@ -8,12 +8,13 @@ DISC = '<!-- wp:paragraph {"fontSize":"small"} -->\n<p class="has-small-font-siz
 yt, posts = [], []
 for it in items:
     cast = it['kind'] in ('story', 'family')
-    desc = it['yt_desc_hook'] + f"\n\n🔎 Search \"moneyviel.com\" for the free {it['tool_name']}\n🌐 {it['tool_path']}\n\n"
+    desc = it['yt_desc_hook'] + f"\n🌐 {it['tool_path']}\n🔎 Search \"moneyviel.com\" for the free {it['tool_name']}\n\n"
     if cast: desc += 'Amounts in ₹. The same maths works in any currency.\n'
     if it['kind'] == 'guide': desc += 'Made-up prices for learning, not a prediction. Mutual fund investments are subject to market risks. For personal decisions, speak to a SEBI-registered investment adviser.\n'
-    desc += 'Education only, not financial advice.\n\n#MoneyViel ' + it['yt_hashtags'] + '\n\n' + CR   # RUNBOOK 0u: at most 3 hashtags
-    tags = BASE + ', ' + it['yt_tags']
-    assert len(tags) <= 450, len(tags)
+    desc += 'Education only, not financial advice.\n\n#MoneyViel ' + it['yt_hashtags'].split()[0] + '\n\n' + CR   # GATE 1: #MoneyViel + 1 topic (+ #shorts in title) = 3 distinct
+    tl = ['moneyviel'] + it['yt_tags'].split(', ')[:7]   # GATE 1: 5-8 exact-match tags, no generic base list
+    assert 5 <= len(tl) <= 8 and len(set(tl)) == len(tl)
+    tags = ', '.join(tl)
     yt.append(dict(date=it['date'], file=f"{it['date']}-{it['kind']}.mp4", title=it['yt_title'], desc=desc, tags=tags, pinned_question=it['pinned_question']))
     embed = '<!-- wp:embed {"url":"SHORT_URL","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-9-16 wp-has-aspect-ratio"} -->\n<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-9-16 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">\nSHORT_URL\n</div></figure>\n<!-- /wp:embed -->'
     content = embed + '\n\n<!-- wp:html -->\n' + it['content_html'] + '\n<!-- /wp:html -->\n\n<!-- wp:heading {"level":3} -->\n<h3 class="wp-block-heading">Your small step today</h3>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>' + it['small_step'] + '</p>\n<!-- /wp:paragraph -->\n\n' + DISC

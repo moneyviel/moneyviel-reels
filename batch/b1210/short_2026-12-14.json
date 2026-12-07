@@ -26,7 +26,7 @@
    "q": "EMIs take 15% of pay. New phone EMI?",
    "options": [
     {
-     "t": "Take it: 20%",
+     "t": "Take it (EMIs hit 20%)",
      "e": "📱"
     },
     {
