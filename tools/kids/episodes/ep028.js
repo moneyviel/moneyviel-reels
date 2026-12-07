@@ -67,7 +67,7 @@ true
 },
 {
 "k": "choice",
-"setup": "One week later, Piggu<br>only still wants the kite.",
+"setup": "One week later, Piggu<br>still wants only the kite.",
 "q": "Can Piggu buy it<br>with 30 coins?",
 "answer": "Yes! 5 coins left! 🪁",
 "explain": "30 − 25 = 5.<br>Waiting helped!",
@@ -84,5 +84,6 @@ true
 "text": "Write it down,<br>wait, then choose! 📝",
 "next": "The Hole in the Pocket! 👖"
 }
-]
+],
+"safe": true
 });

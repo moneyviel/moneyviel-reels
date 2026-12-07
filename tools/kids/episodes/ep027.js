@@ -80,5 +80,6 @@ KIT({
 "text": "Different coins,<br>same amount! ⭐",
 "next": "The Wait-and-See List! 📝"
 }
-]
+],
+"safe": true
 });

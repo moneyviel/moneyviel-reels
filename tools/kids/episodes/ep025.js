@@ -55,7 +55,8 @@ KIT({
 "step": 15,
 "label": "Jar"
 },
-"answer": "15 in each jar! ⭐"
+"answer": "15 in each jar! ⭐",
+"ansSize": 104
 },
 {
 "k": "say",
@@ -83,5 +84,6 @@ KIT({
 "text": "Save, spend<br>and share! ❄️",
 "next": "Two Wishes, 20 Coins! 🤔"
 }
-]
+],
+"safe": true
 });

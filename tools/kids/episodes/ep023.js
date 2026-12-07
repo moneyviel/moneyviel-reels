@@ -88,5 +88,6 @@ true
 "text": "Some of the best<br>fun is free! 📚",
 "next": "Piggu Checks the Change! 🔍"
 }
-]
+],
+"safe": true
 });

@@ -50,7 +50,7 @@ dict(no=25, date='2026-12-12', title="The Winter Jars", bg='sky', checks=[['45/3
  {'k':'say','who':'sikka','text':'Our snow-day jobs<br>earned 45 coins! ❄️','prop':'❄️','ms':'wow'},
  {'k':'say','who':'piggu','text':'Can I spend it ALL<br>on cocoa? ☕','prop':'☕','mp':'wow','dur':4.6},
  {'k':'say','who':'sikka','text':"Let's use 3 jars:<br>save, spend, share! 🫙",'ms':'wink','dur':5},
- {'k':'guess','q':'45 coins in<br>3 equal jars.<br>How many in each?','ans':{'kind':'stacks','n':3,'step':15,'label':'Jar'},'answer':'15 in each jar! ⭐'},
+ {'k':'guess','q':'45 coins in<br>3 equal jars.<br>How many in each?','ans':{'kind':'stacks','n':3,'step':15,'label':'Jar'},'answer':'15 in each jar! ⭐','ansSize':104},
  {'k':'say','who':'piggu','text':'But then… why a<br>SHARE jar? 🤔','mp':'think','dur':4.6},
  {'k':'choice','setup':'Share jar: 15 coins.<br>The winter giving box<br>needs warm socks. 🧦','q':'Cocoa for Piggu,<br>or socks to give?','answer':'Socks to give! 🧦','explain':'Cocoa comes from<br>the spend jar! ☕','hold':4.5},
  {'k':'win','who':'piggu','text':'Socks for others,<br>cocoa for me! ☕','prop':'🧦'},
@@ -70,11 +70,11 @@ dict(no=26, date='2026-12-13', title="Two Wishes, 20 Coins", bg='dusk', checks=[
  {'k':'guess','q':'Yo-yo 20.<br>Puzzle 20.<br>How much for both?','ans':{'kind':'text','text':'20 + 20 = 40'},'answer':'40 coins! 😮'},
  {'k':'say','who':'sikka','text':'But then… you only<br>have 20 coins! 🤔','ms':'think','dur':4.6},
  {'k':'say','who':'sikka','text':"Pick the one you'll<br>use the most! 💡",'ms':'wink','dur':4.6},
- {'k':'choice','setup':'Piggu already has<br>a yo-yo at home! 🪀','q':'Yo-yo or<br>puzzle?','answer':'The puzzle! 🧩','explain':'Something new to play,<br>no double toy!','hold':4.8},
+ {'k':'choice','setup':'Piggu already has<br>a yo-yo at home! 🪀','q':'Yo-yo or<br>puzzle?','answer':'The puzzle! 🧩','explain':'New to play with,<br>not two yo-yos!','hold':4.8},
  {'k':'win','who':'piggu','text':'I chose what<br>I love most! 🧩','prop':'🧩'},
  {'k':'lesson','text':"Can't have it all?<br>Pick what matters! 💡",'next':"Sikka's Coin Puzzle! 🧩"}],
  story=["Piggu has 20 coins. \"I want it all!\" says Piggu. A yo-yo costs 20 coins and a puzzle costs 20 coins.", "Sikka says, \"Pick the one you'll use the most!\""],
- guess=["A yo-yo costs 20 coins and a puzzle costs 20 coins. How much for both?", "<strong>Answer: 40 coins!</strong> 20 + 20 = 40. But Piggu only has 20 coins, so Piggu can buy just one.", "Then Piggu remembers: there is already a yo-yo at home! Yo-yo or puzzle? <strong>The puzzle!</strong> Something new to play with, and no double toy."],
+ guess=["A yo-yo costs 20 coins and a puzzle costs 20 coins. How much for both?", "<strong>Answer: 40 coins!</strong> 20 + 20 = 40. But Piggu only has 20 coins, so Piggu can buy just one.", "Then Piggu remembers: there is already a yo-yo at home! Yo-yo or puzzle? <strong>The puzzle!</strong> Something new to play with, instead of two yo-yos."],
  activity="Draw 2 things you would love to have. Pretend you have enough coins for only ONE. Which one would you use the most? Tell a grown-up why.",
  yt="Two Wishes, 20 Coins 🤔 Yo-Yo or Puzzle? | Piggu & Sikka | MoneyViel Kids Ep 26",
  desc="A money story for kids about making choices: Piggu has 20 coins and wants a yo-yo AND a puzzle. 🤔\nPause and guess: yo-yo 20, puzzle 20. How much for both?\nBut then… Piggu only has 20 coins!\n\nLesson: Can't have it all? Pick what matters! 💡",
@@ -106,11 +106,11 @@ dict(no=28, date='2026-12-15', title="The Wait-and-See List", bg='mint', checks=
  {'k':'guess','q':'Car 15 + kite 25<br>+ stickers 10.<br>How much for all?','ans':{'kind':'text','text':'15 + 25 + 10 = 50'},'answer':'50 coins! 😮'},
  {'k':'say','who':'sikka','text':"Over 30! Let's write<br>a list and wait. 📝",'ms':'think','dur':5.5},
  {'k':'say','who':'piggu','text':'But then… a whole<br>week of waiting? 😮','mp':'think','dur':4.6},
- {'k':'choice','setup':'One week later, Piggu<br>only still wants the kite.','q':'Can Piggu buy it<br>with 30 coins?','answer':'Yes! 5 coins left! 🪁','explain':'30 − 25 = 5.<br>Waiting helped!','good':True},
+ {'k':'choice','setup':'One week later, Piggu<br>still wants only the kite.','q':'Can Piggu buy it<br>with 30 coins?','answer':'Yes! 5 coins left! 🪁','explain':'30 − 25 = 5.<br>Waiting helped!','good':True},
  {'k':'win','who':'piggu','text':'I waited and<br>got my kite! 🪁','prop':'🪁'},
  {'k':'lesson','text':'Write it down,<br>wait, then choose! 📝','next':'The Hole in the Pocket! 👖'}],
  story=["Piggu wants a toy car, a kite AND stickers! The car costs 15 coins, the kite costs 25 coins and the stickers cost 10 coins. Piggu has 30 coins.", "Sikka says, \"That's more than 30! Let's write a wait-and-see list and wait one week.\""],
- guess=["Car 15 + kite 25 + stickers 10. How much for all three?", "<strong>Answer: 50 coins!</strong> 15 + 25 + 10 = 50. That is more than Piggu's 30 coins.", "One week later, Piggu only still wants the kite. Can Piggu buy it with 30 coins? <strong>Yes!</strong> 30 − 25 = 5, so 5 coins are left. Waiting helped Piggu find what really mattered."],
+ guess=["Car 15 + kite 25 + stickers 10. How much for all three?", "<strong>Answer: 50 coins!</strong> 15 + 25 + 10 = 50. That is more than Piggu's 30 coins.", "One week later, Piggu still wants only the kite. Can Piggu buy it with 30 coins? <strong>Yes!</strong> 30 − 25 = 5, so 5 coins are left. Waiting helped Piggu find what really mattered."],
  activity="Make your own wait-and-see list. Write or draw 3 things you want. Wait one week, then look again with a grown-up. Do you still want all of them?",
  yt="The Wait-and-See List 📝 Wait or Buy It All? | Piggu & Sikka | MoneyViel Kids Ep 28",
  desc="A money story for kids about waiting before you buy: Piggu wants a car, a kite AND stickers, but has 30 coins. 📝\nPause and guess: car 15 + kite 25 + stickers 10. How much for all?\nBut then… Sikka says wait a whole week!\n\nLesson: Write it down, wait, then choose! 📝",
@@ -175,6 +175,7 @@ if __name__ == '__main__':
         total, errs = timing(e)
         assert not errs, (e['no'], errs)
         spec = {k: e[k] for k in ('no', 'title', 'bg', 'checks', 'beats')}
+        spec['safe'] = True  # epkit.js: Ep 23+ layout with all top text below y 380
         js = f"// Ep {e['no']}: {e['title']} (generated from episodes_src3.py; maths checks listed in 'checks')\nKIT({json.dumps(spec, ensure_ascii=False, indent=0)});\n"
         open(os.path.join(here, 'episodes', 'ep%03d.js' % e['no']), 'w').write(js)
         print(e['no'], e['date'], e['title'], f'{total:.2f}s')

@@ -90,5 +90,6 @@ KIT({
 "text": "Count your change,<br>be honest! 💛",
 "next": "The Winter Jars! ❄️"
 }
-]
+],
+"safe": true
 });

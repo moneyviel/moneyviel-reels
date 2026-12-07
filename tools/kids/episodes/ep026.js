@@ -64,7 +64,7 @@ true
 "setup": "Piggu already has<br>a yo-yo at home! 🪀",
 "q": "Yo-yo or<br>puzzle?",
 "answer": "The puzzle! 🧩",
-"explain": "Something new to play,<br>no double toy!",
+"explain": "New to play with,<br>not two yo-yos!",
 "hold": 4.8
 },
 {
@@ -78,5 +78,6 @@ true
 "text": "Can't have it all?<br>Pick what matters! 💡",
 "next": "Sikka's Coin Puzzle! 🧩"
 }
-]
+],
+"safe": true
 });

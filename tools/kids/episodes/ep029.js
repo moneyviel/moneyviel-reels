@@ -80,5 +80,6 @@ KIT({
 "text": "Keep your coins<br>in a safe place! 🏠",
 "next": "The Gift Budget! 🎁"
 }
-]
+],
+"safe": true
 });
