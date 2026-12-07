@@ -51,8 +51,15 @@ Channel: **@moneyvielkids** (UCZmZj7a0pktCih6UgiNkJqA), Made for Kids. Audience:
 | 20 | The Two Shops 🏷️ | Compare prices | 3 × 6 = 18 vs pack 15 → save 3 | A pack is a deal only if you need them all |
 | 21 | Piggu's Goal Chart ⭐ | Saving for a goal | 40 ÷ 5 = 8 days | Spent 5 on day 4 → 9 days |
 | 22 | Lights Off, Coins Saved 💡 | Taking care of what we use | 2 × 7 = 14 | Switch off empty rooms |
-| 23 | The Library Treasure 📚 | Some fun is free (planned next) | — | — |
-(Ep 16–22 specs: tools/kids/episodes_src2.py, scheduled 3–9 Dec 2026.)
+| 23 | The Library Treasure 📚 | Some fun is free | 3 books × 10 = 30 (has only 10) | Library: 3 books × 2 days = 6 ≤ 7 → in time |
+| 24 | Piggu Checks the Change 🔍 | Count your change, be honest | 20 − 15 = 5 | Shop gives 10 → give 5 back |
+| 25 | The Winter Jars ❄️ | Save, spend, share | 45 ÷ 3 = 15 each | Share jar: socks for the giving box |
+| 26 | Two Wishes, 20 Coins 🤔 | Choosing what matters | 20 + 20 = 40 > 20 | Already has a yo-yo → puzzle |
+| 27 | Sikka's Coin Puzzle 🧩 | Different coins, same amount | 10 + 10 + 5 = 25 | Only 5s: 5 × 5 = 25 |
+| 28 | The Wait-and-See List 📝 | Wait before you buy | 15 + 25 + 10 = 50 > 30 | A week later only the kite: 30 − 25 = 5 |
+| 29 | The Hole in the Pocket 👖 | Keep coins in a safe place | 40 − 5 − 5 − 5 = 25 | Pocket or safe at home → home |
+| 30 | The Gift Budget 🎁 | Budget for gifts (planned next; Ep 29 teases it) | — | — |
+(Ep 16–22 specs: tools/kids/episodes_src2.py, scheduled 3–9 Dec 2026. Ep 23–29: tools/kids/episodes_src3.py, 10–16 Dec 2026; payloads `python3 tools/kids/build_kids_payloads.py episodes_src3`.)
 After Ep 16: continue with new stories on the same lesson list (saving goal, earning, needs vs wants, sharing, comparing, budgeting, waiting, taking care), with fresh situations (school fair, rainy-day jar, birthday party, garden, picnic, festival lights, snow day, beach trip).
 
 ## Global and festivals
