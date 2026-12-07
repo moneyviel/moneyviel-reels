@@ -4,7 +4,7 @@
 //        node make_short2.js spec.json outdir --frames [fps] [scale]  -> RUNBOOK 0s: frame-stepped virtual-time render, PNG frames outdir/f%05d.png
 //            (default 60 fps, scale 2 = 2160x3840), then: node make_short2.js ... prints {frames,fps}; encode with tools/encode_frames.sh
 // spec = item.short from batch items.json (format, label, hook{text,emoji}, promise, scenes[], end{lines[],cta})
-// scene types: question, spot, guess, thisorthat, chat, rate. All numbers come precomputed in the spec.
+// scene types: question, spot, guess, thisorthat, chat, rate. All numbers come precomputed in the spec. Add "open": true to a question/thisorthat scene for an adult trade-off beat (RUNBOOK 0v): no right/wrong reveal (all options turn gold), not scored; "answer" is ignored.
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const spec=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));const outDir=process.argv[3]||'/tmp/s2';const SNAP=process.argv.includes('--snap');
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
@@ -12,7 +12,7 @@ const words=s=>String(s||'').trim().split(/\s+/).filter(Boolean).length;
 const readT=s=>words(s)/2.5+1.5;
 const logo='data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'longform/logo_light.png')).toString('base64');
 const L='ABCD';
-const scored=spec.scenes.filter(s=>s.type!=='rate').length;
+const scored=spec.scenes.filter(s=>s.type!=='rate'&&!s.open).length;  // s.open = adult trade-off beat (RUNBOOK 0v): no wrong answer, not scored
 const VSHIM=process.argv.includes('--frames')?'<script>\n(function(){window.__V=0;const q=[];window.requestAnimationFrame=function(cb){q.push(cb);return q.length};\nconst pn=performance.now.bind(performance);window.__VT=false;performance.now=function(){return window.__VT?window.__V*1000:pn()};\nconst born=new WeakMap();\nwindow.__tick=function(dt){window.__V+=dt;const cbs=q.splice(0,q.length);cbs.forEach(cb=>{try{cb(window.__V*1000)}catch(e){}});\n document.getAnimations().forEach(a=>{if(!born.has(a))born.set(a,window.__V);try{a.pause();a.currentTime=(window.__V-born.get(a))*1000}catch(e){}})};\nwindow.__flush=function(){for(let i=0;i<3;i++){const cbs=q.splice(0,q.length);cbs.forEach(cb=>{try{cb(window.__V*1000)}catch(e){}})}};\n})();\n</script>':'';
 const html=`<!doctype html><meta charset=utf-8>${VSHIM}<style>
 @font-face{font-family:P;src:url(file://${__dirname}/longform/Poppins-Bold.ttf);font-weight:700}
@@ -45,6 +45,7 @@ body{background:#1b1340}
 .tt .h{font-size:30px;line-height:1.15;display:flex;gap:10px;align-items:center}.tt .ln{font-size:24px;font-weight:500;color:#e9e4ff;line-height:1.3;margin-top:4px}
 .tt .res{font-size:28px;color:#ffd47a;margin-top:6px}
 .tt.ok{background:#14804a;border-color:#3ddc84;transform:scale(1.03)}.tt.no{opacity:.4;filter:grayscale(1)}
+.card.op,.tt.op{border-color:#ffb020;background:#3a2c80}.card.op .lt{background:#ffd47a}
 #cd{display:flex;align-items:center;gap:14px;font-size:26px;margin-top:6px}
 #ring{width:64px;height:64px;position:relative;flex:none}#ring svg{transform:rotate(-90deg)}#ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:30px;color:#ffb020}
 .why{font-size:26px;line-height:1.25;color:#fff;background:#2a1f5c;border-left:6px solid #3ddc84;border-radius:10px;padding:8px 12px;margin-top:8px}
@@ -66,6 +67,7 @@ function ring(n){add('<div id="cd"><div id="ring"><svg width=64 height=64><circl
  requestAnimationFrame(()=>requestAnimationFrame(()=>{document.getElementById('rc').style.strokeDashoffset='170'}))}
 function rn(k){const b=document.getElementById('rn');if(b)b.textContent=k}
 function dropRing(){const c=document.getElementById('cd');if(c)c.parentNode.remove()}
+function openAll(sel){document.querySelectorAll(sel).forEach(c=>c.classList.add('op'))}
 function reveal(sel,ans){document.querySelectorAll(sel).forEach((c,i)=>c.classList.add(i===ans?'ok':'no'));const c=document.querySelectorAll(sel)[ans];if(c){const lt=c.querySelector('.lt');if(lt)lt.textContent='✅';}}
 function count(id,to,prefix){const el=document.getElementById(id);const t0=performance.now();const f=()=>{const p=Math.min(1,(performance.now()-t0)/1400);el.textContent=prefix+Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en-IN');if(p<1)requestAnimationFrame(f)};f()}
 </script></body>`;
@@ -80,8 +82,8 @@ let qi=0;
 function countdown(){step(`ring(5)`,1,'tick');for(let k=4;k>=1;k--)step(`rn(${k})`,1,'tick',k===3?'countdown':null);}
 function cardsHtml(opts){return opts.map((o,i)=>`<div class="card${o.v?' sv':''}"><span class="lt">${L[i]}</span><span class="tx">${o.e?o.e+' ':''}${esc(o.t)}</span>${o.v?`<span class="v">${esc(o.v)}</span>`:''}</div>`)}
 for(const s of spec.scenes){
-  if(s.type!=='rate'){qi++;}
-  const P=s.type==='rate'?'':(scored>1?`QUESTION ${qi}/${scored} · KEEP SCORE`:'YOUR TURN');
+  if(s.type!=='rate'&&!s.open){qi++;}
+  const P=s.type==='rate'?'':s.open?'NO WRONG ANSWER · YOU DECIDE':(scored>1?`QUESTION ${qi}/${scored} · KEEP SCORE`:'YOUR TURN');
   if(s.type==='question'||s.type==='spot'||s.type==='guess'||s.type==='chat'){
     if(s.type==='chat'){
       step(`clear();pill(${E(P)});add('<div class="phone">📱 New messages</div>')`,0.8,null);
@@ -94,15 +96,15 @@ for(const s of spec.scenes){
     step(`clear();pill(${E(P)});add('<div class="q">'+${E(esc(head))}+'</div>')`,1.4,'slide','q');
     cardsHtml(opts).forEach((c,i)=>step(`add(${E(c.replace(/class="card"/,'class="card" data-k'))});`,0.6,null,i===opts.length-1?'cards':null));
     countdown();
-    step(`dropRing();reveal('.card',${s.answer});`+(s.type==='guess'?`(function(){const c=document.querySelectorAll('.card')[${s.answer}].querySelector('.tx');c.innerHTML='💰 <span id="cnt">₹0</span>';count('cnt',${Number(s.value)},${E(s.prefix||'₹')})})();`:''),0.9,'good','reveal');
+    step(`dropRing();`+(s.open?`openAll('.card');`:`reveal('.card',${s.answer});`)+(s.type==='guess'?`(function(){const c=document.querySelectorAll('.card')[${s.answer}].querySelector('.tx');c.innerHTML='💰 <span id="cnt">₹0</span>';count('cnt',${Number(s.value)},${E(s.prefix||'₹')})})();`:''),0.9,'good','reveal');
     step(`(function(){const st=document.getElementById('stage');const lc=st.lastElementChild;const used=lc?lc.offsetTop+lc.offsetHeight:0;if(used>st.clientHeight-120){const q=document.querySelector('.q');if(q)q.parentNode.style.display='none'}})();add('<div class="why">'+${E(esc(s.why))}+'</div>')`,readT(s.why)+0.2,null,'why');
   } else if(s.type==='thisorthat'){
     step(`clear();pill(${E(P)});add('<div class="q">'+${E(esc(s.q))}+'</div>')`,2.0,'slide','q');
     for(const [i,k] of [[0,'a'],[1,'b']]){const o=s[k];
-      step(`add(${E(`<div class="tt"><div class="h"><span class="lt" style="flex:none;width:40px;height:40px;border-radius:10px;background:#ffb020;color:#1b1340;display:flex;align-items:center;justify-content:center;font-size:26px">${L[i]}</span>${o.e||''} ${esc(o.title)}</div>${(o.lines||[]).slice(0,1).map(x=>`<div class="ln">• ${esc(x)}</div>`).join('')}<div class="res" id="res${i}">= ?</div></div>`)})`,Math.max(1.6,words(o.title+' '+(o.lines||[]).join(' '))/3.5),null,i?'cards':null);}
+      step(`add(${E(`<div class="tt"><div class="h"><span class="lt" style="flex:none;width:40px;height:40px;border-radius:10px;background:#ffb020;color:#1b1340;display:flex;align-items:center;justify-content:center;font-size:26px">${L[i]}</span>${o.e||''} ${esc(o.title)}</div>${(o.lines||[]).slice(0,1).map(x=>`<div class="ln">• ${esc(x)}</div>`).join('')}${o.result!=null?`<div class="res" id="res${i}">= ?</div>`:''}</div>`)})`,Math.max(1.6,words(o.title+' '+(o.lines||[]).join(' '))/3.5),null,i?'cards':null);}
     countdown();
     const ai=s.answer==='a'?0:1;
-    step(`dropRing();document.getElementById('res0').textContent='= '+${E(s.a.result)};document.getElementById('res1').textContent='= '+${E(s.b.result)};reveal('.tt',${ai});`,1.2,'good','reveal');
+    step(`dropRing();`+[0,1].filter(i=>s[i?'b':'a'].result!=null).map(i=>`document.getElementById('res${i}').textContent='= '+${E(s[i?'b':'a'].result)};`).join('')+(s.open?`openAll('.tt');`:`reveal('.tt',${ai});`),1.2,'good','reveal');
     step(`(function(){const st=document.getElementById('stage');const lc=st.lastElementChild;const used=lc?lc.offsetTop+lc.offsetHeight:0;if(used>st.clientHeight-120){const q=document.querySelector('.q');if(q)q.parentNode.style.display='none'}})();add('<div class="why">'+${E(esc(s.why))}+'</div>')`,readT(s.why)+0.8,null,'why');
   } else if(s.type==='rate'){
     step(`clear();pill('COUNT YOUR YESES');add('<div class="q">Be honest: do YOU do this? ✋</div>')`,2.2,'slide','q');

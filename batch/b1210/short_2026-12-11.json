@@ -1,0 +1,49 @@
+{
+ "format": "rate",
+ "label": "WEEKEND CHALLENGE",
+ "hook": {
+  "text": "Will 2027's bills surprise YOU?",
+  "emoji": "🗓️"
+ },
+ "promise": "Rate yourself in 20 seconds",
+ "scenes": [
+  {
+   "type": "rate",
+   "items": [
+    "I know my renewals",
+    "I know 2027's fees",
+    "I save for big bills",
+    "I know my peak month"
+   ],
+   "meaning": [
+    "4? You plan ahead 💪",
+    "2–3? Almost there",
+    "0–1? Start the map"
+   ]
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Yearly bills: ₹36,000. How will YOU pay?",
+   "options": [
+    {
+     "t": "₹3,000 a month",
+     "e": "🔁"
+    },
+    {
+     "t": "All from a bonus",
+     "e": "🎁"
+    }
+   ],
+   "answer": 0,
+   "why": "Monthly is steady. A bonus must surely come."
+  }
+ ],
+ "end": {
+  "emoji": "🗓️",
+  "lines": [
+   "12 boxes. Every big bill. One page."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

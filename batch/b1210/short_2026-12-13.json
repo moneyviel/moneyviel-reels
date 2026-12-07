@@ -1,0 +1,76 @@
+{
+ "format": "quiz",
+ "label": "QUIZ",
+ "hook": {
+  "text": "Are YOUR savings quietly shrinking?",
+  "emoji": "📈"
+ },
+ "promise": "2 questions + 1 big choice",
+ "scenes": [
+  {
+   "type": "question",
+   "q": "At an assumed 6%, prices double in…?",
+   "options": [
+    {
+     "t": "6 years",
+     "e": "⏱️"
+    },
+    {
+     "t": "12 years",
+     "e": "⏱️"
+    },
+    {
+     "t": "30 years",
+     "e": "⏱️"
+    }
+   ],
+   "answer": 1,
+   "why": "Rule of 72: 72 ÷ 6 = about 12 years."
+  },
+  {
+   "type": "question",
+   "q": "Savings 4%, prices 6%. Buying power?",
+   "options": [
+    {
+     "t": "Grows 4% a year",
+     "e": "📈"
+    },
+    {
+     "t": "Stays the same",
+     "e": "➖"
+    },
+    {
+     "t": "Falls ~2% a year",
+     "e": "📉"
+    }
+   ],
+   "answer": 2,
+   "why": "The balance grows, but prices grow faster."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "₹50,000 trip. Go now, or wait 2 years?",
+   "options": [
+    {
+     "t": "Go this year",
+     "e": "✈️"
+    },
+    {
+     "t": "Wait, save more",
+     "e": "⏳"
+    }
+   ],
+   "answer": 0,
+   "why": "Waiting may cost ₹6,180 more (assumed 6%)."
+  }
+ ],
+ "end": {
+  "lines": [
+   "2/2? You're ready 💪",
+   "1/2? Almost there",
+   "0/2? Save and retry"
+  ],
+  "cta": "Comment your score 👇"
+ }
+}

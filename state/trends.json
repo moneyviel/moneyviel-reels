@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-07",
+ "method": "RUNBOOK 0u item 1, without a browser: Google/YouTube search-suggestion endpoint (suggestqueries.google.com, gl=IN, hl=en; ds=yt for YouTube) read via curl, plus WebSearch for year-end money articles (India + worldwide). Google Trends and YouTube Studio search terms were NOT read this run (no browser allowed).",
+ "questions": [
+  {"q": "how does sip work / sip vs lumpsum", "where": "Google + YouTube suggestions IN ('how does sip work in india', 'sip vs lumpsum', 'sip vs lumpsum calculator')", "used": "Wed 16 Dec guide: SIP vs Lump Sum Explained With a Simple Example"},
+  {"q": "what is credit score and how does it work", "where": "YouTube suggestions IN", "used": "Thu 10 Dec Money Word: Credit Score"},
+  {"q": "what is inflation / inflation rate in india 2026", "where": "Google suggestions IN", "used": "Sun 13 Dec Quiz: Inflation (assumed rates only)"},
+  {"q": "how much emergency fund should i have india", "where": "YouTube suggestions IN (top suggestion)", "used": "no - already answered on moneyviel.com (Emergency Fund Calculator page 2077, Quiz post 2266)"},
+  {"q": "how to save money from salary every month", "where": "YouTube suggestions IN", "used": "no - covered by 'Myth or Fact: You Need a Big Salary to Start Saving' and the ₹25,000 budget guide"},
+  {"q": "50 30 20 rule (kya hai / with Indian example)", "where": "Google suggestions IN", "used": "candidate for a later guide (only one paragraph on moneyviel.com, in post 2272)"},
+  {"q": "term insurance how much to take / life insurance how much cover do i need", "where": "Google suggestions IN", "used": "candidate for a later guide (rule-of-thumb education + licensed adviser line)"},
+  {"q": "how to save money as a student", "where": "YouTube suggestions IN", "used": "candidate (Nia storyline)"},
+  {"q": "online task / part-time job scams ('pay to get paid')", "where": "FTC consumer alert Aug 2025 + FTC data spotlight (worldwide)", "used": "Tue 15 Dec Story: Ronnie's 'easy task' message"},
+  {"q": "how can I reduce financial stress / give better gifts for less money", "where": "NerdWallet 'December money questions answered' (worldwide, Dec 2025)", "used": "Sat 12 Dec Family Money: gift envelope"},
+  {"q": "money resolutions for the new year", "where": "WebSearch: year-end 2026 resolution articles (worldwide)", "used": "Fri 11 Dec Weekend Challenge: map next year's big bills"}
+ ],
+ "sources": [
+  "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=IN (queries: 'sip vs', 'how does sip', 'what is credit score', 'what is inflation', 'how much emergency fund', 'how to save money from salary', '50 30 20', 'term insurance how much')",
+  "https://consumer.ftc.gov/consumer-alerts/2025/08/how-spot-and-avoid-task-scams",
+  "https://www.nerdwallet.com/finance/news/december-money-questions-answered",
+  "https://www.empower.com/node/11271"
+ ],
+ "site_check": "moneyviel.com REST search reachable 2026-12-07: 'lump sum' -> no post (only Money Words page and Debt-Free Grand Prix); 'sip' -> tool pages only (SIP Calculator, Cost of Waiting), no guide post."
+}

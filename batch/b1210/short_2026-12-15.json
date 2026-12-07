@@ -1,0 +1,69 @@
+{
+ "format": "chat",
+ "label": "STORY",
+ "hook": {
+  "text": "Paid ₹450. Now they want ₹5,000.",
+  "emoji": "🚩"
+ },
+ "promise": "Make the smart move",
+ "scenes": [
+  {
+   "type": "chat",
+   "bubbles": [
+    {
+     "from": "them",
+     "t": "Like 3 videos, earn daily! 👍"
+    },
+    {
+     "from": "them",
+     "t": "₹150 + ₹300 paid to you ✅"
+    },
+    {
+     "from": "them",
+     "t": "VIP task: deposit ₹5,000, get ₹7,500! ⏰"
+    }
+   ],
+   "q": "What should he do?",
+   "options": [
+    {
+     "t": "Pay ₹5,000 fast",
+     "e": "💸"
+    },
+    {
+     "t": "Withdraw first",
+     "e": "🤔"
+    },
+    {
+     "t": "Block and report",
+     "e": "🚫"
+    }
+   ],
+   "answer": 2,
+   "why": "Never pay to get paid. The ₹450 was bait."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "A friend lost ₹5,000. Warn the family chat?",
+   "options": [
+    {
+     "t": "Yes, no names",
+     "e": "📣"
+    },
+    {
+     "t": "No, keep quiet",
+     "e": "🤐"
+    }
+   ],
+   "answer": 0,
+   "why": "Both care: one warns others, one protects him."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Got it? Scam-smart 💪",
+   "Missed it? Save and share"
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

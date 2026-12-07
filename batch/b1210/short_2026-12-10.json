@@ -1,0 +1,60 @@
+{
+ "format": "spot",
+ "label": "MONEY WORD",
+ "hook": {
+  "text": "Is YOUR card hurting your score?",
+  "emoji": "📊"
+ },
+ "promise": "Spot it in 10 seconds",
+ "scenes": [
+  {
+   "type": "spot",
+   "title": "Deepa's month",
+   "q": "What hurts her score?",
+   "lines": [
+    {
+     "t": "EMI paid on time",
+     "v": "₹5,000"
+    },
+    {
+     "t": "Card: 90% of limit",
+     "v": "₹90,000"
+    },
+    {
+     "t": "Checked own score",
+     "v": "₹0"
+    },
+    {
+     "t": "Phone bill paid",
+     "v": "₹499"
+    }
+   ],
+   "answer": 1,
+   "why": "90% of the limit used looks stretched. Aim under 30%."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Old unused card, no fee. Close or keep?",
+   "options": [
+    {
+     "t": "Close it: less temptation",
+     "e": "✂️"
+    },
+    {
+     "t": "Keep it: longer history",
+     "e": "🕰️"
+    }
+   ],
+   "answer": 0,
+   "why": "Both can be right. Keep it if it never tempts you."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Spotted it? Nice 💪",
+   "Missed it? Save this"
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

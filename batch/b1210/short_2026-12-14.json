@@ -1,0 +1,47 @@
+{
+ "format": "guess",
+ "label": "MYTH OR FACT",
+ "hook": {
+  "text": "Are YOUR \"small\" EMIs really small?",
+  "emoji": "📱"
+ },
+ "promise": "Guess the yearly total",
+ "scenes": [
+  {
+   "type": "guess",
+   "q": "3 small EMIs = ₹6,000 a month. A year?",
+   "options": [
+    "₹6,000",
+    "₹54,000",
+    "₹72,000"
+   ],
+   "answer": 2,
+   "value": 72000,
+   "prefix": "₹",
+   "why": "₹6,000 a month × 12 = ₹72,000 a year."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "EMIs take 15% of pay. New phone EMI?",
+   "options": [
+    {
+     "t": "Take it: 20%",
+     "e": "📱"
+    },
+    {
+     "t": "Wait for now",
+     "e": "⏳"
+    }
+   ],
+   "answer": 0,
+   "why": "It fits a common rule, but the safety fund is thin."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Small EMIs add up. Know your total %."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "format": "thisorthat",
+ "label": "FAMILY MONEY",
+ "hook": {
+  "text": "Gift money gone on gift 1. Now what?",
+  "emoji": "🎁"
+ },
+ "promise": "Two real parent choices",
+ "promise_sub": "No wrong answers. Just YOU ✋",
+ "scenes": [
+  {
+   "type": "thisorthat",
+   "open": true,
+   "q": "₹400 of ₹500 gone on gift 1. Four left.",
+   "a": {
+    "e": "✋",
+    "title": "Step in now",
+    "lines": [
+     "Rescue the plan"
+    ],
+    "result": "Plan saved"
+   },
+   "b": {
+    "e": "🌱",
+    "title": "Let them learn",
+    "lines": [
+     "₹25 each for the rest"
+    ],
+    "result": "Cheap lesson"
+   },
+   "answer": "a",
+   "why": "Both are fair. Small sums, cheap lessons."
+  },
+  {
+   "type": "thisorthat",
+   "open": true,
+   "q": "Who pays for a bigger gift?",
+   "a": {
+    "e": "✉️",
+    "title": "Only the envelope",
+    "lines": [
+     "Same limit for all"
+    ],
+    "result": "Learns to plan"
+   },
+   "b": {
+    "e": "🐷",
+    "title": "Their own savings",
+    "lines": [
+     "They choose the trade-off"
+    ],
+    "result": "Learns trade-offs"
+   },
+   "answer": "a",
+   "why": "Fixed limits teach planning. Own savings teach choice."
+  }
+ ],
+ "end": {
+  "emoji": "🎁",
+  "lines": [
+   "One envelope. One list. Plan first."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

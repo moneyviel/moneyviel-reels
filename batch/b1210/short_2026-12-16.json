@@ -1,0 +1,63 @@
+{
+ "format": "thisorthat",
+ "label": "GUIDE",
+ "hook": {
+  "text": "SIP or lump sum: which wins?",
+  "emoji": "⚖️"
+ },
+ "promise": "Made-up prices, real lesson",
+ "scenes": [
+  {
+   "type": "thisorthat",
+   "q": "Prices dip, then recover. Which wins?",
+   "a": {
+    "e": "💼",
+    "title": "Lump sum",
+    "lines": [
+     "₹60,000 all in at ₹100"
+    ],
+    "result": "₹60,000"
+   },
+   "b": {
+    "e": "🔁",
+    "title": "SIP ₹10,000 × 6",
+    "lines": [
+     "Buys more when cheap"
+    ],
+    "result": "₹67,222"
+   },
+   "answer": "b",
+   "why": "Cheap months bought extra units."
+  },
+  {
+   "type": "thisorthat",
+   "q": "Prices rise steadily. Which wins?",
+   "a": {
+    "e": "💼",
+    "title": "Lump sum",
+    "lines": [
+     "₹60,000 all in at ₹100"
+    ],
+    "result": "₹72,000"
+   },
+   "b": {
+    "e": "🔁",
+    "title": "SIP ₹10,000 × 6",
+    "lines": [
+     "Buys less as it climbs"
+    ],
+    "result": "₹65,709"
+   },
+   "answer": "a",
+   "why": "Money in early had more time. Neither always wins."
+  }
+ ],
+ "end": {
+  "lines": [
+   "2/2? You get it 💪",
+   "1/2? Almost there",
+   "All in, or spread out?"
+  ],
+  "cta": "Comment your pick 👇"
+ }
+}

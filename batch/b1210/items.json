@@ -1,0 +1,1035 @@
+[
+ {
+  "date": "2026-12-10",
+  "weekday": "Thursday",
+  "category": 38,
+  "kind": "word",
+  "title": "Money Word: Credit Score explained",
+  "slug": "money-word-credit-score",
+  "excerpt": "A credit score is a 3-digit number that shows lenders how reliably you repay. Paying on time and using little of your limit help most.",
+  "content_html": "<p>A <strong>credit score</strong> is a 3-digit number that tells a lender how reliably you have repaid loans and card bills in the past. A higher score says \"this person usually pays on time\", so loans and cards become easier, and sometimes cheaper, to get.</p>\n<p>In India, scores usually run from 300 to 900 (as of December 2026). The number is worked out by credit bureaus (called credit information companies) from your repayment record: every EMI, every card bill, every loan you have taken.</p>\n<h2>A simple ₹ example</h2>\n<p>Deepa has a credit card with a limit of ₹1,00,000. In one busy month she spends ₹90,000 on it. She pays the full bill on time, so she pays no interest. Good.</p>\n<p>But her card statement showed ₹90,000 ÷ ₹1,00,000 = <strong>90% of her limit used</strong>. When most of the limit is in use, it can look like a person is stretched, and that can pull a score down for a while. A common rule of thumb is to keep card use well under 30% of the limit. For Deepa, 30% of ₹1,00,000 is <strong>₹30,000</strong>.</p>\n<p>So the fix is not \"never use the card\". It is: spend less on it in a month, or pay part of the bill before the statement date, so less of the limit shows as used.</p>\n<h2>What moves the number most</h2>\n<ul>\n<li><strong>Paying on time, every time.</strong> One missed EMI or card due date hurts more than almost anything else.</li>\n<li><strong>How much of your limit you use.</strong> Lower is better.</li>\n<li><strong>How long your record is.</strong> An older, clean history helps.</li>\n<li><strong>Many new loan or card applications close together.</strong> Each one a lender checks can dent the score a little.</li>\n</ul>\n<h2>A common mix-up</h2>\n<p>Many people think <strong>checking your own score lowers it</strong>. It does not. When you check your own score, it is a \"soft\" check. The checks that can dent it are the \"hard\" ones a lender makes when you apply for a loan or card.</p>\n<p>Another mix-up: the <strong>credit score</strong> and the <strong>credit report</strong> are not the same. The report is the full list of your loans, cards and payments. The score is the one number made from it. If your score looks wrong, read the report: a loan you never took or a payment marked late by mistake can be corrected by raising a dispute with the bureau.</p>\n<h2>Where you'll see it</h2>\n<ul>\n<li>When you apply for a home, vehicle or personal loan, or a credit card.</li>\n<li>In the free full credit report, with your score, that each credit bureau must give you once a calendar year on request (RBI rule, as of December 2026).</li>\n<li>In SMS or email alerts that bureaus send when your report is accessed. If you did not apply for anything, take a closer look.</li>\n</ul>\n<p>Learn more plain-English money terms on <a href=\"https://moneyviel.com/money-words/\">MoneyViel Money Words</a>, and see how your whole money picture looks with the free <a href=\"https://moneyviel.com/money-tools/financial-health-score/\">Financial Health Score</a>.</p>",
+  "small_step": "Set a phone reminder 3 days before every card and EMI due date this month, and check how much of your card limit you are using today.",
+  "jetpack_message": "Does checking YOUR credit score lower it? Nope. 🙅\n\nA credit score shows lenders how reliably you repay. What really moves it: paying on time and using little of your limit.\n\n₹90,000 spent on a ₹1,00,000 limit = 90% used. The rule of thumb: under 30%.\n\nWhat's your card-use %? 👇\n\n#MoneyViel #PersonalFinance #CreditScore #MoneyWords",
+  "x_caption": "Credit score in one line: a 3-digit number that shows lenders how reliably you repay. Pay on time, keep card use well under 30% of the limit. ₹90,000 on a ₹1,00,000 limit = 90% used. Checking your own score does not lower it. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Your credit score is your repayment history turned into one number.",
+  "linkedin_bullets": [
+   "Paying every EMI and card bill on time matters most.",
+   "Keep card use well under 30% of the limit (₹30,000 on ₹1,00,000).",
+   "Checking your own score is a soft check and does not lower it."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #CreditScore",
+  "yt_title": "Credit Score Explained: Spot What Hurts YOUR Score #MoneyViel #shorts",
+  "yt_desc_hook": "Credit score explained in 50 seconds: one line on this list quietly pulls the score down. Can you spot it before the timer ends?",
+  "tool_name": "Financial Health Score",
+  "tool_path": "moneyviel.com/money-tools/financial-health-score",
+  "yt_hashtags": "#CreditScore #MoneyWords",
+  "yt_tags": "credit score, what is credit score, credit score explained, how credit score works, how to improve credit score, credit utilisation, credit report, money words",
+  "featured": {
+   "title": "What Is a Credit Score?",
+   "emoji": "📊",
+   "badge": "MONEY WORD",
+   "lines": "What Is a|Credit Score?"
+  },
+  "pinned_question": "Old unused card with no fee: would YOU close it or keep it open? 👇",
+  "theme": "debt and credit",
+  "short": {
+   "format": "spot",
+   "label": "MONEY WORD",
+   "hook": {
+    "text": "Is YOUR card hurting your score?",
+    "emoji": "📊"
+   },
+   "promise": "Spot it in 10 seconds",
+   "scenes": [
+    {
+     "type": "spot",
+     "title": "Deepa's month",
+     "q": "What hurts her score?",
+     "lines": [
+      {
+       "t": "EMI paid on time",
+       "v": "₹5,000"
+      },
+      {
+       "t": "Card: 90% of limit",
+       "v": "₹90,000"
+      },
+      {
+       "t": "Checked own score",
+       "v": "₹0"
+      },
+      {
+       "t": "Phone bill paid",
+       "v": "₹499"
+      }
+     ],
+     "answer": 1,
+     "why": "90% of the limit used looks stretched. Aim under 30%."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Old unused card, no fee. Close or keep?",
+     "options": [
+      {
+       "t": "Close it: less temptation",
+       "e": "✂️"
+      },
+      {
+       "t": "Keep it: longer history",
+       "e": "🕰️"
+      }
+     ],
+     "answer": 0,
+     "why": "Both can be right. Keep it if it never tempts you."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Spotted it? Nice 💪",
+     "Missed it? Save this"
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "A credit score shows lenders how reliably you repay.",
+   "In India it usually runs from 300 to 900 (as of December 2026).",
+   "Pay on time and keep card use well under 30% of the limit.",
+   "Checking your own score does not lower it."
+  ],
+  "mv_try": "Set a reminder 3 days before every card and EMI due date this month, and check what share of your card limit you are using.",
+  "mv_quiz": [
+   {
+    "q": "Card limit ₹1,00,000, spend ₹90,000. What share of the limit is used?",
+    "o": [
+     "9%",
+     "90%",
+     "30%"
+    ],
+    "a": 1,
+    "why": "₹90,000 ÷ ₹1,00,000 = 90%."
+   },
+   {
+    "q": "You check your own credit score. What happens to it?",
+    "o": [
+     "It drops a little",
+     "Nothing, it is a soft check",
+     "It goes up"
+    ],
+    "a": 1,
+    "why": "Checking your own score is a soft check; only hard checks by lenders can dent it."
+   }
+  ],
+  "quora_title": "Does checking YOUR credit score lower it?",
+  "quora_lines": [
+   "No. Checking your own score is a \"soft\" check. Only \"hard\" checks by lenders, when you apply, can dent it.",
+   "What moves the score most: paying every EMI and card bill on time, and using only a small part of your card limit.",
+   "Example: ₹90,000 spent on a ₹1,00,000 limit = 90% used. A common rule of thumb is under 30%.",
+   "In India each credit bureau must give you one free full credit report with your score every calendar year (RBI rule, as of December 2026)."
+  ],
+  "checks": [
+   {
+    "claim": "Card use as share of limit",
+    "computed": "₹90,000 ÷ ₹1,00,000 = 90%"
+   },
+   {
+    "claim": "30% rule-of-thumb amount",
+    "computed": "30% of ₹1,00,000 = ₹30,000"
+   },
+   {
+    "claim": "Gap to the rule of thumb",
+    "computed": "₹90,000 − ₹30,000 = ₹60,000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "weekday": "Friday",
+  "category": 66,
+  "kind": "challenge",
+  "title": "Weekend Challenge: Map Next Year's Big Bills on One Page",
+  "slug": "weekend-challenge-map-next-years-big-bills",
+  "excerpt": "This weekend, list every big bill coming in 2027 on one page with its month. Add them up and divide by 12, so none of them becomes a shock.",
+  "content_html": "<p>This weekend's challenge: <strong>take one sheet of paper and write down every big bill that will come in 2027, with the month it is due.</strong> Insurance renewals, school or course fees, festivals, birthdays, vehicle service, yearly memberships. One page, twelve months.</p>\n<p>It takes about 30 minutes, and it turns next year's \"surprises\" into a plan. Most big bills are not surprises at all. We just forget them until the month they arrive.</p>\n<h2>Why it helps</h2>\n<p>Say you find four big yearly costs: insurance renewal ₹12,000, school fees ₹15,000, festivals ₹6,000 and a vehicle service ₹3,000. Together that is <strong>₹36,000</strong> in a year. Paid in the month they come, some months will feel impossible.</p>\n<p>But ₹36,000 ÷ 12 = <strong>₹3,000 a month</strong>. Set that aside on every salary day and each bill finds its money already waiting. This is the idea of a sinking fund, made real for your own year.</p>\n<h2>How to do it, step by step</h2>\n<ol>\n<li><strong>Draw 12 boxes,</strong> one for each month of 2027.</li>\n<li><strong>Look back at this year.</strong> Scroll your bank statement and card bills for anything that came once or twice: renewals, fees, repairs, gifts.</li>\n<li><strong>Write each bill in its month,</strong> with a rough amount. Round up a little.</li>\n<li><strong>Circle your most expensive month.</strong> That is the month to prepare for first.</li>\n<li><strong>Add everything up and divide by 12.</strong> That is your monthly \"big bills\" amount.</li>\n</ol>\n<h2>How to note the result</h2>\n<p>At the bottom of the page write three things: the yearly total, the monthly amount, and your most expensive month. Stick the page inside a cupboard door or keep a photo on your phone.</p>\n<p>If the monthly number feels too big, that is useful too. You have found it now, with a whole year to adjust, instead of in the shop or at the counter.</p>\n<h2>Your call: monthly or in one go?</h2>\n<p>Some families set aside the monthly amount from salary. Others plan to pay big bills from a yearly bonus. Both can work: monthly saving is steady and does not depend on anything, while a bonus works only if it surely comes, and it means the bonus is spent before it arrives. Which suits your home better?</p>\n<p>Track your progress through the year with the <a href=\"https://moneyviel.com/money-tools/52-week-challenge/\">52-Week Challenge</a>, and plan festival costs in detail with the <a href=\"https://moneyviel.com/money-tools/festival-budget-planner/\">Festival Budget Planner</a>.</p>",
+  "small_step": "Draw 12 boxes for 2027, write every big bill in its month, add them up and divide by 12. That is your monthly \"big bills\" amount.",
+  "jetpack_message": "Which month of 2027 will be YOUR most expensive? 🗓️\n\nThis weekend: one page, 12 boxes, every big bill in its month.\n\nInsurance + fees + festivals + a service = ₹36,000 a year = just ₹3,000 a month if you start now.\n\nWho's in? 👇\n\n#MoneyViel #PersonalFinance #WeekendChallenge #Budgeting",
+  "x_caption": "Which month of 2027 will be YOUR most expensive? This weekend: 12 boxes, every big bill in its month. ₹36,000 of yearly bills = ₹3,000 a month if you start now. Who's in? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Most big bills are not surprises. We just forget them until the month they arrive.",
+  "linkedin_bullets": [
+   "List every big 2027 bill on one page, by month.",
+   "₹36,000 of yearly bills = ₹3,000 a month.",
+   "Circle your most expensive month and prepare for it first."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Budgeting",
+  "yt_title": "Plan Next Year's Big Bills: Rate YOUR Money Habits #MoneyViel #shorts",
+  "yt_desc_hook": "Plan next year's big bills on one page. Count your yeses, then try this weekend's 30-minute challenge.",
+  "tool_name": "52-Week Challenge",
+  "tool_path": "moneyviel.com/money-tools/52-week-challenge",
+  "yt_hashtags": "#WeekendChallenge #Budgeting",
+  "yt_tags": "plan yearly expenses, annual bills, yearly budget planner, sinking fund, budget for next year, new year money plan, weekend money challenge, budgeting tips",
+  "featured": {
+   "title": "Map Next Year's Big Bills",
+   "emoji": "🗓️",
+   "badge": "WEEKEND CHALLENGE",
+   "lines": "Map Next Year's|Big Bills on One Page"
+  },
+  "pinned_question": "Which month is your most expensive: April, October, December or another? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "rate",
+   "label": "WEEKEND CHALLENGE",
+   "hook": {
+    "text": "Will 2027's bills surprise YOU?",
+    "emoji": "🗓️"
+   },
+   "promise": "Rate yourself in 20 seconds",
+   "scenes": [
+    {
+     "type": "rate",
+     "items": [
+      "I know my renewals",
+      "I know 2027's fees",
+      "I save for big bills",
+      "I know my peak month"
+     ],
+     "meaning": [
+      "4? You plan ahead 💪",
+      "2–3? Almost there",
+      "0–1? Start the map"
+     ]
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Yearly bills: ₹36,000. How will YOU pay?",
+     "options": [
+      {
+       "t": "₹3,000 a month",
+       "e": "🔁"
+      },
+      {
+       "t": "All from a bonus",
+       "e": "🎁"
+      }
+     ],
+     "answer": 0,
+     "why": "Monthly is steady. A bonus must surely come."
+    }
+   ],
+   "end": {
+    "emoji": "🗓️",
+    "lines": [
+     "12 boxes. Every big bill. One page."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "List every big 2027 bill on one page, with its month.",
+   "Add them up and divide by 12: ₹36,000 ÷ 12 = ₹3,000.",
+   "Circle your most expensive month and prepare for it first.",
+   "Keep the page where you will see it."
+  ],
+  "mv_try": "Draw 12 boxes for 2027, write each big bill in its month, add them up and divide by 12.",
+  "mv_quiz": [
+   {
+    "q": "Your big yearly bills add up to ₹36,000. How much a month covers them?",
+    "o": [
+     "₹1,200",
+     "₹3,000",
+     "₹6,000"
+    ],
+    "a": 1,
+    "why": "₹36,000 ÷ 12 = ₹3,000."
+   },
+   {
+    "q": "Where is the best place to find last year's big bills?",
+    "o": [
+     "Your memory",
+     "Bank statements and card bills",
+     "A friend's budget"
+    ],
+    "a": 1,
+    "why": "Statements show every renewal, fee and repair you actually paid."
+   }
+  ],
+  "quora_title": "Which month of next year will be YOUR most expensive?",
+  "quora_lines": [
+   "Most big bills are not surprises: renewals, fees, festivals and repairs come every year.",
+   "Draw 12 boxes and write each 2027 bill in its month. Your bank statement shows what came this year.",
+   "Add them up and divide by 12. Example: ₹36,000 ÷ 12 = ₹3,000 a month.",
+   "Set that aside on salary day and each bill finds its money waiting."
+  ],
+  "checks": [
+   {
+    "claim": "Yearly big bills found",
+    "computed": "₹12,000 + ₹15,000 + ₹6,000 + ₹3,000 = ₹36,000"
+   },
+   {
+    "claim": "Monthly amount to set aside",
+    "computed": "₹36,000 ÷ 12 = ₹3,000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "weekday": "Saturday",
+  "category": 66,
+  "kind": "family",
+  "title": "Family Money: Grandpa Soren's Gift Envelope Game",
+  "slug": "family-money-grandpa-soren-gift-envelope",
+  "excerpt": "Give each child one envelope with a fixed gift budget for the whole family. They plan, choose and learn that one big buy shrinks the rest.",
+  "content_html": "<p>Here is a 15-minute money activity for the gift season: <strong>the gift envelope.</strong> Give each child one envelope with a fixed amount for ALL the gifts they want to give. They write the list, split the money, and choose. When the envelope is empty, it is empty.</p>\n<p>Children learn three big ideas in one evening: money is limited, every choice changes the next one, and a thoughtful gift does not need to be expensive.</p>\n<h2>How Grandpa Soren did it</h2>\n<p>Mr. Hoot remembers this one fondly. Every December, when the Viel children were small, Grandpa Soren handed each of them a paper envelope. Inside was ₹500, and on the front he wrote: \"Gifts for 5 people. Plan first.\"</p>\n<p>The year Ronnie was about nine, he skipped the planning. On the first shopping trip he saw a remote-control car for his big brother Victor and spent ₹400 on it, all in one go. On the way home he counted: ₹500 − ₹400 = <strong>₹100 left</strong> for four more people. That is ₹25 each.</p>\n<p>Soren did not rescue him, and did not scold him either. He just asked, \"So what can you make for ₹25?\" Ronnie spent that weekend baking biscuits with Grandma Rosa and drawing cards. Nia still has hers. \"Best card I ever got,\" Victor admits, \"and the car broke in a week.\" Mr. Hoot adds: \"The cheapest gift in the house lasted the longest.\"</p>\n<h2>The 15-minute game, step by step</h2>\n<ol>\n<li><strong>Pick the amount.</strong> Something your family is comfortable with. Put it in an envelope (or write it on one, for older children who pay online with you).</li>\n<li><strong>Write the list.</strong> Who gets a gift? Write each name.</li>\n<li><strong>Split it first.</strong> Even split: ₹500 ÷ 5 people = ₹100 each. Or a planned split, if one gift matters more.</li>\n<li><strong>Shop with the list.</strong> The envelope comes along; the list decides.</li>\n<li><strong>Talk after.</strong> What went well? What would they change next year?</li>\n</ol>\n<h2>Tips by age</h2>\n<ul>\n<li><strong>Ages 5–8:</strong> use real notes and coins and only 2–3 names. Let them hold the envelope.</li>\n<li><strong>Ages 9–12:</strong> let them do the split and compare two shops. Suggest one handmade gift.</li>\n<li><strong>Ages 13+:</strong> let them add their own savings if they want a bigger gift, and keep a small written record of what they spent.</li>\n</ul>\n<h2>Your call: step in, or let them learn?</h2>\n<p>If your child is about to spend most of the envelope on the first gift, do you stop them, or let it happen, as Soren did? Both are fair. Stepping in protects the plan and avoids tears. Letting it happen teaches the lesson for life while the amounts are small. Many parents choose a middle way: one gentle question (\"How much will be left for the others?\") and then let the child decide.</p>\n<p>Never laugh at a choice or compare children. The point is practice, not perfection.</p>\n<p>Find more money games for children on <a href=\"https://moneyviel.com/kids/\">Pip's Money Club</a>, and plan the whole season's costs with the <a href=\"https://moneyviel.com/money-tools/festival-budget-planner/\">Festival Budget Planner</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "Tonight, give each child an envelope with a fixed gift budget and a list of names. Ask them to split it before they shop.",
+  "jetpack_message": "Your child spends most of the gift money on gift #1. Do YOU step in, or let them learn? 🎁\n\nGrandpa Soren's envelope: ₹500 for 5 gifts. Ronnie spent ₹400 on one, leaving ₹25 each for the rest. Cue homemade biscuits and the best cards ever.\n\nWhat would you do? 👇\n\n#MoneyViel #PersonalFinance #KidsAndMoney #FamilyMoney",
+  "x_caption": "Your child spends ₹400 of a ₹500 gift envelope on gift #1. Step in, or let them learn? Grandpa Soren let Ronnie learn. The homemade cards won. What would you do? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "One envelope can teach a child more about budgets than a lecture.",
+  "linkedin_bullets": [
+   "Give a fixed gift budget for the whole list.",
+   "Split it before shopping: one big buy shrinks the rest.",
+   "Small amounts make mistakes cheap and lessons lasting."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Parenting",
+  "yt_title": "Teach Kids Budgeting: Step In or Let Them Learn? #MoneyViel #shorts",
+  "yt_desc_hook": "Teach kids budgeting with one gift envelope. Your child just spent ₹400 of ₹500 on the first gift: would you step in?",
+  "tool_name": "Festival Budget Planner",
+  "tool_path": "moneyviel.com/money-tools/festival-budget-planner",
+  "yt_hashtags": "#KidsAndMoney #Parenting",
+  "yt_tags": "teach kids budgeting, money for kids, gift budget for kids, teach kids about money, family money talk, parenting money tips, holiday gift budget, financial literacy for kids",
+  "featured": {
+   "title": "Grandpa Soren's Gift Envelope",
+   "emoji": "🎁",
+   "badge": "FAMILY MONEY",
+   "lines": "Grandpa Soren's|Gift Envelope Game"
+  },
+  "pinned_question": "Would you step in or let them learn? Comment A or B 👇",
+  "theme": "family money tools",
+  "short": {
+   "format": "thisorthat",
+   "label": "FAMILY MONEY",
+   "hook": {
+    "text": "Gift money gone on gift 1. Now what?",
+    "emoji": "🎁"
+   },
+   "promise": "Two real parent choices",
+   "promise_sub": "No wrong answers. Just YOU ✋",
+   "scenes": [
+    {
+     "type": "thisorthat",
+     "open": true,
+     "q": "₹400 of ₹500 gone on gift 1. Four left.",
+     "a": {
+      "e": "✋",
+      "title": "Step in now",
+      "lines": [
+       "Rescue the plan"
+      ],
+      "result": "Plan saved"
+     },
+     "b": {
+      "e": "🌱",
+      "title": "Let them learn",
+      "lines": [
+       "₹25 each for the rest"
+      ],
+      "result": "Cheap lesson"
+     },
+     "answer": "a",
+     "why": "Both are fair. Small sums, cheap lessons."
+    },
+    {
+     "type": "thisorthat",
+     "open": true,
+     "q": "Who pays for a bigger gift?",
+     "a": {
+      "e": "✉️",
+      "title": "Only the envelope",
+      "lines": [
+       "Same limit for all"
+      ],
+      "result": "Learns to plan"
+     },
+     "b": {
+      "e": "🐷",
+      "title": "Their own savings",
+      "lines": [
+       "They choose the trade-off"
+      ],
+      "result": "Learns trade-offs"
+     },
+     "answer": "a",
+     "why": "Fixed limits teach planning. Own savings teach choice."
+    }
+   ],
+   "end": {
+    "emoji": "🎁",
+    "lines": [
+     "One envelope. One list. Plan first."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Give each child one envelope with a fixed budget for all gifts.",
+   "Split it first: ₹500 ÷ 5 people = ₹100 each.",
+   "One big buy shrinks the rest; small amounts make lessons cheap.",
+   "Ask one gentle question, then let the child decide."
+  ],
+  "mv_try": "Give each child an envelope with a fixed gift budget and a list of names, and ask them to split it before shopping.",
+  "mv_quiz": [
+   {
+    "q": "The envelope has ₹500. ₹400 goes on the first gift. How much is left for each of the other 4?",
+    "o": [
+     "₹100",
+     "₹25",
+     "₹80"
+    ],
+    "a": 1,
+    "why": "₹500 − ₹400 = ₹100; ₹100 ÷ 4 = ₹25."
+   },
+   {
+    "q": "What is the main idea of the gift envelope?",
+    "o": [
+     "Gifts must be expensive",
+     "Money is limited, so plan the split first",
+     "Children should never choose"
+    ],
+    "a": 1,
+    "why": "A fixed amount teaches planning and choosing."
+   }
+  ],
+  "quora_title": "Your child spends most of the gift money on one gift. Do YOU step in?",
+  "quora_lines": [
+   "Try the gift envelope: one fixed amount for all the gifts a child wants to give.",
+   "In this Mr. Hoot story, Ronnie spent ₹400 of ₹500 on one gift and had ₹25 each for four more.",
+   "His grandfather did not rescue or scold him. He asked what Ronnie could make. The homemade cards were the hit.",
+   "Both stepping in and letting them learn are fair. Small amounts make the lesson cheap."
+  ],
+  "checks": [
+   {
+    "claim": "Even split",
+    "computed": "₹500 ÷ 5 = ₹100 a gift"
+   },
+   {
+    "claim": "Ronnie's first gift",
+    "computed": "₹500 − ₹400 = ₹100 left"
+   },
+   {
+    "claim": "Left for the other four",
+    "computed": "₹100 ÷ 4 = ₹25 each"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "weekday": "Sunday",
+  "category": 38,
+  "kind": "quiz",
+  "title": "Quiz: 3 Questions on Inflation and Your Money",
+  "slug": "quiz-3-questions-inflation",
+  "excerpt": "Three quick questions on inflation: what prices do in a year, how fast they can double, and why savings must beat rising prices.",
+  "content_html": "<p>Inflation means prices rise over time, so the same money buys a little less each year. It is one of the most searched money words, and one of the most useful to understand. Try these three questions, then check the answers below. All rates here are assumed for learning, not predictions.</p>\n<h2>Question 1</h2>\n<p>A basket of groceries costs ₹1,000 today. If prices rise by an assumed 6% in a year, what will the same basket cost next year?</p>\n<p>A. ₹1,006<br>B. ₹1,060<br>C. ₹1,600</p>\n<h2>Question 2</h2>\n<p>At an assumed 6% a year, roughly how long until prices double?</p>\n<p>A. About 6 years<br>B. About 12 years<br>C. About 30 years</p>\n<h2>Question 3</h2>\n<p>Your savings earn an assumed 4% a year. Prices rise by an assumed 6% a year. What happens to what your savings can buy?</p>\n<p>A. It grows by 4% a year<br>B. It stays the same<br>C. It shrinks by about 2% a year</p>\n<h2>Answers</h2>\n<p><strong>1. B, ₹1,060.</strong> ₹1,000 × 6% = ₹60 more, so ₹1,060. The basket did not change; the price did.</p>\n<p><strong>2. B, about 12 years.</strong> A quick shortcut called the \"rule of 72\": divide 72 by the yearly rate. 72 ÷ 6 = 12. It is an estimate, not an exact answer, but it is a handy way to feel how fast prices can grow.</p>\n<p><strong>3. C, it shrinks by about 2% a year.</strong> Your money grows by 4%, but prices grow by 6%. Worked out exactly, 1.04 ÷ 1.06 is about 0.981, so your savings buy about 1.9% less each year. The number in your account goes up, but what it buys goes down. That is why long-term money needs a plan that aims to beat inflation, while money for the next year or two is usually kept safe and easy to reach.</p>\n<h2>What your score means</h2>\n<ul>\n<li><strong>3 out of 3:</strong> you understand the quiet force behind every price tag.</li>\n<li><strong>2 out of 3:</strong> nearly there. Try the rule of 72 on one of your own goals.</li>\n<li><strong>0 or 1:</strong> no problem. Read Question 3's answer once more; it is the big one.</li>\n</ul>\n<p>See what today's money will be worth later with the <a href=\"https://moneyviel.com/money-tools/inflation-calculator/\">Inflation Calculator</a>.</p>\n<h2>Check your full money health</h2>\n<p>Want to see your whole money picture in two minutes? Take the free <a href=\"https://moneyviel.com/money-tools/money-health-report/\">Money Health Report</a>.</p>\n<p><strong>Quote of the week:</strong> \"Prices rise quietly. Plans have to rise on purpose.\"</p>",
+  "small_step": "Pick one goal that is 5+ years away. Use the rule of 72 with an assumed rate to see how much its price might grow, and note it next to the goal.",
+  "jetpack_message": "Can YOU get 3 out of 3 on inflation? 📈\n\nQ1: Groceries cost ₹1,000 today. Prices rise an assumed 6%. Next year's bill?\n\nAnswers + 2 more questions on the blog. Comment your score! 👇\n\n#MoneyViel #PersonalFinance #Inflation #MoneyQuiz",
+  "x_caption": "Can YOU get 3/3? Q1: ₹1,000 of groceries, prices up an assumed 6%: next year's bill? Q2: how fast do prices double at 6%? Q3: savings at 4%, prices at 6%: richer or poorer? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Your account balance can go up while your buying power goes down.",
+  "linkedin_bullets": [
+   "At an assumed 6%, a ₹1,000 basket costs ₹1,060 next year.",
+   "Rule of 72: 72 ÷ 6 = about 12 years for prices to double.",
+   "Savings at 4% with prices at 6% buy about 2% less each year."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Inflation",
+  "yt_title": "Inflation Quiz: Can YOU Get 2/2, Plus One Big Choice? #MoneyViel #shorts",
+  "yt_desc_hook": "Inflation quiz: what rising prices do to your savings, plus one real choice with no wrong answer. Keep score and comment!",
+  "tool_name": "Inflation Calculator",
+  "tool_path": "moneyviel.com/money-tools/inflation-calculator",
+  "yt_hashtags": "#Inflation #MoneyQuiz",
+  "yt_tags": "inflation quiz, what is inflation, inflation explained, rule of 72, inflation and savings, real return, money quiz, financial literacy",
+  "featured": {
+   "title": "Inflation Quiz",
+   "emoji": "📈",
+   "badge": "QUIZ",
+   "lines": "Inflation and Your|Money: 3 Questions"
+  },
+  "pinned_question": "A ₹50,000 trip: go this year, or wait 2 years and save more? 👇",
+  "theme": "saving and investing basics",
+  "short": {
+   "format": "quiz",
+   "label": "QUIZ",
+   "hook": {
+    "text": "Are YOUR savings quietly shrinking?",
+    "emoji": "📈"
+   },
+   "promise": "2 questions + 1 big choice",
+   "scenes": [
+    {
+     "type": "question",
+     "q": "At an assumed 6%, prices double in…?",
+     "options": [
+      {
+       "t": "6 years",
+       "e": "⏱️"
+      },
+      {
+       "t": "12 years",
+       "e": "⏱️"
+      },
+      {
+       "t": "30 years",
+       "e": "⏱️"
+      }
+     ],
+     "answer": 1,
+     "why": "Rule of 72: 72 ÷ 6 = about 12 years."
+    },
+    {
+     "type": "question",
+     "q": "Savings 4%, prices 6%. Buying power?",
+     "options": [
+      {
+       "t": "Grows 4% a year",
+       "e": "📈"
+      },
+      {
+       "t": "Stays the same",
+       "e": "➖"
+      },
+      {
+       "t": "Falls ~2% a year",
+       "e": "📉"
+      }
+     ],
+     "answer": 2,
+     "why": "The balance grows, but prices grow faster."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "₹50,000 trip. Go now, or wait 2 years?",
+     "options": [
+      {
+       "t": "Go this year",
+       "e": "✈️"
+      },
+      {
+       "t": "Wait, save more",
+       "e": "⏳"
+      }
+     ],
+     "answer": 0,
+     "why": "Waiting may cost ₹6,180 more (assumed 6%)."
+    }
+   ],
+   "end": {
+    "lines": [
+     "2/2? You're ready 💪",
+     "1/2? Almost there",
+     "0/2? Save and retry"
+    ],
+    "cta": "Comment your score 👇"
+   }
+  },
+  "mv_tldr": [
+   "Inflation means the same money buys a little less each year.",
+   "At an assumed 6%, a ₹1,000 basket costs ₹1,060 next year.",
+   "Rule of 72: 72 ÷ 6 = about 12 years for prices to double.",
+   "Savings at 4% with prices at 6% lose about 2% buying power a year."
+  ],
+  "mv_try": "Pick one goal 5+ years away and use the rule of 72 with an assumed rate to see how much its price might grow.",
+  "mv_quiz": [
+   {
+    "q": "Groceries cost ₹1,000. Prices rise an assumed 6%. Next year?",
+    "o": [
+     "₹1,006",
+     "₹1,060",
+     "₹1,600"
+    ],
+    "a": 1,
+    "why": "₹1,000 × 1.06 = ₹1,060."
+   },
+   {
+    "q": "At an assumed 6% a year, prices double in about…",
+    "o": [
+     "6 years",
+     "12 years",
+     "30 years"
+    ],
+    "a": 1,
+    "why": "Rule of 72: 72 ÷ 6 = 12."
+   }
+  ],
+  "quora_title": "Can YOU answer these 3 questions about inflation?",
+  "quora_lines": [
+   "1. Groceries cost ₹1,000; prices rise an assumed 6%. Next year: ₹1,060.",
+   "2. At an assumed 6%, prices double in about 12 years (rule of 72: 72 ÷ 6).",
+   "3. Savings earning 4% while prices rise 6% buy about 2% less each year.",
+   "The number in your account can go up while what it buys goes down."
+  ],
+  "checks": [
+   {
+    "claim": "Q1 basket next year at assumed 6%",
+    "computed": "₹1,000 × 1.06 = ₹1,060"
+   },
+   {
+    "claim": "Q2 rule of 72",
+    "computed": "72 ÷ 6 = 12 years"
+   },
+   {
+    "claim": "Q3 real change",
+    "computed": "1.04 ÷ 1.06 − 1 = -1.89% a year (about 2% less buying power)"
+   },
+   {
+    "claim": "Short open beat: trip in 2 years",
+    "computed": "₹50,000 × 1.06² = ₹56,180 (₹6,180 more)"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "weekday": "Monday",
+  "category": 66,
+  "kind": "myth",
+  "title": "Myth or Fact: Small EMIs Never Hurt Your Budget",
+  "slug": "myth-or-fact-small-emis-never-hurt-budget",
+  "excerpt": "Myth. Small EMIs add up and lock away future pay. Three of ₹1,500, ₹2,000 and ₹2,500 take ₹72,000 of your income in a year.",
+  "content_html": "<p><strong>Verdict: Myth.</strong> One small EMI may be easy to carry, but EMIs rarely stay alone. Each one quietly books a piece of your future salary before it arrives, and together they can squeeze the money you need for savings and surprises.</p>\n<p>The trouble is that we judge each EMI by itself: \"It's only ₹1,500 a month.\" We almost never add them up.</p>\n<h2>A simple ₹ example</h2>\n<p>Sameer takes home ₹40,000 a month. Over a year, he picked up three \"small\" EMIs:</p>\n<ul>\n<li>A phone: ₹1,500 a month</li>\n<li>A sofa: ₹2,000 a month</li>\n<li>A laptop: ₹2,500 a month</li>\n</ul>\n<p>Together that is ₹6,000 a month, or ₹6,000 × 12 = <strong>₹72,000 a year</strong> that is already spoken for. That is 15% of his take-home pay, gone before the month starts. Add one more ₹2,000 EMI and it becomes 20%.</p>\n<p>None of these EMIs felt big. But ₹72,000 a year could have been a full emergency fund, a festival paid in cash, or a strong start on a long-term goal.</p>\n<h2>Why the myth feels true</h2>\n<p>Shops show the monthly number in big letters and the total in small ones. \"Only ₹2,000 a month\" sounds lighter than \"₹24,000 over a year\". And \"no-cost\" offers can still carry processing fees or a higher price than paying at once, so read the full cost before you sign.</p>\n<h2>What to do instead</h2>\n<ul>\n<li><strong>Add up every EMI</strong> you pay today, and divide by your take-home pay. Know your percentage.</li>\n<li><strong>Use a \"one EMI at a time\" rule</strong> for wants like gadgets and furniture: finish one before starting another.</li>\n<li><strong>Save first, buy later</strong> where you can. Saving the same monthly amount for a few months often means you pay once, with no fees.</li>\n</ul>\n<p>Before you say yes to the next \"easy monthly payment\", ask three quick questions: What is the total I will pay? What else is already booked from my salary? And if my income stopped for two months, could I still pay this?</p>\n<h2>Your call</h2>\n<p>Sameer's EMIs take 15% of his pay. A new phone offer would add ₹2,000 a month and take it to 20%. A common rule of thumb is to keep all EMIs well under a third of take-home pay, so on paper it fits. Would you take it, or wait until one EMI ends? Both can be reasonable: it fits the rule, but his emergency fund is still thin. What matters is choosing with the total in front of you, not just the monthly number.</p>\n<p>Before any new EMI, check the full cost with <a href=\"https://moneyviel.com/money-tools/before-you-borrow/\">Before You Borrow</a>, and sort needs from wants with the <a href=\"https://moneyviel.com/money-tools/needs-vs-wants/\">Needs vs Wants</a> tool.</p>",
+  "small_step": "Write down every EMI you pay today, add them up, and divide by your monthly take-home pay. Note your percentage where you'll see it before your next purchase.",
+  "jetpack_message": "\"It's only ₹1,500 a month\"... sound familiar? 📱\n\nMyth: small EMIs never hurt. Three of ₹1,500, ₹2,000 and ₹2,500 = ₹72,000 a year, booked before your salary arrives.\n\nDo YOU know your total EMI %? 👇\n\n#MoneyViel #PersonalFinance #MythOrFact #EMI",
+  "x_caption": "Myth: small EMIs never hurt. ₹1,500 + ₹2,000 + ₹2,500 a month = ₹72,000 a year, booked before your salary arrives. Add up every EMI and know your %. Do YOU know yours? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "No single EMI looks big. Together they can book a big slice of next year's salary.",
+  "linkedin_bullets": [
+   "We judge each EMI alone and almost never add them up.",
+   "₹1,500 + ₹2,000 + ₹2,500 a month = ₹72,000 a year.",
+   "Know your total EMI share of take-home pay before adding one more."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #DebtFree",
+  "yt_title": "Small EMIs Myth: Guess What 3 EMIs Cost YOU a Year #MoneyViel #shorts",
+  "yt_desc_hook": "Small EMIs never hurt your budget? Guess what three small EMIs really cost in a year, then make one real choice.",
+  "tool_name": "Before You Borrow",
+  "tool_path": "moneyviel.com/money-tools/before-you-borrow",
+  "yt_hashtags": "#EMI #MythOrFact",
+  "yt_tags": "small emis, emi budget, too many emis, no cost emi, emi to income ratio, buy now pay later, debt free tips, myth or fact",
+  "featured": {
+   "title": "Small EMIs Never Hurt?",
+   "emoji": "📱",
+   "badge": "MYTH OR FACT",
+   "lines": "Small EMIs Never|Hurt Your Budget?"
+  },
+  "pinned_question": "EMIs at 15% of pay. Add a ₹2,000 phone EMI, or wait for one to end? 👇",
+  "theme": "debt and credit",
+  "short": {
+   "format": "guess",
+   "label": "MYTH OR FACT",
+   "hook": {
+    "text": "Are YOUR \"small\" EMIs really small?",
+    "emoji": "📱"
+   },
+   "promise": "Guess the yearly total",
+   "scenes": [
+    {
+     "type": "guess",
+     "q": "3 small EMIs = ₹6,000 a month. A year?",
+     "options": [
+      "₹6,000",
+      "₹54,000",
+      "₹72,000"
+     ],
+     "answer": 2,
+     "value": 72000,
+     "prefix": "₹",
+     "why": "₹6,000 a month × 12 = ₹72,000 a year."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "EMIs take 15% of pay. New phone EMI?",
+     "options": [
+      {
+       "t": "Take it: 20%",
+       "e": "📱"
+      },
+      {
+       "t": "Wait for now",
+       "e": "⏳"
+      }
+     ],
+     "answer": 0,
+     "why": "It fits a common rule, but the safety fund is thin."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Small EMIs add up. Know your total %."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Small EMIs add up and book future salary in advance.",
+   "₹1,500 + ₹2,000 + ₹2,500 a month = ₹72,000 a year.",
+   "Add up every EMI and know your share of take-home pay.",
+   "Check the full cost, not only the monthly number."
+  ],
+  "mv_try": "Add up every EMI you pay today and divide by your take-home pay. Keep that percentage in mind before your next purchase.",
+  "mv_quiz": [
+   {
+    "q": "Three EMIs of ₹1,500, ₹2,000 and ₹2,500. What do they cost in a year?",
+    "o": [
+     "₹6,000",
+     "₹54,000",
+     "₹72,000"
+    ],
+    "a": 2,
+    "why": "₹6,000 × 12 = ₹72,000."
+   },
+   {
+    "q": "Take-home pay ₹40,000, EMIs ₹6,000. What share of pay goes to EMIs?",
+    "o": [
+     "6%",
+     "15%",
+     "40%"
+    ],
+    "a": 1,
+    "why": "₹6,000 ÷ ₹40,000 = 15%."
+   }
+  ],
+  "quora_title": "Do small EMIs really not matter?",
+  "quora_lines": [
+   "Myth. Each EMI looks small alone, but they add up and book your future salary.",
+   "Example: ₹1,500 + ₹2,000 + ₹2,500 = ₹6,000 a month = ₹72,000 a year.",
+   "On ₹40,000 take-home, that is 15% gone before the month starts.",
+   "Add up every EMI, know your percentage, and check the full cost of any new one."
+  ],
+  "checks": [
+   {
+    "claim": "Three EMIs a month",
+    "computed": "₹1,500 + ₹2,000 + ₹2,500 = ₹6,000"
+   },
+   {
+    "claim": "Per year",
+    "computed": "₹6,000 × 12 = ₹72,000"
+   },
+   {
+    "claim": "Share of take-home now",
+    "computed": "₹6,000 ÷ ₹40,000 = 15%"
+   },
+   {
+    "claim": "With one more EMI",
+    "computed": "(₹6,000 + ₹2,000) ÷ ₹40,000 = 20%"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "weekday": "Tuesday",
+  "category": 66,
+  "kind": "story",
+  "title": "Story: Ronnie's ₹5,000 'Easy Task' Message",
+  "slug": "story-ronnie-easy-task-message",
+  "excerpt": "A stranger paid Ronnie ₹450 for easy tasks, then asked for ₹5,000 to unlock more. The rule that saved him: never pay to get paid.",
+  "content_html": "<p><em>From Mr. Hoot's Money Stories.</em></p>\n<p>It was the week before Ronnie Viel's first paycheck. He had started his first job, his wallet was nearly empty, and payday felt very far away. Then a message arrived from a number he did not know: \"Part-time work from your phone! Like videos, earn daily. No experience needed.\"</p>\n<p>Mr. Hoot's lesson in this story fits in one line: <strong>a real job never asks you to pay to get paid.</strong> The moment \"work\" needs your money first, it is not work. It is a trap.</p>\n<h2>The easy money</h2>\n<p>Ronnie was curious. The tasks really were easy: like three videos, send screenshots. Within an hour, ₹150 arrived in his account. The next day, a few more tasks, and ₹300 more. ₹150 + ₹300 = ₹450, for twenty minutes of tapping.</p>\n<p>\"Bro,\" he told Nia, \"this is better than my actual job.\" Nia raised an eyebrow. \"Your actual job hasn't paid you yet.\" Mr. Hoot, from his branch, said nothing. He had seen this film before and knew the ending.</p>\n<h2>The turning point</h2>\n<p>On day three the message changed. \"Congratulations! You are now a VIP member. Deposit ₹5,000 to unlock a premium task and receive ₹7,500 today.\"</p>\n<p>₹7,500 back for ₹5,000, in one day. Ronnie's thumb hovered. It was nearly all the money he had until payday. And he thought: they already paid me twice. Why would they stop now?</p>\n<p>That evening at dinner, he showed the chat to the family. Grandma Rosa read it twice and put the phone face down. \"Ronnie, the ₹450 was not your pay. It was the bait.\"</p>\n<p>Mira explained how these \"task\" offers usually work. Small payments come first to build trust. Then come deposits to \"unlock\" bigger tasks or to \"withdraw\" your earnings, and each deposit leads to another one. The bigger \"earnings\" on the screen are just numbers. Consumer-protection agencies in many countries warn about exactly this pattern.</p>\n<h2>What happened next</h2>\n<p>Ronnie did not pay. He stopped replying, blocked the number, reported the chat in the app, and reported it to the cybercrime helpline where he lives. Had he paid, he would have been ₹5,000 − ₹450 = <strong>₹4,550 down</strong>, the week before his first salary.</p>\n<p>A friend from his course was not so lucky: he had paid a ₹5,000 \"deposit\" the week before, and the group went silent. Ronnie wondered whether to warn the family group chat about it, or keep quiet to spare his friend's pride. In the end he shared the warning without his friend's name. Would you have done the same?</p>\n<h2>Mr. Hoot's 3 lessons</h2>\n<ol>\n<li><strong>Never pay to get paid.</strong> A real employer does not ask for deposits, fees or \"unlock\" payments.</li>\n<li><strong>Small early money is bait, not proof.</strong> Scammers pay a little to take a lot.</li>\n<li><strong>Talk before you tap.</strong> Show any \"too easy\" offer to one person you trust before you send a single rupee.</li>\n</ol>\n<h2>Try this today</h2>\n<p>Tell one person in your family, especially anyone starting their first job, this one rule: \"If work asks for your money first, it is not work.\" Then see how ready your own money is for surprises with the free <a href=\"https://moneyviel.com/money-tools/money-health-report/\">Money Health Report</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "Agree one family rule today: anyone who gets a \"pay to earn\" or \"unlock your earnings\" offer shows it to someone else before sending any money.",
+  "jetpack_message": "A stranger pays YOU ₹450 for liking videos. Then asks for ₹5,000 to \"unlock\" more. 🚩\n\nRonnie almost tapped pay. Grandma Rosa: \"The ₹450 was not your pay. It was the bait.\"\n\nRule: never pay to get paid. Share this with someone starting a job 👇\n\n#MoneyViel #PersonalFinance #ScamAlert #TaskScam",
+  "x_caption": "A stranger pays you ₹450 for liking videos, then asks for ₹5,000 to unlock a 'VIP task'. That ₹450 was bait. Rule: a real job never asks you to pay to get paid. Share with someone starting a job. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "\"Earn daily from your phone\" messages follow one script: pay a little, then take a lot.",
+  "linkedin_bullets": [
+   "Task scams pay small amounts first to build trust.",
+   "Then they ask for deposits to \"unlock\" tasks or withdraw.",
+   "A real employer never asks you to pay to get paid."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #ScamAwareness",
+  "yt_title": "Task Scam Story: What Should Ronnie Do? #MoneyViel #shorts",
+  "yt_desc_hook": "A task scam story: a stranger paid Ronnie ₹450 for easy tasks, then asked for ₹5,000. What would YOU do?",
+  "tool_name": "Money Health Report",
+  "tool_path": "moneyviel.com/money-tools/money-health-report",
+  "yt_hashtags": "#TaskScam #ScamAlert",
+  "yt_tags": "task scam, online job scam, part time job scam, like videos earn money scam, pay to get paid scam, how to spot a job scam, money story, scam awareness",
+  "featured": {
+   "title": "Ronnie's 'Easy Task' Message",
+   "emoji": "🚩",
+   "badge": "STORY",
+   "lines": "Ronnie's ₹5,000|'Easy Task' Message"
+  },
+  "pinned_question": "Warn the family group, or keep quiet to spare a friend? What would YOU do? 👇",
+  "theme": "scams and safety",
+  "short": {
+   "format": "chat",
+   "label": "STORY",
+   "hook": {
+    "text": "Paid ₹450. Now they want ₹5,000.",
+    "emoji": "🚩"
+   },
+   "promise": "Make the smart move",
+   "scenes": [
+    {
+     "type": "chat",
+     "bubbles": [
+      {
+       "from": "them",
+       "t": "Like 3 videos, earn daily! 👍"
+      },
+      {
+       "from": "them",
+       "t": "₹150 + ₹300 paid to you ✅"
+      },
+      {
+       "from": "them",
+       "t": "VIP task: deposit ₹5,000, get ₹7,500! ⏰"
+      }
+     ],
+     "q": "What should he do?",
+     "options": [
+      {
+       "t": "Pay ₹5,000 fast",
+       "e": "💸"
+      },
+      {
+       "t": "Withdraw first",
+       "e": "🤔"
+      },
+      {
+       "t": "Block and report",
+       "e": "🚫"
+      }
+     ],
+     "answer": 2,
+     "why": "Never pay to get paid. The ₹450 was bait."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "A friend lost ₹5,000. Warn the family chat?",
+     "options": [
+      {
+       "t": "Yes, no names",
+       "e": "📣"
+      },
+      {
+       "t": "No, keep quiet",
+       "e": "🤐"
+      }
+     ],
+     "answer": 0,
+     "why": "Both care: one warns others, one protects him."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Got it? Scam-smart 💪",
+     "Missed it? Save and share"
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "A real job never asks you to pay to get paid.",
+   "Small early payouts (₹450 here) are bait, not proof.",
+   "Deposits to \"unlock\" tasks or withdrawals are the trap.",
+   "Stop, block, report, and talk to someone you trust."
+  ],
+  "mv_try": "Tell one person starting a job: \"If work asks for your money first, it is not work.\"",
+  "mv_quiz": [
+   {
+    "q": "A stranger paid you ₹450 for tasks and now wants ₹5,000 to unlock more. What is it?",
+    "o": [
+     "A bonus for good work",
+     "The bait in a task scam",
+     "A normal job step"
+    ],
+    "a": 1,
+    "why": "Small payouts build trust; the deposit is the trap."
+   },
+   {
+    "q": "If Ronnie had paid ₹5,000 and got nothing back, how much would he be down overall?",
+    "o": [
+     "₹5,000",
+     "₹4,550",
+     "₹450"
+    ],
+    "a": 1,
+    "why": "₹5,000 − ₹450 = ₹4,550."
+   }
+  ],
+  "quora_title": "A stranger paid YOU for easy tasks. Now they want a deposit. What do you do?",
+  "quora_lines": [
+   "In this Mr. Hoot story, Ronnie gets ₹450 for liking videos, then a \"VIP task\" asks for ₹5,000.",
+   "This is the task-scam script: small payouts first, then deposits to unlock or withdraw.",
+   "A real employer never asks you to pay to get paid.",
+   "Stop, block, report, and show any \"too easy\" offer to someone you trust first."
+  ],
+  "checks": [
+   {
+    "claim": "Small payouts first",
+    "computed": "₹150 + ₹300 = ₹450"
+   },
+   {
+    "claim": "Net loss if he had paid the deposit and got nothing back",
+    "computed": "₹5,000 − ₹450 = ₹4,550"
+   },
+   {
+    "claim": "Promised profit (bait)",
+    "computed": "₹7,500 − ₹5,000 = ₹2,500"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "weekday": "Wednesday",
+  "category": 38,
+  "kind": "guide",
+  "title": "SIP vs Lump Sum Explained With a Simple Example",
+  "slug": "sip-vs-lump-sum-explained",
+  "excerpt": "A lump sum invests all at once; a SIP invests a fixed amount every month. Neither always wins: it depends on the price path and on you.",
+  "content_html": "<p><strong>A lump sum puts all your money into a mutual fund at once. A SIP (Systematic Investment Plan) puts in a fixed amount every month.</strong> Neither one always wins. When prices fall and recover, a SIP often ends ahead because it buys more units when they are cheap; when prices rise steadily, money invested early usually ends ahead. The right choice depends on when your money arrives and how calmly you can handle ups and downs.</p>\n<p>This guide explains both with one simple ₹ example. The unit prices below are made up for learning. They are not a prediction of any market, and real returns are never guaranteed.</p>\n<h2>How a SIP and a lump sum work</h2>\n<p>When you invest in a mutual fund, you buy <strong>units</strong>. The price of one unit is called the NAV (net asset value), and it changes every working day.</p>\n<ul>\n<li><strong>Lump sum:</strong> you invest ₹60,000 today and get as many units as today's price allows.</li>\n<li><strong>SIP:</strong> you invest ₹10,000 a month for 6 months. Each month you buy units at that month's price: more units when the price is low, fewer when it is high. This is called <em>rupee cost averaging</em>.</li>\n</ul>\n<h2>Example 1: prices fall, then recover</h2>\n<p>Say the unit price over six months goes ₹100, ₹90, ₹80, ₹80, ₹90, ₹100.</p>\n<ul>\n<li><strong>Lump sum:</strong> ₹60,000 ÷ ₹100 = 600 units. At the end price of ₹100, that is worth <strong>₹60,000</strong>.</li>\n<li><strong>SIP:</strong> ₹10,000 a month buys 100, 111.11, 125, 125, 111.11 and 100 units = 672.22 units. At ₹100, that is worth <strong>₹67,222</strong>.</li>\n</ul>\n<p>The SIP bought extra units in the cheap months. Its average cost per unit was ₹60,000 ÷ 672.22 = about ₹89.26, below the ₹90 average of the six prices.</p>\n<h2>Example 2: prices rise steadily</h2>\n<p>Now say the price goes ₹100, ₹104, ₹108, ₹112, ₹116, ₹120.</p>\n<ul>\n<li><strong>Lump sum:</strong> 600 units at ₹120 = <strong>₹72,000</strong>.</li>\n<li><strong>SIP:</strong> each month buys fewer units as the price climbs: 547.57 units in total, worth <strong>₹65,709</strong> at ₹120.</li>\n</ul>\n<p>This time the lump sum ended ahead, because all the money was invested from the first day. (To keep it simple, we ignore any interest the waiting money could earn, and all costs.)</p>\n<h2>So which suits you?</h2>\n<p>Nobody knows in advance which path prices will take, so it helps to think about your situation rather than trying to guess:</p>\n<ul>\n<li><strong>Money arrives monthly (salary)?</strong> A SIP fits naturally. You invest as you earn, and it builds a habit.</li>\n<li><strong>Money arrives at once (bonus, maturity, gift)?</strong> Investing it all at once gives it more time invested; spreading it over a few months can feel calmer and reduces the regret of investing everything just before a fall.</li>\n<li><strong>Is it long-term money?</strong> Money you may need within a year or two is usually kept safe and easy to reach, not in market-linked funds.</li>\n<li><strong>Can you stay invested through falls?</strong> The best plan is the one you will not abandon when prices drop.</li>\n</ul>\n<h2>Your SIP vs lump sum checklist</h2>\n<ol>\n<li>Write down the goal and how many years away it is.</li>\n<li>Keep an emergency fund first, so you never have to sell in a hurry.</li>\n<li>Note how your money arrives: monthly, or in one go.</li>\n<li>Check the fund's costs (the expense ratio) and choose direct or regular plans knowingly.</li>\n<li>Decide what you will do if prices fall 20%, before it happens.</li>\n<li>For personal decisions, speak to a SEBI-registered investment adviser. You can check an adviser's registration on SEBI's official website.</li>\n</ol>\n<p>See how a monthly amount could grow at an assumed rate with the <a href=\"https://moneyviel.com/money-tools/sip-calculator/\">SIP Calculator</a>. If you are just starting, read <a href=\"https://moneyviel.com/learn/articles/start-here-your-money-journey-in-6-simple-steps/\">Start Here: Your Money Journey in 6 Simple Steps</a> and <a href=\"https://moneyviel.com/learn/articles/monthly-budget-25000-salary/\">How to Make a Monthly Budget on a ₹25,000 Salary</a>, so your investing sits on a steady budget.</p>\n<p><em>Mutual fund investments are subject to market risks. The prices in this article are made up for learning; past or example returns do not guarantee future results.</em></p>\n<h2>Quick answers</h2>\n<p><strong>Is SIP better than lump sum?</strong><br>Not always. In our falling-then-recovering example the SIP ended at ₹67,222 vs ₹60,000; in the steady-rise example the lump sum ended at ₹72,000 vs ₹65,709.</p>\n<p><strong>What is rupee cost averaging?</strong><br>Investing a fixed amount regularly, so you buy more units when prices are low and fewer when they are high.</p>\n<p><strong>I got a bonus. Should I invest it all at once?</strong><br>It depends on your goal, timeline and comfort with ups and downs. Some people invest at once; others spread it over a few months. A SEBI-registered investment adviser can help you decide for your situation.</p>",
+  "small_step": "Write one long-term goal, its number of years, and how your money for it arrives (monthly or in one go). That tells you which way of investing fits your life best.",
+  "jetpack_message": "SIP or lump sum: which wins? Trick question. ⚖️\n\nMade-up prices fall then recover: SIP ₹67,222 vs lump sum ₹60,000.\nPrices rise steadily: lump sum ₹72,000 vs SIP ₹65,709.\n\nNeither always wins. Which suits YOUR money? 👇\n\n#MoneyViel #PersonalFinance #SIP #InvestingBasics",
+  "x_caption": "SIP vs lump sum, made-up prices: fall-then-recover → SIP ₹67,222 vs lump ₹60,000. Steady rise → lump ₹72,000 vs SIP ₹65,709. Neither always wins. Education only, not advice. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "\"SIP or lump sum?\" has no universal answer. A simple example shows why.",
+  "linkedin_bullets": [
+   "Prices fall then recover: SIP ₹67,222 vs lump sum ₹60,000 (made-up prices).",
+   "Prices rise steadily: lump sum ₹72,000 vs SIP ₹65,709.",
+   "Match the method to how your money arrives and how you handle falls."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #InvestingBasics",
+  "yt_title": "SIP vs Lump Sum: Which Ends Higher? #MoneyViel #shorts",
+  "yt_desc_hook": "SIP vs lump sum explained with made-up prices: guess which ends higher in two price paths. Then tell us: a bonus, all in or spread out?",
+  "tool_name": "SIP Calculator",
+  "tool_path": "moneyviel.com/money-tools/sip-calculator",
+  "yt_hashtags": "#SIP #InvestingBasics",
+  "yt_tags": "sip vs lump sum, sip vs lumpsum, how does sip work, rupee cost averaging, sip explained, lump sum investment, mutual fund basics, investing for beginners",
+  "featured": {
+   "title": "SIP vs Lump Sum",
+   "emoji": "⚖️",
+   "badge": "GUIDE",
+   "lines": "SIP vs Lump Sum|Explained Simply"
+  },
+  "pinned_question": "A ₹60,000 bonus: all in at once, or spread over 6 months? What would YOU do? 👇",
+  "theme": "saving and investing basics",
+  "short": {
+   "format": "thisorthat",
+   "label": "GUIDE",
+   "hook": {
+    "text": "SIP or lump sum: which wins?",
+    "emoji": "⚖️"
+   },
+   "promise": "Made-up prices, real lesson",
+   "scenes": [
+    {
+     "type": "thisorthat",
+     "q": "Prices dip, then recover. Which wins?",
+     "a": {
+      "e": "💼",
+      "title": "Lump sum",
+      "lines": [
+       "₹60,000 all in at ₹100"
+      ],
+      "result": "₹60,000"
+     },
+     "b": {
+      "e": "🔁",
+      "title": "SIP ₹10,000 × 6",
+      "lines": [
+       "Buys more when cheap"
+      ],
+      "result": "₹67,222"
+     },
+     "answer": "b",
+     "why": "Cheap months bought extra units."
+    },
+    {
+     "type": "thisorthat",
+     "q": "Prices rise steadily. Which wins?",
+     "a": {
+      "e": "💼",
+      "title": "Lump sum",
+      "lines": [
+       "₹60,000 all in at ₹100"
+      ],
+      "result": "₹72,000"
+     },
+     "b": {
+      "e": "🔁",
+      "title": "SIP ₹10,000 × 6",
+      "lines": [
+       "Buys less as it climbs"
+      ],
+      "result": "₹65,709"
+     },
+     "answer": "a",
+     "why": "Money in early had more time. Neither always wins."
+    }
+   ],
+   "end": {
+    "lines": [
+     "2/2? You get it 💪",
+     "1/2? Almost there",
+     "All in, or spread out?"
+    ],
+    "cta": "Comment your pick 👇"
+   }
+  },
+  "mv_tldr": [
+   "A lump sum invests all at once; a SIP invests a fixed amount monthly.",
+   "Made-up fall-then-recover prices: SIP ₹67,222 vs lump sum ₹60,000.",
+   "Made-up steady rise: lump sum ₹72,000 vs SIP ₹65,709.",
+   "Neither always wins; match it to how your money arrives."
+  ],
+  "mv_try": "Write one long-term goal, how many years away it is, and whether your money for it arrives monthly or in one go.",
+  "mv_quiz": [
+   {
+    "q": "Prices fall and then recover. Which usually buys more units?",
+    "o": [
+     "Lump sum on day one",
+     "A monthly SIP",
+     "Both buy the same"
+    ],
+    "a": 1,
+    "why": "A SIP buys more units in the cheaper months."
+   },
+   {
+    "q": "Prices rise steadily for six months. Which ended higher in our example?",
+    "o": [
+     "The lump sum",
+     "The SIP",
+     "They were equal"
+    ],
+    "a": 0,
+    "why": "All money invested early: ₹72,000 vs ₹65,709."
+   }
+  ],
+  "quora_title": "SIP or lump sum: which is better?",
+  "quora_lines": [
+   "Neither always wins. It depends on the price path and on you.",
+   "Made-up prices that fall then recover: SIP ₹67,222 vs lump sum ₹60,000.",
+   "Made-up steady rise: lump sum ₹72,000 vs SIP ₹65,709.",
+   "Match the method to how your money arrives, and speak to a SEBI-registered investment adviser for personal decisions."
+  ],
+  "checks": [
+   {
+    "claim": "SIP instalment",
+    "computed": "₹60,000 ÷ 6 = ₹10,000"
+   },
+   {
+    "claim": "Path 1 SIP units",
+    "computed": "10000/100 + 10000/90 + 10000/80 + 10000/80 + 10000/90 + 10000/100 = 672.22 units; × ₹100 = ₹67,222"
+   },
+   {
+    "claim": "Path 1 lump sum",
+    "computed": "₹60,000 ÷ ₹100 = 600 units; × ₹100 = ₹60,000"
+   },
+   {
+    "claim": "Path 1 SIP average cost",
+    "computed": "₹60,000 ÷ 672.22 = ₹89.26"
+   },
+   {
+    "claim": "Path 2 SIP units",
+    "computed": "10000/100 + 10000/104 + 10000/108 + 10000/112 + 10000/116 + 10000/120 = 547.57 units; × ₹120 = ₹65,709"
+   },
+   {
+    "claim": "Path 2 lump sum",
+    "computed": "600 units × ₹120 = ₹72,000"
+   }
+  ]
+ }
+]
