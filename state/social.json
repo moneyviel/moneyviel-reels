@@ -448,5 +448,27 @@
   "quora": "skipped (kids post)",
   "jetpack": "FB/IG/Threads success",
   "date": "2026-12-06"
+ },
+ "2651": {
+  "x": "https://x.com/moneyvielcom/status/2129943448212189506",
+  "x_note": "native video post (social-queue 2026-12-07-myth.mp4, file upload)",
+  "x_link_reply": "https://x.com/moneyvielcom/status/2129943656165683679",
+  "jetpack": "FB/Threads success; IG failed first (media fetch), re-shared via editor 19:50 IST -> success",
+  "pinned_question": "posted + pinned on Short Gstgs03Lgiw 2026-12-07 ~19:50 IST",
+  "date": "2026-12-07",
+  "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7535709915219333120/",
+  "linkedin_note": "native video post as the Page",
+  "quora": "https://moneyviel.quora.com/Does-a-bigger-discount-always-save-YOU-more-money-Short-answer-no-A-discount-only-saves-money-on-something-you-were",
+  "quora_note": "featured image via bridge (top), 'Read it on MoneyViel →' link verified on live post, Not for reproduction clicked",
+  "reel_ig": "https://www.instagram.com/moneyvielcom/reel/DgppbEISSB3/ (caption verified)",
+  "reel_fb": "posted with IG via Business Suite reels composer (remix: Don't allow, FB story on)",
+  "threads_video": "https://www.threads.com/@moneyvielcom/post/DgppjSEjT1c"
+ },
+ "2661": {
+  "x": "https://x.com/moneyvielcom/status/2129943780220662056",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-07"
  }
 }

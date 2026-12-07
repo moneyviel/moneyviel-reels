@@ -177,5 +177,26 @@
    "X/LinkedIn/IG analytics for weekly numbers"
   ],
   "next_run": "7 Dec 19:40: share 2651 (Myth, 7 Dec) + kids 2661 on X/LinkedIn/Quora, Reels/Threads for social-queue/2026-12-07-myth.mp4, Story, pinned question, Pinterest Rosa T4."
+ },
+ "run_2026-12-07_evening": {
+  "done": [
+   "GATE 4: 2661 + 2651 live (200); Jetpack FB/IG/Threads success (IG for 2651 retried once, OK); spam 4550",
+   "2651: pinned question on Gstgs03Lgiw, X video + link reply, LinkedIn Page video, Quora Space post (image, link, NFR), FB+IG Reel (remix off, FB story), Threads video; social-queue mp4 deleted",
+   "2661 kids post shared on X",
+   "Pinterest Rosa saga Ep1 live",
+   "Comments: none new on YouTube main, X mentions, website"
+  ],
+  "not_done": [
+   "Instagram Story with poll/link sticker (only the reel's auto FB story)",
+   "Facebook groups shortlist (state/fb_groups.json)",
+   "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec",
+   "mv_tldr backfill 1748/1674/1611",
+   "social-queue/2026-12-02-guide.mp4: FB/IG reel never posted (old), left in queue"
+  ],
+  "notes": [
+   "Business Suite reels composer: 'Add video' opens a native picker; hook HTMLInputElement.prototype.click to capture the file input, then file_upload into it.",
+   "Quora: never use Undo after adding the image (it also removed the linked words); order that works = text -> link -> real click on line 1 + ctrl+Home -> image."
+  ],
+  "next_run": "8 Dec 10:40: X helpful replies, Quora backlog draft (if <2 waiting), YouTube Post not due (Tue). 8 Dec 19:40: share 2663 (Story) + kids 2667."
  }
 }

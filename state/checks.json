@@ -1,6 +1,6 @@
 {
  "kids_ads_note": "2026-12-07: snippets 5+7 active; newest kids post (ep19), /kids/, /wonder-trail/, /kids-money-corner/ have no AdSense or gtag; normal post has both.",
- "gate4_last": "2026-12-05 19:45 IST: 2315, 2657, 2649 live (200), Jetpack FB/IG/Threads success; 3 pending spam comments (4544-4546) marked spam.",
+ "gate4_last": "2026-12-07 19:45 IST: 2661 (kids Ep 20, 18:05) and 2651 (Myth, 19:30) live (200); Jetpack FB/Threads success, IG for 2651 failed then retried OK; spam comment 4550 marked spam.",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
  "comments_swept": "2026-12-06",
@@ -9,7 +9,7 @@
  "copies_checked": "2026-12-04",
  "copies_checked_note": "2026-12-04: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video, newest titles) + YouTube search \"Piggu Sikka\": only our own uploads; no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-06T11:00+05:30",
+ "replies_last": "2026-12-07T20:10+05:30",
  "replies_log": [
   {
    "date": "2026-11-23",
@@ -100,6 +100,11 @@
    "date": "2026-12-06",
    "count": 0,
    "note": "10:40 run: no unresponded YouTube main comments, no X mentions, no LinkedIn Page comments. Website comments not checked (WP login expired)."
+  },
+  {
+   "date": "2026-12-07",
+   "count": 0,
+   "note": "19:40 run: no unresponded YouTube main comments, no X mentions, no pending genuine website comments."
   }
  ],
  "numbers_week": "2026-12-07",
