@@ -10,7 +10,7 @@
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
  "wp_login": "2026-12-03: hPanel route retired (blocked by the permission check). Owner logged in once with Remember Me; Code Snippet 20 keeps it for 1 year with weekly renewal. Runs open moneyviel.com/wp-admin directly (RUNBOOK section 6).",
- "mv_tldr_backfill": "2026-12-05 10:40 run: added mv_tldr/mv_try/mv_quiz to 1694 (GATE 1 FIX applied). Next: 1748 (long story post), then 1674, 1611 (2480 product post still skipped).",
+ "mv_tldr_backfill": "2026-12-08: 1748 done. Next: 1674, 1611 (2480 product post still skipped).",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [],
@@ -204,13 +204,14 @@
    "Quora: 7 Dec drafts (debt/savings/invest order; build emergency fund) both POSTED by Mukesh",
    "Quora backlog draft saved: 'Are mutual funds in India giving any good returns?' (double review)",
    "3 X helpful replies (reviewer 1)",
-   "Comments: none new on YouTube main, X mentions, LinkedIn Page"
+   "Comments: none new on YouTube main, X mentions, LinkedIn Page",
+   "After login: 3 spam comments marked spam (4552-4554); mv_tldr/mv_try/mv_quiz added to 1748 (GATE 1 fixes applied)"
   ],
-  "blocked": "WordPress login expired (wp-login.php shown at 10:42 and again ~11:30 IST); push sent to Mukesh. Website comments, mv_tldr backfill not done.",
+  "blocked": "WordPress login expired at 10:42 IST (push sent); Mukesh logged in again ~11:45 IST.",
   "not_done": [
    "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec",
    "Facebook groups shortlist (state/fb_groups.json)",
-   "mv_tldr backfill 1748/1674/1611 (needs WP)"
+   "mv_tldr backfill next: 1674, 1611"
   ],
   "next_run": "8 Dec 19:40: needs WP login. GATE 4 for 2667 (kids 18:05) + 2663 (Story 19:30); share 2663 on X/LinkedIn/Quora + Reel/Threads from social-queue, kids 2667 on X, pinned question, Story, Pinterest Rosa Ep2 check."
  }
