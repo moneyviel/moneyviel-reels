@@ -10,7 +10,7 @@
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
  "wp_login": "2026-12-03: hPanel route retired (blocked by the permission check). Owner logged in once with Remember Me; Code Snippet 20 keeps it for 1 year with weekly renewal. Runs open moneyviel.com/wp-admin directly (RUNBOOK section 6).",
- "mv_tldr_backfill": "2026-12-08: 1748 done. Next: 1674, 1611 (2480 product post still skipped).",
+ "mv_tldr_backfill": "2026-12-08 evening: 1674 skipped (stock-analysis article, flagged to owner). Next: 1611.",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [],
@@ -214,5 +214,23 @@
    "mv_tldr backfill next: 1674, 1611"
   ],
   "next_run": "8 Dec 19:40: needs WP login. GATE 4 for 2667 (kids 18:05) + 2663 (Story 19:30); share 2663 on X/LinkedIn/Quora + Reel/Threads from social-queue, kids 2667 on X, pinned question, Story, Pinterest Rosa Ep2 check."
+ },
+ "run_2026-12-08_evening": {
+  "done": [
+   "GATE 4: 2667 (kids Ep 21, 18:05) + 2663 (Story, 19:30) live, HEAD 200; Jetpack FB/Threads success, IG success for 2663; IG for 2667 failed (media download), re-shared once via editor -> success; spam comment 4555 marked spam",
+   "2663: X video + link reply, LinkedIn Page video, Quora Space post (image, link, NFR), pinned question on BUNfeoqOTWk, FB+IG Reel (remix off, FB story on, caption verified on IG), Threads video; social-queue mp4 deleted",
+   "2667 kids post shared on X",
+   "Pinterest: Rosa Ep2 queued for 8 PM tonight; Ep3-finale queued 9-13 Dec in order",
+   "Comments: none new on YouTube main, X mentions, LinkedIn Page, website (except spam)"
+  ],
+  "skipped": [
+   "mv_tldr backfill 1674 'Critical Red Flags to Avoid When Investing in the Stock Market' (2024): it is individual-stock analysis (P/E, insider selling), which conflicts with today's no-stock/market-talk rule; skipped, flagged to Mukesh. Next backfill: 1611."
+  ],
+  "not_done": [
+   "Instagram Story with poll/link sticker (only the reel's auto FB story)",
+   "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec (queue now has room after tonight)",
+   "Facebook groups shortlist (state/fb_groups.json)"
+  ],
+  "next_run": "9 Dec 10:40: confirm Rosa Ep2 live, X helpful replies, Quora backlog draft only if <2 waiting (mutual-fund-returns draft from 8 Dec may still be waiting), YouTube Post (Wed quiz). 9 Dec 19:40: share 9 Dec guide + kids Ep 22."
  }
 }
