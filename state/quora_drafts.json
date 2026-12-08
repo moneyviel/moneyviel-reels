@@ -68,7 +68,7 @@
   "question": "Should I pay off debt, build savings, or invest first?",
   "link": "https://www.quora.com/Should-I-pay-off-debt-build-savings-or-invest-first",
   "draft_file": "state/quora/2026-12-07-debt-savings-invest-order.md",
-  "status": "Draft saved on Quora (top of quora.com/drafts), waiting for Mukesh to tap Post",
+  "status": "Posted by Mukesh (question page shows our answer, checked 8 Dec 2026)",
   "reviewer1": "PASS with small fixes -> applied",
   "reviewer2": "FIX (debt: trim to <1,000 words, Rs 200 min floor; EF: card-balance line) -> applied",
   "sources": [
@@ -80,11 +80,26 @@
   "question": "How do I build an emergency fund?",
   "link": "https://www.quora.com/How-do-I-build-an-emergency-fund",
   "draft_file": "state/quora/2026-12-07-build-emergency-fund.md",
-  "status": "Draft saved on Quora (top of quora.com/drafts), waiting for Mukesh to tap Post",
+  "status": "Posted by Mukesh (question page shows our answer, checked 8 Dec 2026)",
   "reviewer1": "PASS with small fixes -> applied",
   "reviewer2": "FIX (debt: trim to <1,000 words, Rs 200 min floor; EF: card-balance line) -> applied",
   "sources": [
    "DICGC May 2026 newsletter (Rs 5 lakh); figures computed in code"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "question": "Are mutual funds in India giving any good returns?",
+  "link": "https://www.quora.com/Are-mutual-funds-in-India-giving-any-good-returns",
+  "draft_file": "state/quora/2026-12-08-mutual-fund-returns-good.md",
+  "status": "Draft saved on Quora (top of quora.com/drafts), waiting for Mukesh to tap Post",
+  "reviewer1": "PASS + 2 fixes (rolling returns wording, past-performance line) + optional PRC note -> applied",
+  "reviewer2": "FIX (Kavita goal 4 -> 12 years to match Step 8) -> applied",
+  "sources": [
+   "SEBI circular 4 Jan 2018: benchmarking to TRI (sebi.gov.in)",
+   "SEBI circular Oct 2020: riskometer six levels",
+   "AMFI fund performance page amfiindia.com/otherdata/fund-performance",
+   "All figures computed in code (assumed rates labelled)"
   ]
  }
 ]

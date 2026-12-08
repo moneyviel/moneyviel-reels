@@ -198,5 +198,20 @@
    "Quora: never use Undo after adding the image (it also removed the linked words); order that works = text -> link -> real click on line 1 + ctrl+Home -> image."
   ],
   "next_run": "8 Dec 10:40: X helpful replies, Quora backlog draft (if <2 waiting), YouTube Post not due (Tue). 8 Dec 19:40: share 2663 (Story) + kids 2667."
+ },
+ "run_2026-12-08_1040": {
+  "done": [
+   "Quora: 7 Dec drafts (debt/savings/invest order; build emergency fund) both POSTED by Mukesh",
+   "Quora backlog draft saved: 'Are mutual funds in India giving any good returns?' (double review)",
+   "3 X helpful replies (reviewer 1)",
+   "Comments: none new on YouTube main, X mentions, LinkedIn Page"
+  ],
+  "blocked": "WordPress login expired (wp-login.php shown at 10:42 and again ~11:30 IST); push sent to Mukesh. Website comments, mv_tldr backfill not done.",
+  "not_done": [
+   "Ronnie Pinterest saga: plan + schedule by Sat 12 Dec",
+   "Facebook groups shortlist (state/fb_groups.json)",
+   "mv_tldr backfill 1748/1674/1611 (needs WP)"
+  ],
+  "next_run": "8 Dec 19:40: needs WP login. GATE 4 for 2667 (kids 18:05) + 2663 (Story 19:30); share 2663 on X/LinkedIn/Quora + Reel/Threads from social-queue, kids 2667 on X, pinned question, Story, Pinterest Rosa Ep2 check."
  }
 }
