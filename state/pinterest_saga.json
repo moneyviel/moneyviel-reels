@@ -185,6 +185,75 @@
    "series_name": "Grandma Rosa's Wish List",
    "slug": "rosa-wishlist",
    "episode_link": "https://moneyviel.com/learn/smart-money-habits/family-money-grandma-rosa-wish-list-talk/ (WP permalink_template + slug of post 2649; verify 200 after 5 Dec 19:30)"
+  },
+  {
+   "story": "Ronnie's Trip Test (draft plan, written 9 Dec 10:40 run; NOT yet reviewed, no pins made, nothing scheduled)",
+   "status": "PLAN DRAFT: next run must review the arc (GATE 1 + 2), make 7 pins, schedule Mon 14 - Sun 20 Dec 8:00 PM once the Rosa queue has room (5 pins queued until 13 Dec).",
+   "question": "Can Ronnie say yes to his friends' trip without breaking his 'save a tenth first' habit or borrowing?",
+   "stake": "His friends, his first real holiday, and the habit he started with his first paycheck (post 2663).",
+   "accent": "blue #3B82F6 on MoneyViel navy #1b1340",
+   "motif": "blue payslip",
+   "setting": "Ronnie's phone/group chat, the family kitchen, his office canteen",
+   "lead": "Ronnie",
+   "question_type": "what-would-you-do",
+   "numbers_checked_in_code": {
+    "pay": "₹20,000 (continuity: post 2663 split = save 2,000 / needs 12,000 / family 3,000 / fun 3,000)",
+    "trip_share": "₹12,000 = 60% of a month's pay = 4 months of fun money",
+    "late_price": "12,000 x 1.25 = 15,000 if booked after Friday",
+    "cheaper_plan": "2 nights, shared room = 6,000 = 2 months of fun money (2 paydays fall inside the 6 weeks)"
+   },
+   "episodes": [
+    {
+     "ep": 1,
+     "date": "2026-12-14",
+     "hook": "Payday #2. The group chat: 'Trip in 6 weeks, ₹12,000 each!'",
+     "question": "Your friends plan a trip that costs 60% of your monthly pay. Say yes and plan for it, or sit this one out?",
+     "cliff": "Then a second message: 'Join our tip group. Double your money in 30 days.'"
+    },
+    {
+     "ep": 2,
+     "date": "2026-12-15",
+     "hook": "The tip group shows screenshots of 'profits' and asks for a ₹5,000 starter fee.",
+     "question": "A friend says the group made him money. Is a screenshot proof, or would you check if the tipster is SEBI-registered first?",
+     "cliff": "Ronnie leaves the group. But the trip still costs ₹12,000.",
+     "note": "education only: guaranteed doubling = red flag; no real names/apps"
+    },
+    {
+     "ep": 3,
+     "date": "2026-12-16",
+     "hook": "₹12,000 is 4 months of his fun money. He has 6 weeks.",
+     "question": "Skip your saving for two months, or tell your friends the plan is too expensive for you?",
+     "cliff": "Victor slides his credit card across the table: 'Pay me back later.'"
+    },
+    {
+     "ep": 4,
+     "date": "2026-12-17",
+     "hook": "Twist: book after Friday and the price jumps 25% to ₹15,000.",
+     "question": "Book now on your brother's card and repay over 3 months, or risk the higher price?",
+     "cliff": "Ronnie types a message to the group... and deletes it twice."
+    },
+    {
+     "ep": 5,
+     "date": "2026-12-18",
+     "hook": "Ronnie suggests a cheaper plan: 2 nights, shared room, ₹6,000 each.",
+     "question": "Would you suggest a cheaper plan to friends, even if it feels awkward?",
+     "cliff": "Three friends say yes. One says 'Cheapskate.'"
+    },
+    {
+     "ep": 6,
+     "date": "2026-12-19",
+     "hook": "Week 4: his phone works fine, but a 30%-off sale ends tonight.",
+     "question": "Buy now while it's 30% off, or wait 30 days and decide then?",
+     "cliff": "Payday #3 lands. Will the plan hold?"
+    },
+    {
+     "ep": 7,
+     "date": "2026-12-20",
+     "hook": "Finale: the trip, paid from 2 months of fun money. His saved tenth untouched, no borrowing.",
+     "question": "What would YOU have done differently?",
+     "cliff": "Tease next Monday's saga + link to the full story on moneyviel.com (Sunday post of the 17-23 Dec batch should be this story)"
+    }
+   ]
   }
  ],
  "next": "Ronnie's first paycheck (post 2663) saga Mon 14 - Sun 20 Dec, schedule by Sat 12 Dec (accent: blue, motif: payslip)"
