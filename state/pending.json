@@ -232,5 +232,26 @@
    "Facebook groups shortlist (state/fb_groups.json)"
   ],
   "next_run": "9 Dec 10:40: confirm Rosa Ep2 live, X helpful replies, Quora backlog draft only if <2 waiting (mutual-fund-returns draft from 8 Dec may still be waiting), YouTube Post (Wed quiz). 9 Dec 19:40: share 9 Dec guide + kids Ep 22."
+ },
+ "run_2026-12-09_1040": {
+  "done": [
+   "Big Adventure 4 'The Birthday Party Plan' (Wed 16 Dec 17:00): spec tools/kids/big/ba004.js, GATE 1 two reviews (fixes applied), preview smooth 0 freezes, 4K render started ~11:05 IST (slow: ~2.5 h)",
+   "YouTube Wed quiz poll (no-cost EMI) https://www.youtube.com/post/UgkxUOrvDyADhRGhvtSj6yNBCRHNK7NGa3pd - answer comment due 10 Dec (text in checks.json yt_posts_log)",
+   "Quora: 8 Dec mutual-fund-returns draft POSTED by Mukesh; new draft saved: 'Which is the best SIP mutual fund for the long term i.e. 15 years?' (double PASS)",
+   "3 X helpful replies (reviewer 1)",
+   "Pinterest Rosa Ep2 live; Ep3-finale queued 9-13 Dec",
+   "Website: 2 spam comments (4557, 4558) marked spam",
+   "Comments: none new on YouTube main, X mentions, LinkedIn Page"
+  ],
+  "skipped": [
+   "mv_tldr backfill: 1611 (insurance story says a life insurance policy paid out after a layoff - factually wrong) and 1135 (early-career blueprint: EPF 5%, 'IRAs', PPF 'debt and equity', 20% individual stocks) - both have errors; flagged to Mukesh. All 9 posts still without mv_tldr are old 2023-24 articles (2480 product post, 1674, 1611, 1593, 1526, 1144, 1142, 1135, 1133) that need a review/rewrite rather than a summary box.",
+   "Facebook groups: Facebook in this Chrome opened as the personal profile ('Your profile'), not the MoneyViel Page, so no group browsing/joining was done (rule: never act as the personal profile). Search results were mostly loan/finance-agent groups."
+  ],
+  "not_done": [
+   "Ronnie Pinterest saga (due Sat 12 Dec): Pinterest queue holds 5 Rosa pins until 13 Dec; plan + schedule on 10/11 Dec runs",
+   "Kids handover: Duggu/Chia/Pip/Mr. Hoot model sheets + 2-3 MoneyViel Kids logo options were due to Mukesh by Thu 10 Dec (RUNBOOK 0s) - not started by the autopilot",
+   "Instagram Story (evening run)"
+  ],
+  "next_run": "9 Dec 19:40: GATE 4 for 2678 (BA2 17:05), 2671 (kids Ep 22 18:05), 2665 (festival guide 19:30); share 2665 on X/LinkedIn/Quora + Reel/Threads from social-queue/2026-12-09-guide.mp4; kids 2671 + 2678 on X; pinned question on eoYylmnKOBo ('Which festival are you saving for next? 👇'); Story; Rosa Ep3 check. If BA4 is not yet uploaded: upload from pending (see ba004 entry)."
  }
 }

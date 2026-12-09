@@ -92,13 +92,29 @@
   "question": "Are mutual funds in India giving any good returns?",
   "link": "https://www.quora.com/Are-mutual-funds-in-India-giving-any-good-returns",
   "draft_file": "state/quora/2026-12-08-mutual-fund-returns-good.md",
-  "status": "Draft saved on Quora (top of quora.com/drafts), waiting for Mukesh to tap Post",
+  "status": "Posted by Mukesh (question page shows our answer, checked 9 Dec 2026)",
   "reviewer1": "PASS + 2 fixes (rolling returns wording, past-performance line) + optional PRC note -> applied",
   "reviewer2": "FIX (Kavita goal 4 -> 12 years to match Step 8) -> applied",
   "sources": [
    "SEBI circular 4 Jan 2018: benchmarking to TRI (sebi.gov.in)",
    "SEBI circular Oct 2020: riskometer six levels",
    "AMFI fund performance page amfiindia.com/otherdata/fund-performance",
+   "All figures computed in code (assumed rates labelled)"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "question": "Which is the best SIP mutual fund for the long term i.e. 15 years?",
+  "link": "https://www.quora.com/Which-is-the-best-SIP-mutual-fund-for-the-long-term-i-e-15-years",
+  "draft_file": "state/quora/2026-12-09-best-sip-15-years.md",
+  "status": "Draft saved on Quora (top of quora.com/drafts, pasted over the old empty draft), waiting for Mukesh to tap Post",
+  "reviewer1": "PASS + 2 optional fixes (index tracking difference, 'illustrative' example) -> applied",
+  "reviewer2": "PASS + fixes (before-tax note, wording, aggressive hybrid = mostly equity) -> applied",
+  "sources": [
+   "SEBI circular 26 Feb 2026: Categorization and Rationalization of Mutual Fund Schemes (sebi.gov.in)",
+   "SEBI TRI benchmarking (2018)",
+   "SEBI riskometer",
+   "AMFI Fund Performance page",
    "All figures computed in code (assumed rates labelled)"
   ]
  }

@@ -9,7 +9,7 @@
  "copies_checked": "2026-12-04",
  "copies_checked_note": "2026-12-04: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video, newest titles) + YouTube search \"Piggu Sikka\": only our own uploads; no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-08T11:30+05:30",
+ "replies_last": "2026-12-09T11:20+05:30",
  "replies_log": [
   {
    "date": "2026-11-23",
@@ -177,7 +177,7 @@
   }
  ],
  "quora_nfr_last": "2026-12-05 ~07:40 IST: Space post (bank statement check) marked Not for Reproduction.",
- "comments_hold_checked": "2026-12-07: 3 spam (4547-4549) marked spam",
+ "comments_hold_checked": "2026-12-09: 2 spam (4557-4558) marked spam",
  "x_replies_log": [
   {
    "date": "2026-12-04",
@@ -242,6 +242,21 @@
     "https://x.com/Xaviercoderx/status/2130095340649157075",
     "https://x.com/BrandonWealth/status/2130113884409471131"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "count": 3,
+   "reviewer": "reviewer 1: 2 PASS, 1 FIX (disclaimer, wording) applied",
+   "links": [
+    "https://x.com/moneyvielcom/status/2130534009491038327",
+    "https://x.com/moneyvielcom/status/2130534120640192885",
+    "https://x.com/moneyvielcom/status/2130534241901719973"
+   ],
+   "replied_to": [
+    "https://x.com/theficouple/status/2130331577313812859",
+    "https://x.com/BaluGorade/status/2130297570379595922",
+    "https://x.com/TheMattViera/status/2130285023441960987"
+   ]
   }
  ],
  "yt_posts_log": [
@@ -256,6 +271,17 @@
    "type": "Mon poll (sale rule)",
    "url": "https://www.youtube.com/post/Ugkx8L5iHCrcg8YlB6b8iR-3V0yOBgo5OYOh",
    "tied_to": "Discount Myth Short (7 Dec)"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Wed quiz (text poll; answer 'Both of these' to post as a comment on 10 Dec)",
+   "url": "https://www.youtube.com/post/UgkxUOrvDyADhRGhvtSj6yNBCRHNK7NGa3pd",
+   "tied_to": "Festival saving Short eoYylmnKOBo (9 Dec 19:30)",
+   "answer_comment_todo": "10 Dec: comment 'Answer: Both of these. A no-cost EMI can still carry a processing fee (plus GST), and you may lose the discount you would get for paying in full. Check the total you will pay before you choose. Education only, not financial advice.'",
+   "sources": [
+    "businesstoday.in no-cost EMI hidden charges (2025)",
+    "crifhighmark.com no-cost EMI explainer"
+   ]
   }
  ]
 }
