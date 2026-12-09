@@ -72,7 +72,7 @@ Characters: Piggu, Sikka, **Granny Owl** (kind grandmother, gives wise advice; `
 | 1 | Piggu's Festival Fair 🎡 | fair | Make a plan, then spend | 50 coins: 20+15+10+5 = 50 |
 | 2 | Granny's Rainy Day Jar ☔ | home | Keep some savings for surprises | Save 5 a week for 6 weeks = 30; umbrella 25 → 5 left |
 | 3 | Mr Hop's Busy Shop 🥕 | shop (new world) | Earning by helping | 4 jobs × 10 = 40 coins |
-| 4 | The Birthday Party Plan 🎂 | home | Budget for a party | 60 coins: balloons 20 + snacks 30 = 50 → 10 left |
+| 4 | The Birthday Party Plan 🎂 | home + shop | Make a list, keep a little spare (Sikka's surprise party; done 16 Dec, https://youtu.be/dCgm69-SArk) | 60 coins: 25+15+10+5 = 55 → 5 spare → one more pack of hats |
 | 5 | Treasure Map of Saving 🗺️ | park (new world) | Goals and steps | 5 steps of 10 = 50 |
 | 6 | The Big Swap Market 🔄 | fair | Fair trades | 2 stickers = 1 pencil |
 | 7 | Snow Day Lemonade… Hot Cocoa! ☕ | home | Earning + costs | 8 cups × 5 = 40, costs 15 → 25 |

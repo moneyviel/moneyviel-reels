@@ -541,6 +541,19 @@
      "post_id": 2732
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Big Adventure 4 (kids channel)",
+   "items": [
+    {
+     "date": "2026-12-16",
+     "kind": "big",
+     "title": "The Birthday Party Plan",
+     "url": "https://youtu.be/dCgm69-SArk",
+     "post_id": 2741
+    }
+   ]
   }
  ],
  "force_next_batch": false,
@@ -549,7 +562,7 @@
  "kidsyt_last_ep": 29,
  "kidsyt_last_long": "2026-12-05",
  "main_long_last_date": "2026-12-01",
- "big_last_date": "2026-12-12",
- "big_last_no": 3,
+ "big_last_date": "2026-12-16",
+ "big_last_no": 4,
  "main_long_autopilot": false
 }
