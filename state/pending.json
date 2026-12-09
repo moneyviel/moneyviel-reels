@@ -253,5 +253,25 @@
    "Instagram Story (evening run)"
   ],
   "next_run": "9 Dec 19:40: GATE 4 for 2678 (BA2 17:05), 2671 (kids Ep 22 18:05), 2665 (festival guide 19:30); share 2665 on X/LinkedIn/Quora + Reel/Threads from social-queue/2026-12-09-guide.mp4; kids 2671 + 2678 on X; pinned question on eoYylmnKOBo ('Which festival are you saving for next? 👇'); Story; Rosa Ep3 check. Next Big Adventure BA5 'Treasure Map of Saving' (Sat 19 Dec) becomes due on the 13 Dec runs (big_last_date 16 Dec is < 4 days ahead from 13 Dec). Note: Christmas special may replace a nearby Wed/Sat (SERIES.md)."
+ },
+ "run_2026-12-09_evening": {
+  "done": [
+   "GATE 4: 2678 (BA2, 17:05), 2671 (kids Ep 22, 18:05), 2665 (festival guide, 19:30) live, HEAD 200, Jetpack FB/IG/Threads success; no pending website comments",
+   "2665: X video + link reply, LinkedIn Page video, Quora Space post (image top, link verified, NFR confirmed), pinned question on eoYylmnKOBo, FB+IG Reel (remix off, FB story on, caption verified on IG), Threads video; social-queue mp4 deleted",
+   "Kids posts 2671 + 2678 shared on X",
+   "Comments: none new on YouTube main, X mentions, LinkedIn Page, Quora Space"
+  ],
+  "notes": [
+   "Quora NFR: clicking the menu item opens a 'Mark as not for reproduction' box; you must click OK, then the post shows the 'Not for Reproduction' label and the menu says 'Allow reproduction'.",
+   "Quora link: select the words, press ctrl+k (opens the Enter URL box), type the URL, click Add Link."
+  ],
+  "not_done": [
+   "Instagram Story with poll/link sticker (desktop web cannot add stickers; only the reel's auto FB story)",
+   "Ronnie Pinterest saga: plan + schedule on 10/11 Dec runs (due Sat 12 Dec)",
+   "Kids handover model sheets + logo options due to Mukesh by Thu 10 Dec - not started",
+   "Facebook groups shortlist (FB opens as the personal profile)",
+   "social-queue/2026-12-02-guide.mp4: FB/IG reel never posted (old)"
+  ],
+  "next_run": "10 Dec 10:40: YouTube Wed-quiz answer comment (text in checks.json yt_posts_log), X helpful replies, Quora backlog draft only if <2 waiting (15-year SIP draft from 9 Dec may still be waiting), Pinterest Rosa Ep3 live check, Ronnie saga planning. 10 Dec 19:40: share 10 Dec Money Word + kids Ep 23."
  }
 }
