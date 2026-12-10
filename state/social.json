@@ -521,5 +521,21 @@
   "quora": "skipped (kids post)",
   "jetpack": "FB/IG/Threads success",
   "date": "2026-12-09"
+ },
+ "2706": {
+  "x": "unknown: clicked Post on native video post, then X redirected to x.com/account/access security check (not completed; owner notified)",
+  "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536796039064842240/",
+  "linkedin_note": "native video post as the Page",
+  "quora": "https://moneyviel.quora.com/Does-checking-YOUR-credit-score-lower-it-No-Checking-your-own-score-is-a-soft-check-Only-hard-checks-by-lenders",
+  "quora_note": "image top via bridge, link verified, Not for Reproduction confirmed",
+  "pinned_question": "posted + pinned on 3JpQ4S1EEOM 2026-12-10 ~19:50 IST",
+  "date": "2026-12-10"
+ },
+ "2720": {
+  "x": "pending: X locked behind security check",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-10"
  }
 }
