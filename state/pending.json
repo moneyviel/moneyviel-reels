@@ -296,14 +296,17 @@
    "GATE 4: 2720 (kids Ep 23, 18:05) + 2706 (Money Word: Credit Score, 19:30) live, HEAD 200, Jetpack FB/IG/Threads success; spam 4560-4562 marked spam",
    "2706: pinned question on 3JpQ4S1EEOM, LinkedIn Page video, Quora Space post (image, link, NFR), FB+IG Reel (remix off, FB story on, caption verified on IG), Threads video",
    "Pinterest Rosa Ep4 published at 20:00 (left the scheduled queue; 10 pins left)",
-   "Comments: none new on YouTube main, LinkedIn Page, Quora, website (except spam)"
+   "Comments: none new on YouTube main, LinkedIn Page, Quora, website (except spam)",
+   "After X unlock: 2706 link reply + kids 2720 X post done; social-queue/2026-12-10-word.mp4 deleted (all platforms done)"
   ],
-  "blocked": "X: after clicking Post on the 2706 native video post, X redirected every page to x.com/account/access ('Performing security verification'). Not completed (bot check is for Mukesh). Unknown whether the 2706 video post went out. Owner notified by push.",
+  "blocked": "X security check (x.com/account/access) cleared by Mukesh the same evening; 2706 video post had gone out.",
   "todo_next_run": [
-   "After Mukesh clears the X check: look at x.com/moneyvielcom; if the 2706 video post is there add the link reply 'Full guide (free): https://moneyviel.com/learn/articles/money-word-credit-score/', else post it (social-queue/2026-12-10-word.mp4 kept for this); share kids post 2720 on X; X helpful replies",
-   "Kids handover art + logo options (waiting for Mukesh's KDP book art)",
+   "Kids handover: Mukesh will work on the Duggu, Chia, Pip and Mr. Hoot drawings with Claude on Sat 12 Dec (his decision 10 Dec); autopilot does NOT start them",
    "Facebook groups shortlist (FB opens as the personal profile)"
   ],
-  "next_run": "11 Dec 10:40: X (if unlocked), X helpful replies, Quora backlog draft only if <2 waiting, YouTube Post not due (Fri image post is due 11 Dec: 'which would you choose?'). 11 Dec 19:40: share 2708 (Weekend Challenge) + kids Ep 24."
+  "next_run": "11 Dec 10:40: X (if unlocked), X helpful replies, Quora backlog draft only if <2 waiting, YouTube Post not due (Fri image post is due 11 Dec: 'which would you choose?'). 11 Dec 19:40: share 2708 (Weekend Challenge) + kids Ep 24.",
+  "notes": [
+   "X: after the link card appears in the composer the Post button moves down; get the button by find() each time, and check the profile before any retry (a retry is rejected silently as a duplicate)."
+  ]
  }
 }

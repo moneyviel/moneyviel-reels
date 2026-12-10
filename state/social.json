@@ -523,7 +523,7 @@
   "date": "2026-12-09"
  },
  "2706": {
-  "x": "unknown: clicked Post on native video post, then X redirected to x.com/account/access security check (not completed; owner notified)",
+  "x": "https://x.com/moneyvielcom/status/2131029920176611790",
   "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536796039064842240/",
   "linkedin_note": "native video post as the Page",
   "quora": "https://moneyviel.quora.com/Does-checking-YOUR-credit-score-lower-it-No-Checking-your-own-score-is-a-soft-check-Only-hard-checks-by-lenders",
@@ -533,10 +533,12 @@
   "reel_ig": "https://www.instagram.com/moneyvielcom/reel/DgxWx2esCTb/ (caption verified)",
   "reel_fb": "posted with IG via Business Suite reels composer (remix: Don't allow, FB story on)",
   "threads_video": "https://www.threads.com/@moneyvielcom/post/DgxW1t8JePL",
-  "jetpack": "FB/IG/Threads success"
+  "jetpack": "FB/IG/Threads success",
+  "x_note": "native video post; went out before X's security check (confirmed by Mukesh's screenshot)",
+  "x_link_reply": "https://x.com/moneyvielcom/status/2131046764916744325"
  },
  "2720": {
-  "x": "pending: X locked behind security check",
+  "x": "https://x.com/moneyvielcom/status/2131047104592388329",
   "linkedin": "skipped (kids post)",
   "quora": "skipped (kids post)",
   "jetpack": "FB/IG/Threads success",
