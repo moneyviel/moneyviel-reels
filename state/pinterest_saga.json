@@ -187,8 +187,8 @@
    "episode_link": "https://moneyviel.com/learn/smart-money-habits/family-money-grandma-rosa-wish-list-talk/ (WP permalink_template + slug of post 2649; verify 200 after 5 Dec 19:30)"
   },
   {
-   "story": "Ronnie's Trip Test (draft plan, written 9 Dec 10:40 run; NOT yet reviewed, no pins made, nothing scheduled)",
-   "status": "PLAN DRAFT: next run must review the arc (GATE 1 + 2), make 7 pins, schedule Mon 14 - Sun 20 Dec 8:00 PM once the Rosa queue has room (5 pins queued until 13 Dec).",
+   "story": "Ronnie's Trip Test",
+   "status": "PINS WRITTEN 10 Dec 10:40 run; reviews + scheduling below",
    "question": "Can Ronnie say yes to his friends' trip without breaking his 'save a tenth first' habit or borrowing?",
    "stake": "His friends, his first real holiday, and the habit he started with his first paycheck (post 2663).",
    "accent": "blue #3B82F6 on MoneyViel navy #1b1340",
@@ -197,64 +197,134 @@
    "lead": "Ronnie",
    "question_type": "what-would-you-do",
    "numbers_checked_in_code": {
-    "pay": "₹20,000 (continuity: post 2663 split = save 2,000 / needs 12,000 / family 3,000 / fun 3,000)",
-    "trip_share": "₹12,000 = 60% of a month's pay = 4 months of fun money",
-    "late_price": "12,000 x 1.25 = 15,000 if booked after Friday",
-    "cheaper_plan": "2 nights, shared room = 6,000 = 2 months of fun money (2 paydays fall inside the 6 weeks)"
+    "split": "2,000 + 12,000 + 3,000 + 3,000 = 20,000",
+    "trip_pct": "12,000 / 20,000 = 60%; = 4 x 3,000 fun",
+    "fun_by_trip": "(3,000 - 2,500 party) + 3,000 + 3,000 = 6,500 (2 more monthly paydays before a trip in 2 months)",
+    "gap": "12,000 - 6,500 = 5,500",
+    "savings": "3 x 2,000 = 6,000",
+    "card": "3% of 5,500 = 165; 1.03^12 - 1 = 42.6% a year",
+    "late": "12,000 x 1.25 = 15,000; gap 8,500",
+    "cheap": "6,500 - 6,000 = 500 spare",
+    "phone": "20,000 x 0.7 = 14,000"
    },
-   "episodes": [
+   "accent_hex": "#3B82F6",
+   "motif_emoji": "🧾",
+   "series_name": "Ronnie's Trip Test",
+   "slug": "ronnie-trip",
+   "link_episodes": "post 2663 'Story: Ronnie's First Paycheck Plan' (REST link, HEAD 200)",
+   "pins": [
     {
-     "ep": 1,
+     "id": "Ep1",
      "date": "2026-12-14",
-     "hook": "Payday #2. The group chat: 'Trip in 6 weeks, ₹12,000 each!'",
-     "question": "Your friends plan a trip that costs 60% of your monthly pay. Say yes and plan for it, or sit this one out?",
-     "cliff": "Then a second message: 'Join our tip group. Double your money in 30 days.'"
+     "badge": "Ep 1/7",
+     "title": "First payday. First invite.",
+     "previously": "",
+     "scene": "Ronnie's phone buzzes twice: 'Salary credited: ₹20,000.' Then the friends' group chat: 'Trip in 2 months! ₹12,000 each 🏖️'",
+     "text": "He has just split his pay the way he promised: a tenth (₹2,000) saved first, ₹12,000 for needs, ₹3,000 for family, ₹3,000 for fun. The trip costs 60% of his month's pay, or 4 months of fun money. Mr. Hoot: 'Ah, the group chat. Where budgets go to be tested.'",
+     "question": "A trip that costs 60% of a month's pay: say yes and find a way, or sit this one out and keep the new plan clean?",
+     "cliffhanger": "Then he remembers Saturday's party: ₹2,500 of his ₹3,000 fun money is already promised. Only ₹500 will be left.",
+     "pin_title": "First Salary and a Friends' Trip: Can You Afford It? Ep 1 | Mr. Hoot's Money Stories",
+     "desc": "Episode 1: Ronnie's first ₹20,000 pay lands, and his friends plan a ₹12,000 trip, 60% of his pay. Say yes, or sit it out? A 7-part money story. Amounts in ₹. The same maths works in any currency. Characters are fictional; education only.",
+     "scheduled": null
     },
     {
-     "ep": 2,
+     "id": "Ep2",
      "date": "2026-12-15",
-     "hook": "The tip group shows screenshots of 'profits' and asks for a ₹5,000 starter fee.",
-     "question": "A friend says the group made him money. Is a screenshot proof, or would you check if the tipster is SEBI-registered first?",
-     "cliff": "Ronnie leaves the group. But the trip still costs ₹12,000.",
-     "note": "education only: guaranteed doubling = red flag; no real names/apps"
+     "badge": "Ep 2/7",
+     "title": "₹6,500 vs ₹12,000",
+     "previously": "Previously: Ronnie's friends planned a ₹12,000 trip, 60% of his first pay.",
+     "scene": "Ronnie at the kitchen table with a pencil, Mr. Hoot reading over his shoulder.",
+     "text": "Two more paydays before the trip. Fun money by then: ₹500 + ₹3,000 + ₹3,000 = ₹6,500. He is ₹5,500 short. His saved tenth will be ₹6,000 by then. Mr. Hoot: 'The numbers are polite. They never shout. They just win.'",
+     "question": "Cover the ₹5,500 gap from the savings you just started, or keep savings untouchable and find another way?",
+     "cliffhanger": "His brother Victor slides his credit card across the table: 'Use mine. Pay me back later.'",
+     "pin_title": "Use Savings for a Trip or Keep Them Untouched? Ep 2 | Mr. Hoot's Money Stories",
+     "desc": "Episode 2: Ronnie's fun money will reach ₹6,500 by the trip; the trip costs ₹12,000. Dip into new savings, or find another way? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": null
     },
     {
-     "ep": 3,
+     "id": "Ep3",
      "date": "2026-12-16",
-     "hook": "₹12,000 is 4 months of his fun money. He has 6 weeks.",
-     "question": "Skip your saving for two months, or tell your friends the plan is too expensive for you?",
-     "cliff": "Victor slides his credit card across the table: 'Pay me back later.'"
+     "badge": "Ep 3/7",
+     "title": "The card on the table",
+     "previously": "Previously: Ronnie kept his new savings untouched, but he is ₹5,500 short, and Victor offered his credit card.",
+     "scene": "Victor's card in the middle of the table. His wife Mira raises one eyebrow.",
+     "text": "Mira: 'The card we JUST cleared?' If the bill is not paid in full, a card can cost about 3% a month, over 40% a year. On ₹5,500 that is about ₹165 in the first month alone. And a favour between brothers is not free either.",
+     "question": "Use your brother's card and repay him over the coming months (interest if the bill isn't cleared, and a favour owed), or make it a rule: never borrow for fun?",
+     "cliffhanger": "Then the group chat again: 'Prices go up after Friday!'",
+     "pin_title": "Borrow From Family for a Holiday? Ep 3 | Mr. Hoot's Money Stories",
+     "desc": "Episode 3: Victor offers his credit card. At about 3% a month, ₹5,500 costs about ₹165 in the first month alone if the bill is not paid in full. Borrow, or never borrow for fun? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": null
     },
     {
-     "ep": 4,
+     "id": "Ep4",
      "date": "2026-12-17",
-     "hook": "Twist: book after Friday and the price jumps 25% to ₹15,000.",
-     "question": "Book now on your brother's card and repay over 3 months, or risk the higher price?",
-     "cliff": "Ronnie types a message to the group... and deletes it twice."
+     "badge": "Ep 4/7",
+     "title": "The Friday deadline",
+     "previously": "Previously: Ronnie did not take Victor's card. Not yet.",
+     "scene": "A countdown in the group chat: 'Book by Friday or pay 25% more.'",
+     "text": "After Friday the trip jumps 25%, from ₹12,000 to ₹15,000. Now Ronnie would be ₹8,500 short. Waiting costs money. Booking now costs a loan. Mr. Hoot checks the calendar twice, then his feathers.",
+     "question": "Book now with borrowed money to lock the lower price, or let the deadline pass and accept you may not go?",
+     "cliffhanger": "Ronnie types a message to the group... and deletes it twice.",
+     "pin_title": "Book Now on Credit or Miss the Deal? Ep 4 | Mr. Hoot's Money Stories",
+     "desc": "Episode 4: the trip jumps 25% after Friday, from ₹12,000 to ₹15,000. Lock the price with borrowed money, or let it go? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": null
     },
     {
-     "ep": 5,
+     "id": "Ep5",
      "date": "2026-12-18",
-     "hook": "Ronnie suggests a cheaper plan: 2 nights, shared room, ₹6,000 each.",
-     "question": "Would you suggest a cheaper plan to friends, even if it feels awkward?",
-     "cliff": "Three friends say yes. One says 'Cheapskate.'"
+     "badge": "Ep 5/7",
+     "title": "The awkward message",
+     "previously": "Previously: Ronnie would not borrow to beat Friday's 25% price jump.",
+     "scene": "Ronnie finally hits send: 'What if we do 2 nights and share rooms? ₹6,000 each.'",
+     "text": "₹6,000 fits his ₹6,500 of fun money with ₹500 to spare. No borrowing. Savings untouched. It just means saying out loud that the big plan is too much for him.",
+     "question": "Would you suggest a cheaper plan to your friends, even if some may go on the bigger trip without you?",
+     "cliffhanger": "Three friends reply 'Yes!' One replies: 'Cheapskate 🙄'",
+     "pin_title": "Suggest a Cheaper Trip to Friends? Ep 5 | Mr. Hoot's Money Stories",
+     "desc": "Episode 5: Ronnie suggests a ₹6,000 version of the trip that fits his ₹6,500 fun money. Would you say it out loud? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": null
     },
     {
-     "ep": 6,
+     "id": "Ep6",
      "date": "2026-12-19",
-     "hook": "Week 4: his phone works fine, but a 30%-off sale ends tonight.",
-     "question": "Buy now while it's 30% off, or wait 30 days and decide then?",
-     "cliff": "Payday #3 lands. Will the plan hold?"
+     "badge": "Ep 6/7",
+     "title": "Tonight only: 30% off",
+     "previously": "Previously: three friends said yes to the cheaper trip. One called Ronnie a cheapskate.",
+     "scene": "An ad on Ronnie's phone: the new ₹20,000 phone, 30% off, 'pay later', sale ends at midnight.",
+     "text": "Another phone sale. He skipped a phone sale once before. ₹14,000 instead of ₹20,000. His phone works fine. 'Pay later' would spread it over the next months, the same months his fun money is meant for the trip. Mr. Hoot: 'Midnight is very busy this time of year.'",
+     "question": "Buy the upgrade at 30% off on pay-later, or wait 30 days and decide after the trip is paid?",
+     "cliffhanger": "Payday lands again. Will the plan hold?",
+     "pin_title": "30% Off Phone Sale: Buy Now or Wait? Ep 6 | Mr. Hoot's Money Stories",
+     "desc": "Episode 6: a ₹20,000 phone at 30% off (₹14,000) on pay-later, the night before payday. Buy now, or wait 30 days? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": null
     },
     {
-     "ep": 7,
+     "id": "Ep7",
      "date": "2026-12-20",
-     "hook": "Finale: the trip, paid from 2 months of fun money. His saved tenth untouched, no borrowing.",
-     "question": "What would YOU have done differently?",
-     "cliff": "Tease next Monday's saga + link to the full story on moneyviel.com (Sunday post of the 17-23 Dec batch should be this story)"
+     "badge": "Ep 7/7 Finale",
+     "title": "The trip that fit",
+     "previously": "Previously: a midnight phone sale tested Ronnie's plan.",
+     "scene": "Five friends on a beach at sunset; Ronnie's old phone takes the photo. Back home, Mr. Hoot pins it to the fridge.",
+     "text": "He skipped the phone sale. The trip was paid from fun money (₹6,000 of ₹6,500), his saved tenth is now ₹6,000, and he borrowed nothing. The friend who said 'cheapskate' came too. Mr. Hoot's 3 lessons: price a plan in months of fun money; don't borrow for fun; suggest the cheaper plan, because good friends adjust.",
+     "question": "When friends' plans cost more than your fun money, do you change the plan, or change your budget?",
+     "cliffhanger": "Next Monday: Nia earns her first money. What will she do with it?",
+     "pin_title": "How to Afford a Trip With Friends on a First Salary: Finale | Mr. Hoot's Money Stories",
+     "desc": "Finale: how Ronnie paid for a trip with friends from his fun money, kept saving a tenth and borrowed nothing. Read Ronnie's first paycheck story on MoneyViel. Amounts in ₹. The same maths works in any currency. Education only, not financial advice.",
+     "scheduled": null
+    }
+   ],
+   "review_log": [
+    {
+     "reviewer": 1,
+     "date": "2026-12-10",
+     "verdict": "FIX (9 continuity/logic fixes) - all applied; all numbers recomputed correct"
+    },
+    {
+     "reviewer": 2,
+     "date": "2026-12-10",
+     "verdict": "FIX (4 clarity fixes + 1 optional) - all applied; arithmetic recomputed correct; rendering OK. Both reviews passed after fixes."
     }
    ]
   }
  ],
- "next": "Ronnie's first paycheck (post 2663) saga Mon 14 - Sun 20 Dec, schedule by Sat 12 Dec (accent: blue, motif: payslip)"
+ "next": "Ronnie's Trip Test Mon 14 - Sun 20 Dec 8 PM (finale teases Nia's first earnings saga for 21-27 Dec)"
 }

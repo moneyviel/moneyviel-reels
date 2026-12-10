@@ -107,7 +107,7 @@
   "question": "Which is the best SIP mutual fund for the long term i.e. 15 years?",
   "link": "https://www.quora.com/Which-is-the-best-SIP-mutual-fund-for-the-long-term-i-e-15-years",
   "draft_file": "state/quora/2026-12-09-best-sip-15-years.md",
-  "status": "Draft saved on Quora (top of quora.com/drafts, pasted over the old empty draft), waiting for Mukesh to tap Post",
+  "status": "Posted by Mukesh (gone from quora.com/drafts and question page shows our answer, checked 10 Dec 2026)",
   "reviewer1": "PASS + 2 optional fixes (index tracking difference, 'illustrative' example) -> applied",
   "reviewer2": "PASS + fixes (before-tax note, wording, aggressive hybrid = mostly equity) -> applied",
   "sources": [
@@ -116,6 +116,22 @@
    "SEBI riskometer",
    "AMFI Fund Performance page",
    "All figures computed in code (assumed rates labelled)"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "question": "I am 29. How much SIP should I do every month to have a sum of 5 crores at 50?",
+  "link": "https://www.quora.com/I-am-29-How-much-SIP-should-I-do-every-month-to-have-a-sum-of-5-crores-at-50",
+  "draft_file": "state/quora/2026-12-10-sip-5-crore-at-50.md",
+  "status": "Draft saved on Quora (top of quora.com/drafts), waiting for Mukesh to tap Post",
+  "reviewer1": "PASS (all numbers recomputed) + nit ₹58,000->₹58,200 applied",
+  "reviewer2": "PASS + 2 optional fixes (cost drag ~₹60 lakh; steadier options earn less) applied",
+  "sources": [
+   "SEBI mutual fund categorisation (sebi.gov.in, 2026 update)",
+   "SEBI TRI benchmarking (2018)",
+   "SEBI riskometer",
+   "AMFI Fund Performance page",
+   "All figures computed in code (assumed 8/10/12% returns, 6% inflation, labelled)"
   ]
  }
 ]
