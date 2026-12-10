@@ -188,7 +188,7 @@
   },
   {
    "story": "Ronnie's Trip Test",
-   "status": "PINS WRITTEN 10 Dec 10:40 run; reviews + scheduling below",
+   "status": "SCHEDULED 10 Dec ~11:15 IST: Ep1-7 on 14-20 Dec 8:00 PM IST, board Mr. Hoot's Money Stories, all linking to post 2663 (HEAD 200); verified on /moneyviel/scheduled-pins/ (11 pins incl. Rosa Ep4-7, right order/dates). Later runs: confirm each day's pin went live.",
    "question": "Can Ronnie say yes to his friends' trip without breaking his 'save a tenth first' habit or borrowing?",
    "stake": "His friends, his first real holiday, and the habit he started with his first paycheck (post 2663).",
    "accent": "blue #3B82F6 on MoneyViel navy #1b1340",
@@ -225,7 +225,7 @@
      "cliffhanger": "Then he remembers Saturday's party: ₹2,500 of his ₹3,000 fun money is already promised. Only ₹500 will be left.",
      "pin_title": "First Salary and a Friends' Trip: Can You Afford It? Ep 1 | Mr. Hoot's Money Stories",
      "desc": "Episode 1: Ronnie's first ₹20,000 pay lands, and his friends plan a ₹12,000 trip, 60% of his pay. Say yes, or sit it out? A 7-part money story. Amounts in ₹. The same maths works in any currency. Characters are fictional; education only.",
-     "scheduled": null
+     "scheduled": "2026-12-14 20:00 IST"
     },
     {
      "id": "Ep2",
@@ -239,7 +239,7 @@
      "cliffhanger": "His brother Victor slides his credit card across the table: 'Use mine. Pay me back later.'",
      "pin_title": "Use Savings for a Trip or Keep Them Untouched? Ep 2 | Mr. Hoot's Money Stories",
      "desc": "Episode 2: Ronnie's fun money will reach ₹6,500 by the trip; the trip costs ₹12,000. Dip into new savings, or find another way? Amounts in ₹. The same maths works in any currency. Education only.",
-     "scheduled": null
+     "scheduled": "2026-12-15 20:00 IST"
     },
     {
      "id": "Ep3",
@@ -253,7 +253,7 @@
      "cliffhanger": "Then the group chat again: 'Prices go up after Friday!'",
      "pin_title": "Borrow From Family for a Holiday? Ep 3 | Mr. Hoot's Money Stories",
      "desc": "Episode 3: Victor offers his credit card. At about 3% a month, ₹5,500 costs about ₹165 in the first month alone if the bill is not paid in full. Borrow, or never borrow for fun? Amounts in ₹. The same maths works in any currency. Education only.",
-     "scheduled": null
+     "scheduled": "2026-12-16 20:00 IST"
     },
     {
      "id": "Ep4",
@@ -267,7 +267,7 @@
      "cliffhanger": "Ronnie types a message to the group... and deletes it twice.",
      "pin_title": "Book Now on Credit or Miss the Deal? Ep 4 | Mr. Hoot's Money Stories",
      "desc": "Episode 4: the trip jumps 25% after Friday, from ₹12,000 to ₹15,000. Lock the price with borrowed money, or let it go? Amounts in ₹. The same maths works in any currency. Education only.",
-     "scheduled": null
+     "scheduled": "2026-12-17 20:00 IST"
     },
     {
      "id": "Ep5",
@@ -281,7 +281,7 @@
      "cliffhanger": "Three friends reply 'Yes!' One replies: 'Cheapskate 🙄'",
      "pin_title": "Suggest a Cheaper Trip to Friends? Ep 5 | Mr. Hoot's Money Stories",
      "desc": "Episode 5: Ronnie suggests a ₹6,000 version of the trip that fits his ₹6,500 fun money. Would you say it out loud? Amounts in ₹. The same maths works in any currency. Education only.",
-     "scheduled": null
+     "scheduled": "2026-12-18 20:00 IST"
     },
     {
      "id": "Ep6",
@@ -295,7 +295,7 @@
      "cliffhanger": "Payday lands again. Will the plan hold?",
      "pin_title": "30% Off Phone Sale: Buy Now or Wait? Ep 6 | Mr. Hoot's Money Stories",
      "desc": "Episode 6: a ₹20,000 phone at 30% off (₹14,000) on pay-later, the night before payday. Buy now, or wait 30 days? Amounts in ₹. The same maths works in any currency. Education only.",
-     "scheduled": null
+     "scheduled": "2026-12-19 20:00 IST"
     },
     {
      "id": "Ep7",
@@ -309,7 +309,7 @@
      "cliffhanger": "Next Monday: Nia earns her first money. What will she do with it?",
      "pin_title": "How to Afford a Trip With Friends on a First Salary: Finale | Mr. Hoot's Money Stories",
      "desc": "Finale: how Ronnie paid for a trip with friends from his fun money, kept saving a tenth and borrowed nothing. Read Ronnie's first paycheck story on MoneyViel. Amounts in ₹. The same maths works in any currency. Education only, not financial advice.",
-     "scheduled": null
+     "scheduled": "2026-12-20 20:00 IST"
     }
    ],
    "review_log": [
@@ -323,8 +323,9 @@
      "date": "2026-12-10",
      "verdict": "FIX (4 clarity fixes + 1 optional) - all applied; arithmetic recomputed correct; rendering OK. Both reviews passed after fixes."
     }
-   ]
+   ],
+   "episode_link": "https://moneyviel.com/learn/smart-money-habits/story-ronnie-first-paycheck-plan/"
   }
  ],
- "next": "Ronnie's Trip Test Mon 14 - Sun 20 Dec 8 PM (finale teases Nia's first earnings saga for 21-27 Dec)"
+ "next": "After Ronnie's Trip Test: Nia's first earnings saga (teased in the 20 Dec finale) for Mon 21 - Sun 27 Dec; plan + schedule by Sat 19 Dec."
 }

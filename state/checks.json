@@ -9,7 +9,7 @@
  "copies_checked": "2026-12-04",
  "copies_checked_note": "2026-12-04: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video, newest titles) + YouTube search \"Piggu Sikka\": only our own uploads; no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-09T20:00+05:30",
+ "replies_last": "2026-12-10T10:55+05:30",
  "replies_log": [
   {
    "date": "2026-11-26",
@@ -227,6 +227,21 @@
     "https://x.com/BaluGorade/status/2130297570379595922",
     "https://x.com/TheMattViera/status/2130285023441960987"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "count": 3,
+   "reviewer": "reviewer 1: 3 PASS (optional wording tweak on #3 applied)",
+   "links": [
+    "https://x.com/moneyvielcom/status/2130894668963721672",
+    "https://x.com/moneyvielcom/status/2130894771879289045",
+    "https://x.com/moneyvielcom/status/2130894845795578121"
+   ],
+   "replied_to": [
+    "https://x.com/ThetaVegaCap/status/2130710486547411088",
+    "https://x.com/vicky_ovez/status/2130877666844606792",
+    "https://x.com/FI_InvestIndia/status/2130867114122842275"
+   ]
   }
  ],
  "yt_posts_log": [
@@ -247,11 +262,11 @@
    "type": "Wed quiz (text poll; answer 'Both of these' to post as a comment on 10 Dec)",
    "url": "https://www.youtube.com/post/UgkxUOrvDyADhRGhvtSj6yNBCRHNK7NGa3pd",
    "tied_to": "Festival saving Short eoYylmnKOBo (9 Dec 19:30)",
-   "answer_comment_todo": "10 Dec: comment 'Answer: Both of these. A no-cost EMI can still carry a processing fee (plus GST), and you may lose the discount you would get for paying in full. Check the total you will pay before you choose. Education only, not financial advice.'",
    "sources": [
     "businesstoday.in no-cost EMI hidden charges (2025)",
     "crifhighmark.com no-cost EMI explainer"
-   ]
+   ],
+   "answer_comment_done": "2026-12-10 ~10:50 IST, posted as @moneyvielcom"
   }
  ]
 }
