@@ -325,5 +325,26 @@
    "Instagram Story (evening run)"
   ],
   "next_run": "11 Dec 19:40: GATE 4 for 2722 (kids Ep 24, 18:05) + 2708 (Weekend Challenge, 19:30); share 2708 on X (video + link reply)/LinkedIn/Quora + Reel/Threads from social-queue; kids 2722 on X; pinned question on VV0skMhmQpk; Story; Pinterest Rosa Ep5 (20:00) check."
+ },
+ "run_2026-12-11_evening": {
+  "done": [
+   "Step 0: queues healthy (main/kids/kids-channel/BA to 16 Dec); no batch",
+   "GATE 4: 2722 (kids Ep 24, 18:05) + 2708 (Weekend Challenge, 19:30) live, HEAD 200, Jetpack FB/IG/Threads success; spam 4564, 4565 marked spam",
+   "2708: LinkedIn Page video, Quora Space post (image top, link verified, NFR confirmed), FB+IG Reel (remix off, FB story on, caption verified on IG), Threads video, pinned question on VV0skMhmQpk; social-queue/2026-12-11-challenge.mp4 deleted",
+   "Comments: none unresponded on YouTube main; Quora 0 unread notifications"
+  ],
+  "skipped": [
+   "X: everything skipped (X paused by founder 11 Dec) - 2708 video/link reply and kids 2722 post not shared on X"
+  ],
+  "not_done": [
+   "Pinterest Rosa Ep5 still in the scheduled list at 20:03 (scheduled 20:00): 12 Dec 10:40 run must confirm it went live, else repost",
+   "Instagram Story stickers (desktop web cannot add stickers; reel's FB story only)",
+   "Facebook groups shortlist (FB opens as the personal profile)"
+  ],
+  "notes": [
+   "Quora image bridge: if the caret is not set with a real key press, the image lands at the END and can swallow the linked words. Fix: set the JS range at the start, press Home with the computer tool, then dispatch the file input; add the link AFTER the image.",
+   "One screenshot was taken by mistake in the Quora editor (founder rule: none). Read pages as text only."
+  ],
+  "next_run": "12 Dec 10:40: Pinterest Rosa Ep5 live check; Quora backlog draft only if <2 waiting (11 Dec property draft may still be waiting); X stays paused. 12 Dec 19:40: GATE 4 for kids Ep 25 (2724, 18:05) + Family Money 2710 (19:30); share 2710 on LinkedIn/Quora + Reel/Threads; pinned question on xc5t47S-ggY. BA5 due on 13 Dec runs."
  }
 }
