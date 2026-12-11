@@ -308,5 +308,22 @@
   "notes": [
    "X: after the link card appears in the composer the Post button moves down; get the button by find() each time, and check the profile before any retry (a retry is rejected silently as a duplicate)."
   ]
+ },
+ "run_2026-12-11_1040": {
+  "done": [
+   "Step 0: queues healthy (main/kids/kids-channel to 16 Dec; BA5 due on the 13 Dec runs)",
+   "Website: 1 spam comment (4563) marked spam; today's 2722 (kids Ep 24, 18:05) and 2708 (Weekend Challenge, 19:30) scheduled",
+   "YouTube Fri image post (Rs 30,000 bonus choice): https://www.youtube.com/post/UgkxrM-KcblHr9_uYfX4KY3CLa_4p1EI2rrQ",
+   "3 X helpful replies (reviewer 1)",
+   "Quora: 10 Dec 5-crore draft POSTED by Mukesh; new backlog draft saved: 45-year-old, Rs 5 Cr property sale, retire at 55 (double review)",
+   "Weekly copy check: no copies found",
+   "Comments: none new on YouTube main, X mentions, LinkedIn Page, Quora Space"
+  ],
+  "not_done": [
+   "Facebook groups shortlist (FB opens as the personal profile)",
+   "mv_tldr backfill: remaining 9 old posts need review/rewrite (flagged earlier)",
+   "Instagram Story (evening run)"
+  ],
+  "next_run": "11 Dec 19:40: GATE 4 for 2722 (kids Ep 24, 18:05) + 2708 (Weekend Challenge, 19:30); share 2708 on X (video + link reply)/LinkedIn/Quora + Reel/Threads from social-queue; kids 2722 on X; pinned question on VV0skMhmQpk; Story; Pinterest Rosa Ep5 (20:00) check."
  }
 }

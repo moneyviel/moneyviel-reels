@@ -6,10 +6,10 @@
  "comments_swept": "2026-12-06",
  "comments_swept_count": 0,
  "kids_ads_checked": "2026-12-07",
- "copies_checked": "2026-12-04",
- "copies_checked_note": "2026-12-04: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video, newest titles) + YouTube search \"Piggu Sikka\": only our own uploads; no copies found.",
+ "copies_checked": "2026-12-11",
+ "copies_checked_note": "2026-12-11: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video) + YouTube search \"Piggu Sikka\" and \"MoneyViel\": only our own MoneyViel Kids uploads or unrelated videos; no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-10T20:05+05:30",
+ "replies_last": "2026-12-11T11:40+05:30",
  "replies_log": [
   {
    "date": "2026-11-26",
@@ -80,6 +80,11 @@
    "date": "2026-12-09",
    "count": 0,
    "note": "19:40 run: no unresponded YouTube main comments, no X mentions, no LinkedIn Page activity, no pending website comments; Quora Space comments already answered."
+  },
+  {
+   "date": "2026-12-11",
+   "count": 0,
+   "note": "10:40 run: no unresponded main YouTube comments, no X mentions, no LinkedIn Page comments, Quora Space nothing new, website: 1 pending = spam."
   }
  ],
  "numbers_week": "2026-12-07",
@@ -147,7 +152,7 @@
   }
  ],
  "quora_nfr_last": "2026-12-05 ~07:40 IST: Space post (bank statement check) marked Not for Reproduction.",
- "comments_hold_checked": "2026-12-09: 2 spam (4557-4558) marked spam",
+ "comments_hold_checked": "2026-12-11: 1 spam (4563) marked spam",
  "x_replies_log": [
   {
    "date": "2026-12-04",
@@ -242,6 +247,21 @@
     "https://x.com/vicky_ovez/status/2130877666844606792",
     "https://x.com/FI_InvestIndia/status/2130867114122842275"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "count": 3,
+   "reviewer": "reviewer 1: 2 PASS, 1 FIX (disclaimer, 'vacations', softer wording) applied",
+   "links": [
+    "https://x.com/moneyvielcom/status/2131256429571129395",
+    "https://x.com/moneyvielcom/status/2131256568532664649",
+    "https://x.com/moneyvielcom/status/2131256665479766187"
+   ],
+   "replied_to": [
+    "https://x.com/funnotbroke/status/2131026465902780511",
+    "https://x.com/MORADUNNI/status/2130943100638077229",
+    "https://x.com/indexnforgetit/status/2131179518396088614"
+   ]
   }
  ],
  "yt_posts_log": [
@@ -267,6 +287,13 @@
     "crifhighmark.com no-cost EMI explainer"
    ],
    "answer_comment_done": "2026-12-10 ~10:50 IST, posted as @moneyvielcom"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "Fri which-would-you-choose (image): Rs 30,000 bonus, all to big-bills pot vs split",
+   "url": "https://www.youtube.com/post/UgkxrM-KcblHr9_uYfX4KY3CLa_4p1EI2rrQ",
+   "tied_to": "Weekend Challenge Short VV0skMhmQpk (11 Dec 19:30)",
+   "review": "reviewer 1 FIX applied (teaser line, after tax); first idea dropped because it repeated the 4 Dec post"
   }
  ]
 }
