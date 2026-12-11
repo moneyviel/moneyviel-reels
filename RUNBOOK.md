@@ -1,3 +1,5 @@
+> **X PAUSED (founder, 11 Dec 2026):** X labelled @moneyvielcom for possible spam / inauthentic behaviour. Until the founder says X is clear, the autopilot does NOTHING on x.com: no posts, no link replies, no helpful replies, no comment replies, no profile edits, not even opening x.com. Record "skipped: X paused" in state/social.json. When resumed: max 1 hand-written-style post a day, no self-reply link pattern, no keyword-search replies to other accounts (X automation rules), varied wording and hashtags.
+
 # MoneyViel weekly content runbook (for the scheduled task)
 
 **Golden rule: when in doubt, don't publish. Hold the item, explain why in `state/held.json`, and tell the owner. Nothing goes live without passing GATES 1–3.**
