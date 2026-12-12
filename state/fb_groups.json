@@ -1,0 +1,63 @@
+{
+ "note": "Shortlist started 12 Dec 2026 after Mukesh said to use facebook.com/moneyvielcom (opens as the MoneyViel Page; 'Comment as moneyviel.com'). Max 1 draft a day, max 2 our-posts a week per group. Mukesh posts.",
+ "groups": [
+  {
+   "name": "Financial Literacy",
+   "link": "https://www.facebook.com/groups/1442616055970859/",
+   "size": "14.9K",
+   "activity": "~17 posts/day",
+   "rules": "Respectful; on-topic, accurate, high-quality; no spam/excessive self-promotion/irrelevant links; cite sources",
+   "links_allowed": "yes, sparingly with value",
+   "joined": "2026-12-12 as MoneyViel Page",
+   "priority": 1
+  },
+  {
+   "name": "Personal Finance Tips",
+   "link": "https://www.facebook.com/groups/yourpersonalfinance/",
+   "size": "23.9K",
+   "activity": "~250 posts/day (busy, US-based admin)",
+   "rules": "Be kind; privacy; no promotions/spam/irrelevant links; no hate",
+   "links_allowed": "no - helpful answers only",
+   "joined": "no",
+   "priority": 2
+  },
+  {
+   "name": "Financial Planning and Retirement",
+   "link": "https://www.facebook.com/groups/219768938433622/",
+   "size": "21K",
+   "activity": "~76 posts/day",
+   "rules": "Default FB rules (kind, no hate, privacy)",
+   "links_allowed": "unclear - answers only",
+   "joined": "no",
+   "priority": 3
+  },
+  {
+   "name": "Saving Money & Budgeting Tips",
+   "link": "https://www.facebook.com/groups/budgetmoneyandsave/",
+   "size": "18.4K",
+   "activity": "~18 posts/month",
+   "rules": "none listed",
+   "links_allowed": "unclear - answers only",
+   "joined": "no",
+   "priority": 4
+  }
+ ],
+ "rejected": {
+  "wealth18 (Personal Finance India)": "inactive",
+  "1395493840478914 Invest India awareness": "inactive, adviser promo",
+  "338134775202469 Mutual Fund Awareness": "adviser promo, no rules",
+  "294820341546231 Count Your Savings": "coupon group",
+  "241107117360957 Financial Literacy Group": "158 posts/day, no rules (spam risk)",
+  "loan groups": "loan promotion"
+ },
+ "drafts": [
+  {
+   "date": "2026-12-12",
+   "group": "Financial Literacy",
+   "file": "state/fbgroups/2026-12-12-financial-literacy-big-bills.md",
+   "type": "our post (Weekend Challenge 2708)",
+   "reviews": "double review, 1 accuracy fix applied",
+   "status": "waiting for Mukesh to post"
+  }
+ ]
+}
