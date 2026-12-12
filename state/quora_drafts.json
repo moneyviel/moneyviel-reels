@@ -149,5 +149,21 @@
    "SEBI intermediary search (sebi.gov.in)",
    "All figures computed in code (assumed 6% inflation, 7/8/10% returns, labelled)"
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "question": "Which mutual fund is the best to buy as a SIP for 5-10 years?",
+  "link": "https://www.quora.com/Which-mutual-fund-is-the-best-to-buy-as-a-SIP-for-5-10-years",
+  "draft_file": "state/quora/2026-12-12-best-sip-5-10-years.md",
+  "status": "Draft saved on Quora (top of quora.com/drafts), waiting for Mukesh to tap Post",
+  "reviewer1": "PASS (2 optional wording tweaks applied)",
+  "reviewer2": "PASS (1 grammar nit applied)",
+  "sources": [
+   "SEBI circular Categorization and Rationalization of MF Schemes, 26 Feb 2026 (sebi.gov.in)",
+   "Upstox: hybrid categories 2026 (conservative 10-25%, balanced 40-60%, aggressive 65-80% equity)",
+   "Business Today 26 Feb 2026: Life Cycle Funds (5-30 yrs, multiples of 5, exit load 3/2/1%)",
+   "SEBI riskometer",
+   "All figures computed in code (assumed 7/9/10/12%, labelled)"
+  ]
  }
 ]
