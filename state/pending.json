@@ -383,5 +383,17 @@
    "Business Suite opened on the Knowtopia Page by default tonight; switched via the page combobox -> Moneyviel portfolio -> moneyviel.com + moneyvielcom. Direct composer URL for MoneyViel: business.facebook.com/latest/reels_composer?asset_id=285215608016984&business_id=7521190287961290 (check 'Post to moneyviel.com and moneyvielcom' before uploading)."
   ],
   "next_run": "13 Dec 10:40: BA5 due (big_last_date 16 Dec < 4 days); Quora draft only if <2 waiting; Pinterest Rosa Ep7 finale check (20:00); X stays paused. 13 Dec 19:40: GATE 4 for kids Ep 26 (2726) + Quiz 2712; share 2712 on LinkedIn/Quora + Reel/Threads; pinned question on HSCBnWHJMiU."
+ },
+ "run_2026-12-13_1040": {
+  "chrome": "NOT reachable (extension not connected; MoneyViel Chrome deviceId not in the connected list). Retried once after 20 s. All browser steps skipped this run.",
+  "done": [
+   "Step 0: main/kids/kids-channel queues to 16 Dec (healthy today; main + kids-channel batches due on the 14 Dec runs)",
+   "BA5 'Treasure Map of Saving' (Sat 19 Dec 17:00): spec tools/kids/big/ba005.js + new 'park' world in big.html; GATE 1 double PASS (reviewer fixes: picnic uses Piggu's own coins, candy tower 25 so one right shop answer, wording)"
+  ],
+  "todo": [
+   "BA5: 4K60 render + smooth_check PASS, thumbnails (thumbs_ba.js), captions (big_srt.js), split >100 MB, upload to MoneyViel Kids (made for kids, 17:00 Sat 19 Dec, playlist Big Adventures), website post 17:05 (cat 67, comments closed); then big_last_date=2026-12-19, big_last_no=5",
+   "All browser work of 13 Dec 10:40: Quora draft (<2 waiting check), FB group draft, Story, comments, Pinterest Rosa Ep7 (20:00) check",
+   "13 Dec 19:40: GATE 4 for 2726 (kids Ep 26) + Quiz 2712; share 2712 on LinkedIn/Quora + Reel/Threads; pinned question on HSCBnWHJMiU. X stays paused."
+  ]
  }
 }
