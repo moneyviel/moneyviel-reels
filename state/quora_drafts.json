@@ -165,5 +165,19 @@
    "SEBI riskometer",
    "All figures computed in code (assumed 7/9/10/12%, labelled)"
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "question": "Which mutual fund is good for 15 years of 10,000 PM?",
+  "link": "https://www.quora.com/drafts (backlog item 8)",
+  "draft_file": "state/quora/2026-12-13-10000-pm-15-years.md",
+  "status": "draft saved 13 Dec ~12:30 IST, waiting for Mukesh to tap Post",
+  "reviewer1": "FIX -> applied (dropped unverified 'Feb 2026' date, risk wording 'sometimes more', pause-figure caveat, checklist)",
+  "reviewer2": "PASS (expense-ratio nit applied)",
+  "sources": [
+   "SEBI circular Categorization and Rationalization of MF Schemes, Feb 2026 (sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html)",
+   "AMFI fund performance (amfiindia.com)",
+   "All figures computed in code (assumed 8/9/10/12%, labelled)"
+  ]
  }
 ]

@@ -385,15 +385,23 @@
   "next_run": "13 Dec 10:40: BA5 due (big_last_date 16 Dec < 4 days); Quora draft only if <2 waiting; Pinterest Rosa Ep7 finale check (20:00); X stays paused. 13 Dec 19:40: GATE 4 for kids Ep 26 (2726) + Quiz 2712; share 2712 on LinkedIn/Quora + Reel/Threads; pinned question on HSCBnWHJMiU."
  },
  "run_2026-12-13_1040": {
-  "chrome": "NOT reachable (extension not connected; MoneyViel Chrome deviceId not in the connected list). Retried once after 20 s. All browser steps skipped this run.",
+  "chrome": "Not reachable at 10:42 IST; reconnected ~11:40 IST and browser work done from then.",
   "done": [
    "Step 0: main/kids/kids-channel queues to 16 Dec (healthy today; main + kids-channel batches due on the 14 Dec runs)",
-   "BA5 'Treasure Map of Saving' (Sat 19 Dec 17:00): spec tools/kids/big/ba005.js + new 'park' world in big.html; GATE 1 double PASS (reviewer fixes: picnic uses Piggu's own coins, candy tower 25 so one right shop answer, wording)"
+   "BA5 'Treasure Map of Saving' (Sat 19 Dec 17:00): spec tools/kids/big/ba005.js + new 'park' world in big.html; GATE 1 double PASS (reviewer fixes: picnic uses Piggu's own coins, candy tower 25 so one right shop answer, wording)",
+   "Quora: 12 Dec draft confirmed posted; new backlog draft saved: 'Which mutual fund is good for 15 years of 10,000 PM?' (double review)",
+   "Comments: none unresponded on YouTube main; none new on LinkedIn Page"
   ],
   "todo": [
    "BA5: 4K60 render + smooth_check PASS, thumbnails (thumbs_ba.js), captions (big_srt.js), split >100 MB, upload to MoneyViel Kids (made for kids, 17:00 Sat 19 Dec, playlist Big Adventures), website post 17:05 (cat 67, comments closed); then big_last_date=2026-12-19, big_last_no=5",
    "All browser work of 13 Dec 10:40: Quora draft (<2 waiting check), FB group draft, Story, comments, Pinterest Rosa Ep7 (20:00) check",
    "13 Dec 19:40: GATE 4 for 2726 (kids Ep 26) + Quiz 2712; share 2712 on LinkedIn/Quora + Reel/Threads; pinned question on HSCBnWHJMiU. X stays paused."
+  ],
+  "blocked": "WordPress: wp-admin shows the login page (long login expired) - WP steps skipped (spam sweep, GATE 4 checks, BA5 website post); Mukesh notified to log in once with Remember Me.",
+  "skipped": [
+   "X: paused by founder",
+   "FB group draft: Facebook acts as Knowtopia in groups and the Financial Literacy feed is mostly promo posts; skipped today (max 1/day, optional)",
+   "IG/FB Story stickers (desktop web cannot add stickers)"
   ]
  }
 }
