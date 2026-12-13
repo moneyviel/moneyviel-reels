@@ -74,6 +74,20 @@ const WORLD={
    s+=`<rect x="0" y="900" width="1920" height="180" fill="#f2c79a"/>`;for(let i=0;i<16;i++)s+=`<rect x="${i*120}" y="900" width="60" height="180" fill="#ebb985"/>`;
    s+=`<path d="M0 0 H1920 V110 ${Array.from({length:16},(_,i)=>`L${1920-i*120-60} 165 L${1920-(i+1)*120} 110`).join(' ')} Z" fill="#ff8a2b"/>`;for(let i=0;i<16;i+=2)s+=`<rect x="${i*120}" y="0" width="120" height="110" fill="#fff" opacity=".85"/>`;
    return s+`</svg>`;},
+ park:(t)=>{ // sunny park: drifting clouds, swaying trees, pond with ripples, winding path, bench, flowers
+   let s=`<div class="abs" style="inset:0;background:linear-gradient(180deg,#8fdcff 0%,#e6f9ff 70%)"></div><svg class="abs" style="left:0;top:0" width="1920" height="1080">`;
+   s+=`<circle cx="1660" cy="150" r="80" fill="#ffe066"/><circle cx="1660" cy="150" r="${100+8*Math.sin(t*1.5)}" fill="#ffe066" opacity=".25"/>`;
+   [[100,160,1],[720,100,1.3],[1280,190,1]].forEach(([x,y,k],i)=>{x=(x+t*12*(i+1))%2200-200;s+=`<g transform="translate(${x},${y}) scale(${k})" fill="#fff" opacity=".85"><circle r="44"/><circle cx="50" cy="-18" r="58"/><circle cx="106" r="44"/><rect width="106" height="44"/></g>`});
+   s+=`<path d="M0 600 Q400 520 820 590 T1500 570 T1920 600 V1080 H0Z" fill="#9fdc8f"/><path d="M0 700 Q500 640 980 700 T1920 690 V1080 H0Z" fill="#86cf78"/>`;
+   const tree=(x,y,k,i)=>{const sw=Math.sin(t*1.3+i)*4;return `<g transform="translate(${x},${y}) scale(${k})"><rect x="-18" y="-10" width="36" height="150" rx="10" fill="#9a6a3f"/><g transform="rotate(${sw} 0 -10)"><circle cx="0" cy="-90" r="95" fill="#4cb35c"/><circle cx="-70" cy="-40" r="70" fill="#5cc46b"/><circle cx="70" cy="-40" r="70" fill="#5cc46b"/><circle cx="30" cy="-120" r="16" fill="#e53935"/><circle cx="-40" cy="-70" r="14" fill="#e53935"/></g></g>`;};
+   s+=tree(150,560,1,0)+tree(1820,560,.9,2)+tree(1180,520,.7,1);
+   s+=`<ellipse cx="1500" cy="820" rx="260" ry="60" fill="#7cc6f2"/>`;for(let i=0;i<3;i++){const ph=((t*0.6+i/3)%1);s+=`<ellipse cx="1500" cy="820" rx="${40+200*ph}" ry="${8+46*ph}" fill="none" stroke="#fff" stroke-width="4" opacity="${(1-ph)*.8}"/>`;}
+   s+=`<text x="${1430+30*Math.sin(t*.7)}" y="820" font-size="56">🦆</text>`;
+   s+=`<path d="M620 1080 Q760 900 700 800 T820 640" stroke="#f1d6a2" stroke-width="90" fill="none" stroke-linecap="round"/>`;
+   s+=`<g transform="translate(330,760)"><rect width="200" height="22" rx="8" fill="#b9773f"/><rect y="-50" width="200" height="18" rx="6" fill="#b9773f"/><rect x="14" y="22" width="16" height="60" fill="#8a5a3c"/><rect x="170" y="22" width="16" height="60" fill="#8a5a3c"/></g>`;
+   for(let i=0;i<14;i++){const x=40+i*140+((i*37)%60),y=930+((i*53)%90),b=Math.sin(t*2+i)*3;s+=`<g transform="translate(${x},${y+b})"><path d="M0 0 V36" stroke="#2fa84f" stroke-width="5"/><circle r="12" fill="${['#ff5c8a','#ffc533','#b38bff','#fff'][i%4]}"/><circle r="5" fill="#ffb020"/></g>`;}
+   for(let i=0;i<2;i++){const bx=(300+t*60*(i+1)+i*700)%2100-100,by=430+30*Math.sin(t*2+i*2);s+=`<text x="${bx}" y="${by}" font-size="44">🦋</text>`;}
+   return s+`</svg>`;},
  home:(t)=>`<div class="abs" style="inset:0;background:linear-gradient(180deg,#ffe8c7 0%,#ffd6e5 100%)"></div><svg class="abs" style="left:0;top:0" width="1920" height="1080"><rect x="140" y="140" width="380" height="300" rx="20" fill="#bfe8ff" stroke="#fff" stroke-width="18"/><path d="M330 140 V440 M140 290 H520" stroke="#fff" stroke-width="12"/><rect x="1300" y="200" width="420" height="40" rx="10" fill="#c98a5a"/><rect x="1340" y="120" width="70" height="80" rx="10" fill="#ff5c8a"/><rect x="1430" y="140" width="60" height="60" rx="10" fill="#5bc0ff"/><circle cx="1550" cy="165" r="35" fill="#ffc533"/><path d="M150 140 q${40+10*Math.sin(t*1.2)} 150 0 300" fill="#ff9dbd" opacity=".8"/><path d="M510 140 q${-40-10*Math.sin(t*1.2+1)} 150 0 300" fill="#ff9dbd" opacity=".8"/><text x="1650" y="198" text-anchor="middle" font-size="78">🫙</text><rect x="0" y="900" width="1920" height="180" fill="#e3b98f"/></svg>`,
 };
 // ---------- beats ----------
