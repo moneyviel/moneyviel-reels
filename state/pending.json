@@ -405,5 +405,24 @@
    "FB group draft: Facebook acts as Knowtopia in groups and the Financial Literacy feed is mostly promo posts; skipped today (max 1/day, optional)",
    "IG/FB Story stickers (desktop web cannot add stickers)"
   ]
+ },
+ "run_2026-12-13_evening": {
+  "done": [
+   "Step 0: queues healthy tonight (main/kids/kids-channel to 16 Dec, BA to 19 Dec); no batch",
+   "GATE 4 (public checks only): 2726 (kids Ep 26, 18:05) + 2712 (Quiz: Inflation, 19:30) live, HEAD 200; Jetpack Threads shares seen on the Threads profile",
+   "2712: pinned question on HSCBnWHJMiU, LinkedIn Page video, Quora Space post (image top, link verified, NFR confirmed), FB+IG Reel (remix Don't allow, FB story on; IG reel Dg5FMntJKkb), Threads video Dg5FnTajaOU; social-queue/2026-12-13-quiz.mp4 deleted",
+   "Pinterest Rosa saga finale 'Family Wish List Money Plan: The Finale' live on the board at 20:00",
+   "Comments: none unresponded on YouTube main"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "FB group draft (optional; Facebook identity issue noted this morning)",
+   "IG/FB Story stickers (desktop web cannot add stickers; reel's FB story only)"
+  ],
+  "blocked": "WordPress still on the login page at 19:42 IST: BA5 website post (pending/ba005-post.json, 19 Dec 17:05), Jetpack FB/IG share-status, website spam/comment check all waiting for Mukesh's one-time login.",
+  "notes": [
+   "Uploads now work with the file_upload tool from /mnt/user-data/outputs (LinkedIn blocks fetch to raw.githubusercontent). Quora: typing '1. ' auto-starts a numbered list; Quora image uploaded straight from the downloaded featured image (no bridge needed)."
+  ],
+  "next_run": "14 Dec 10:40: main batch 17-23 Dec (Sun 20 Dec ties to Ronnie's Trip Test saga) + kids-channel batch Ep 30-36 due; Monday weekly numbers + trends; Ronnie saga Ep1 live check (20:00); BA5 website post once WP login works."
  }
 }
