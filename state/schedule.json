@@ -554,6 +554,19 @@
      "post_id": 2741
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Big Adventure 5 (kids channel)",
+   "items": [
+    {
+     "date": "2026-12-19",
+     "kind": "big",
+     "title": "Treasure Map of Saving",
+     "url": "https://youtu.be/uMwFf8yxPk4",
+     "post_id": null
+    }
+   ]
   }
  ],
  "force_next_batch": false,
@@ -562,7 +575,7 @@
  "kidsyt_last_ep": 29,
  "kidsyt_last_long": "2026-12-05",
  "main_long_last_date": "2026-12-01",
- "big_last_date": "2026-12-16",
- "big_last_no": 4,
+ "big_last_date": "2026-12-19",
+ "big_last_no": 5,
  "main_long_autopilot": false
 }

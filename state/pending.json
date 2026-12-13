@@ -390,12 +390,14 @@
    "Step 0: main/kids/kids-channel queues to 16 Dec (healthy today; main + kids-channel batches due on the 14 Dec runs)",
    "BA5 'Treasure Map of Saving' (Sat 19 Dec 17:00): spec tools/kids/big/ba005.js + new 'park' world in big.html; GATE 1 double PASS (reviewer fixes: picnic uses Piggu's own coins, candy tower 25 so one right shop answer, wording)",
    "Quora: 12 Dec draft confirmed posted; new backlog draft saved: 'Which mutual fund is good for 15 years of 10,000 PM?' (double review)",
-   "Comments: none unresponded on YouTube main; none new on LinkedIn Page"
+   "Comments: none unresponded on YouTube main; none new on LinkedIn Page",
+   "BA5 'Treasure Map of Saving' scheduled on MoneyViel Kids: https://youtu.be/uMwFf8yxPk4 (Sat 19 Dec 17:00 IST; made for kids, 4K60 smooth PASS, English captions, thumbnail 'Ice cream or treasure?', playlist Big Adventures)",
+   "BA5 video parts removed from upload/ after the upload (plain delete; history not rewritten)"
   ],
   "todo": [
-   "BA5: 4K60 render + smooth_check PASS, thumbnails (thumbs_ba.js), captions (big_srt.js), split >100 MB, upload to MoneyViel Kids (made for kids, 17:00 Sat 19 Dec, playlist Big Adventures), website post 17:05 (cat 67, comments closed); then big_last_date=2026-12-19, big_last_no=5",
-   "All browser work of 13 Dec 10:40: Quora draft (<2 waiting check), FB group draft, Story, comments, Pinterest Rosa Ep7 (20:00) check",
-   "13 Dec 19:40: GATE 4 for 2726 (kids Ep 26) + Quiz 2712; share 2712 on LinkedIn/Quora + Reel/Threads; pinned question on HSCBnWHJMiU. X stays paused."
+   "BA5 website post: create from pending/ba005-post.json (19 Dec 17:05, cat 67, comments closed, featured image upload/ba005-feature.jpg) once WordPress login works; then set post_id in state/kidsyt.json + schedule log",
+   "13 Dec 19:40: GATE 4 for 2726 (kids Ep 26) + Quiz 2712 (needs WP login); share 2712 on LinkedIn/Quora + Reel/Threads; pinned question on HSCBnWHJMiU; Pinterest Rosa Ep7 check. X stays paused.",
+   "14 Dec runs: main batch (17-23 Dec; Sun 20 Dec ties to Ronnie's Trip Test saga) + kids-channel batch Ep 30-36 due; Monday weekly numbers + trends"
   ],
   "blocked": "WordPress: wp-admin shows the login page (long login expired) - WP steps skipped (spam sweep, GATE 4 checks, BA5 website post); Mukesh notified to log in once with Remember Me.",
   "skipped": [
