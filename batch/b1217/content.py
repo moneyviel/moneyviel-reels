@@ -373,7 +373,7 @@ ITEMS.append(dict(
                answer=3, why=f'Only {r(prin1)} builds ownership. Rent here: {r(rent)}.'),
           dict(type='question', open=True, q='EMI = 35% of pay. Buy now, or rent longer?', options=[dict(t='Buy now, own sooner', e='🔑'), dict(t='Rent, save more first', e='🏢')],
                answer=0, why='Both work. A safety fund and stable job decide.')],
-  end=dict(lines=['Rent is not wasted. It buys a home.'], cta='Comment A or B 👇')),
+  end=dict(lines=['Rent isn\'t wasted. It buys a place to live.'], cta='Comment A or B 👇')),
  mv_tldr=['Rent buys a place to live and the freedom to move.', f'Assumed {lr}% loan: about {int_share}% of the first EMI is interest.', 'Compare rent with interest + upkeep + tax, not the full EMI.', 'Buy when the down payment, job and EMI all feel safe.'],
  mv_try='List your rent beside an owner\'s monthly interest, upkeep and tax for a home like yours.',
  mv_quiz=[{'q': f'A {r(loan)} loan at an assumed {lr}% a year. What is the interest in month 1?', 'o': [r(8000), r(int1), r(40149)], 'a': 1, 'why': f'{r(loan)} × {lr}% ÷ 12 = {r(int1)}.'},
