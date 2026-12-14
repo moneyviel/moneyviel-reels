@@ -622,12 +622,67 @@
      "post_id": 2777
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "note": "kids batch Ep 30-36",
+   "items": [
+    {
+     "date": "2026-12-17",
+     "ep": 30,
+     "title": "The Gift Budget 🎁 4 Gifts, 40 Coins? | Piggu & Sikka | MoneyViel Kids Ep 30",
+     "short_url": "https://youtube.com/shorts/TOgoyto-0l8",
+     "post_id": 2779
+    },
+    {
+     "date": "2026-12-18",
+     "ep": 31,
+     "title": "Helping Hands ⛄ Can Helping Earn Coins? | Piggu & Sikka | MoneyViel Kids Ep 31",
+     "short_url": "https://youtube.com/shorts/aXajjIO3iIM",
+     "post_id": 2781
+    },
+    {
+     "date": "2026-12-19",
+     "ep": 32,
+     "title": "The Warm Scarf 🧣 Need or Want First? | Piggu & Sikka | MoneyViel Kids Ep 32",
+     "short_url": "https://youtube.com/shorts/woXHgGL-AoQ",
+     "post_id": 2783
+    },
+    {
+     "date": "2026-12-20",
+     "ep": 33,
+     "title": "Piggu's Coin Diary 📒 Where Did the Coins Go? | Piggu & Sikka | MoneyViel Kids Ep 33",
+     "short_url": "https://youtube.com/shorts/3n-QRy7rXlA",
+     "post_id": 2785
+    },
+    {
+     "date": "2026-12-21",
+     "ep": 34,
+     "title": "The Team Jar 🤝 One Sled, Two Friends? | Piggu & Sikka | MoneyViel Kids Ep 34",
+     "short_url": "https://youtube.com/shorts/IVCbUAcUSI8",
+     "post_id": 2787
+    },
+    {
+     "date": "2026-12-22",
+     "ep": 35,
+     "title": "Piggu Adds It Up ✅ Enough Coins or Not? | Piggu & Sikka | MoneyViel Kids Ep 35",
+     "short_url": "https://youtube.com/shorts/-i8HjiJAsbg",
+     "post_id": 2789
+    },
+    {
+     "date": "2026-12-23",
+     "ep": 36,
+     "title": "The Strong Pencil ✏️ Cheap or Strong? | Piggu & Sikka | MoneyViel Kids Ep 36",
+     "short_url": "https://youtube.com/shorts/-B1RX0ZC3dI",
+     "post_id": 2791
+    }
+   ]
   }
  ],
  "force_next_batch": false,
- "kids_last_date": "2026-12-16",
- "kidsyt_last_date": "2026-12-16",
- "kidsyt_last_ep": 29,
+ "kids_last_date": "2026-12-23",
+ "kidsyt_last_date": "2026-12-23",
+ "kidsyt_last_ep": 36,
  "kidsyt_last_long": "2026-12-05",
  "main_long_last_date": "2026-12-01",
  "big_last_date": "2026-12-19",

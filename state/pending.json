@@ -433,5 +433,24 @@
   ],
   "founder_decision": "14 Dec: Stories = Option 2 (autopilot posts them every run, tells Mukesh only if it fails). See RUNBOOK 0v item 2 'How'.",
   "todo_evening_2026-12-14": "Post the IG+FB Story (frames social-queue/stories/2026-12-14-1.jpg and -2.jpg, or fresh ones tied to tonight's post) per RUNBOOK 0v item 2. Late morning attempts failed with 'Couldn't Upload Photos' on both routes. If it fails again, say so at the top of the notification."
+ },
+ "run_2026-12-14_1040": {
+  "done": [
+   "WordPress login back (Mukesh logged in during the run)",
+   "Main batch b1217 (17-23 Dec): 7 Shorts 4K60 smooth PASS scheduled 19:30 + 7 posts 2765-2777 (20 Dec post at 20:15 so it doesn't spoil the 20:00 saga finale pin); GATE 1 two reviewers PASS after fixes; fresh-eyes frame review: 21 Dec Short re-rendered (end line 'Rent isn't wasted. It buys a place to live.'); GATE 3 checked",
+   "Kids Ep 30-36 (17-23 Dec): 7 Shorts 4K60 smooth PASS scheduled 18:00 on MoneyViel Kids (made for kids, Shorts playlist) + 7 posts 2779-2791 at 18:05 (cat 67, comments closed); two reviewers PASS",
+   "BA5 website post 2763 confirmed (19 Dec 17:05)",
+   "Weekly numbers + learnings, Monday YouTube poll, trends (state files)",
+   "22 Dec Short remix set to audio-only after upload"
+  ],
+  "not_done": [
+   "Related video (Tools Tour) not set on the 7 new main Shorts - do on a later run",
+   "Quora backlog draft 'How do I become a crorepati by SIP or mutual funds?' not written (needs 0w double review)",
+   "Facebook group draft skipped; IG/FB numbers not read (Business Suite opened on Knowtopia)",
+   "Nia Pinterest saga 21-27 Dec must be planned + scheduled by Sat 19 Dec",
+   "Kids Christmas special (Thu 24 Dec) + next kids batch due from ~21 Dec; next main batch due ~21 Dec",
+   "Known engine issue (fresh-eyes): make_short2 hides the question when the answer card expands; brief blank frames between scenes - improve before next batch"
+  ],
+  "next_run": "14 Dec 19:40: GATE 4 for 14 Dec posts (kids Ep 27 + Myth: Small EMIs); share Myth on LinkedIn/Quora + Reel/Threads from social-queue/2026-12-14-myth.mp4; pinned question; Ronnie saga Ep1 live check (20:00). X stays paused."
  }
 }
