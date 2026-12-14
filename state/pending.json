@@ -424,5 +424,14 @@
    "Uploads now work with the file_upload tool from /mnt/user-data/outputs (LinkedIn blocks fetch to raw.githubusercontent). Quora: typing '1. ' auto-starts a numbered list; Quora image uploaded straight from the downloaded featured image (no bridge needed)."
   ],
   "next_run": "14 Dec 10:40: main batch 17-23 Dec (Sun 20 Dec ties to Ronnie's Trip Test saga) + kids-channel batch Ep 30-36 due; Monday weekly numbers + trends; Ronnie saga Ep1 live check (20:00); BA5 website post once WP login works."
+ },
+ "run_2026-12-14_live_with_mukesh": {
+  "done": [
+   "BA5 website post 2763 (19 Dec 17:05) created after Mukesh logged in to WordPress",
+   "Jetpack share-status OK for 2710, 2712, 2724, 2726",
+   "Story frames for 14 Dec in social-queue/stories/2026-12-14-*.jpg (tools/make_story_frame.py)"
+  ],
+  "founder_decision": "14 Dec: Stories = Option 2 (autopilot posts them every run, tells Mukesh only if it fails). See RUNBOOK 0v item 2 'How'.",
+  "todo_evening_2026-12-14": "Post the IG+FB Story (frames social-queue/stories/2026-12-14-1.jpg and -2.jpg, or fresh ones tied to tonight's post) per RUNBOOK 0v item 2. Late morning attempts failed with 'Couldn't Upload Photos' on both routes. If it fails again, say so at the top of the notification."
  }
 }
