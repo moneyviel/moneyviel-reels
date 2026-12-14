@@ -179,5 +179,14 @@
    "AMFI fund performance (amfiindia.com)",
    "All figures computed in code (assumed 8/9/10/12%, labelled)"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "question": "How do I become a crorepati by SIP or mutual funds?",
+  "link": "https://www.quora.com/How-do-I-become-a-crorepati-by-SIP-or-mutual-funds",
+  "status": "Draft saved on Quora (quora.com/drafts, top), waiting for Mukesh to tap Post",
+  "reviewers": "R1 fixes applied (illustrative label, step-up instalment, after-expense note, 3-5 yr wording); R2 PASS",
+  "sources": "amfiindia.com (benchmark comparison), SEBI categories/riskometer; all numbers computed in code",
+  "file": "state/quora/2026-12-14-crorepati-by-sip.md"
  }
 ]

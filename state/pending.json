@@ -452,5 +452,27 @@
    "Known engine issue (fresh-eyes): make_short2 hides the question when the answer card expands; brief blank frames between scenes - improve before next batch"
   ],
   "next_run": "14 Dec 19:40: GATE 4 for 14 Dec posts (kids Ep 27 + Myth: Small EMIs); share Myth on LinkedIn/Quora + Reel/Threads from social-queue/2026-12-14-myth.mp4; pinned question; Ronnie saga Ep1 live check (20:00). X stays paused."
+ },
+ "run_2026-12-14_evening": {
+  "done": [
+   "GATE 4: 2728 (kids Ep 27, 18:05) + 2714 (Myth: Small EMIs, 19:30) live, HEAD 200, Jetpack FB/IG/Threads success; 7 spam comments (4574-4580) marked spam",
+   "2714: pinned question on vKJXb9mDhcg (YouTube identity switched from Knowtopia to MoneyViel first), FB+IG Reel Dg7pQKvhO8A (remix Don't allow, FB story on), Threads video Dg7pXaHF1m7, LinkedIn Page video, Quora Space post (image top, link verified, NFR clicked); social-queue/2026-12-14-myth.mp4 deleted",
+   "IG+FB Story posted via Business Suite story composer (2 frames 2026-12-14-1/2.jpg, 'Your story has been published') - upload works again",
+   "Quora backlog draft saved: 'How do I become a crorepati by SIP or mutual funds?' (double review)",
+   "YouTube main comments: none unresponded"
+  ],
+  "skipped": [
+   "X: paused by founder"
+  ],
+  "not_done": [
+   "Related video (Tools Tour) on the 7 new 17-23 Dec Shorts",
+   "Facebook group draft",
+   "Nia Pinterest saga 21-27 Dec to plan + schedule by Sat 19 Dec"
+  ],
+  "notes": [
+   "Business Suite file inputs appear only after clicking Add video/photo: patch HTMLInputElement.prototype.click to capture the input (no native picker), then file_upload.",
+   "Quora Space editor: Escape closes the whole editor (loses work). Link: select words with shift+ArrowLeft, press ctrl+K, type URL, click Add Link. Editor may restore an old unsent draft: ctrl+A Delete first."
+  ],
+  "next_run": "15 Dec 10:40: Pinterest Ronnie Ep1 live check (if not, repost); Related video on new Shorts; FB group draft; Quora draft only if <2 waiting. 15 Dec 19:40: GATE 4 for kids Ep 28 + Story 2716; share 2716 (Reel/Threads/LinkedIn/Quora), pinned question, Story."
  }
 }
