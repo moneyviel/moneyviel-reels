@@ -1,0 +1,59 @@
+{
+ "format": "spot",
+ "label": "MYTH OR FACT",
+ "hook": {
+  "text": "Is YOUR rent really thrown away?",
+  "emoji": "🏠"
+ },
+ "promise": "Spot it in 10 seconds",
+ "scenes": [
+  {
+   "type": "spot",
+   "title": "Owner, month 1",
+   "q": "Which line builds ownership?",
+   "lines": [
+    {
+     "t": "Loan interest",
+     "v": "₹32,000"
+    },
+    {
+     "t": "Maintenance",
+     "v": "₹3,000"
+    },
+    {
+     "t": "Tax + insurance",
+     "v": "₹1,000"
+    },
+    {
+     "t": "Loan repaid",
+     "v": "₹8,149"
+    }
+   ],
+   "answer": 3,
+   "why": "Only ₹8,149 builds ownership. Rent here: ₹15,000."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "EMI = 35% of pay. Buy now, or rent longer?",
+   "options": [
+    {
+     "t": "Buy now, own sooner",
+     "e": "🔑"
+    },
+    {
+     "t": "Rent, save more first",
+     "e": "🏢"
+    }
+   ],
+   "answer": 0,
+   "why": "Both work. A safety fund and stable job decide."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Rent is not wasted. It buys a home."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

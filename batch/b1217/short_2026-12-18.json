@@ -1,0 +1,49 @@
+{
+ "format": "rate",
+ "label": "WEEKEND CHALLENGE",
+ "hook": {
+  "text": "Could YOU save ₹13,780 in 2027?",
+  "emoji": "🗓️"
+ },
+ "promise": "Rate yourself in 20 seconds",
+ "scenes": [
+  {
+   "type": "rate",
+   "items": [
+    "I save before I spend",
+    "I have a 2027 goal",
+    "My savings are separate",
+    "I kept a habit 3 months"
+   ],
+   "meaning": [
+    "4? Start week 1 💪",
+    "2–3? Pick a small step",
+    "0–1? Start with ₹10"
+   ]
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Same ₹13,780 total. Which style suits YOU?",
+   "options": [
+    {
+     "t": "Rising ₹10 → ₹520",
+     "e": "📈"
+    },
+    {
+     "t": "Flat ₹265 a week",
+     "e": "➖"
+    }
+   ],
+   "answer": 0,
+   "why": "Rising starts easy. Flat avoids a heavy December."
+  }
+ ],
+ "end": {
+  "emoji": "🗓️",
+  "lines": [
+   "52 boxes. One small step a week."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

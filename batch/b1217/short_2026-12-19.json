@@ -1,0 +1,65 @@
+{
+ "format": "thisorthat",
+ "label": "FAMILY MONEY",
+ "hook": {
+  "text": "The kids counted ₹1,860. Now they vote.",
+  "emoji": "🫙"
+ },
+ "promise": "Two real parent choices",
+ "promise_sub": "No wrong answers. Just YOU ✋",
+ "scenes": [
+  {
+   "type": "thisorthat",
+   "open": true,
+   "q": "The kids vote: all coins on treats.",
+   "a": {
+    "e": "🗳️",
+    "title": "Let the vote stand",
+    "lines": [
+     "They learn from it"
+    ],
+    "result": "Their choice"
+   },
+   "b": {
+    "e": "🫙",
+    "title": "Every jar gets some",
+    "lines": [
+     "₹620 each: treat, save, give"
+    ],
+    "result": "A simple rule"
+   },
+   "answer": "a",
+   "why": "Both teach. Small sums make cheap lessons."
+  },
+  {
+   "type": "thisorthat",
+   "open": true,
+   "q": "Who picks where the Give jar goes?",
+   "a": {
+    "e": "🧒",
+    "title": "The children",
+    "lines": [
+     "They choose the cause"
+    ],
+    "result": "They care more"
+   },
+   "b": {
+    "e": "🧑",
+    "title": "The parents",
+    "lines": [
+     "You pick a trusted cause"
+    ],
+    "result": "Safe and simple"
+   },
+   "answer": "a",
+   "why": "Kids choosing builds care. Parents choosing keeps it safe."
+  }
+ ],
+ "end": {
+  "emoji": "🫙",
+  "lines": [
+   "One jar. One count. One vote."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

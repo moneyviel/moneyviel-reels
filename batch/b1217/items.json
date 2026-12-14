@@ -1,0 +1,1075 @@
+[
+ {
+  "date": "2026-12-17",
+  "weekday": "Thursday",
+  "category": 38,
+  "kind": "word",
+  "title": "Money Word: Compound Interest explained",
+  "slug": "money-word-compound-interest",
+  "excerpt": "Compound interest is interest earned on interest. Over time it makes savings grow faster, and unpaid debts grow faster too.",
+  "content_html": "<p><strong>Compound interest</strong> means you earn interest not only on the money you put in, but also on the interest it has already earned. Each year, the interest joins your money, and next year's interest is worked out on the bigger total.</p>\n<p>That is why time matters so much. In the early years the difference looks tiny. Later it becomes the biggest part of the growth. And it works both ways: on savings it helps you, on an unpaid debt it works against you.</p>\n<h2>A simple ₹ example</h2>\n<p>Asha puts ₹10,000 aside and leaves it for 10 years. Let us assume it earns 8% a year. This rate is only an assumption for learning, not a promise of any return.</p>\n<ul>\n<li><strong>Simple interest</strong> (interest only on the first ₹10,000): ₹800 every year, so 10 × ₹800 = ₹8,000 of interest. Total: <strong>₹18,000</strong>.</li>\n<li><strong>Compound interest</strong> (interest on the growing total): ₹10,000 × 1.08 × 1.08 … ten times = <strong>₹21,589</strong>.</li>\n</ul>\n<p>Same money, same rate, same years. Compounding added ₹3,589 more, just by leaving the interest in. In year 1 the interest was ₹800. In year 10 it was about ₹1,599, almost double, because it was earned on a bigger pile.</p>\n<p>A quick shortcut called the \"rule of 72\" gives a rough feel: divide 72 by the yearly rate to see about how many years it takes money to double. At an assumed 8%, 72 ÷ 8 = about 9 years. It is an estimate, not an exact answer.</p>\n<h2>The other side: debt compounds too</h2>\n<p>If a credit card bill is not paid in full, the unpaid amount can be charged interest of around 3% a month, depending on the card. Next month, interest is charged on that interest too. Over a year, 3% a month compounds to about <strong>42.6% a year</strong> (1.03 multiplied by itself 12 times, minus 1). That is compounding working against you, and it is why clearing costly debt is usually the first step before saving for the long term.</p>\n<h2>A common mix-up</h2>\n<p>Many people think compound interest is only for big investors. It is not. It works on any amount, and the most important ingredient is time, not size. A small amount left alone for many years can grow more than a bigger amount left for a short time.</p>\n<p>Another mix-up: a \"high rate\" is not the same as a high return you can count on. Any return on investments can go up and down, and past growth does not promise future growth. Savings accounts and deposits pay a stated rate; market-linked investments do not promise one.</p>\n<h2>Where you'll see it</h2>\n<ul>\n<li>Savings accounts and fixed deposits (interest added to your balance).</li>\n<li>Long-term saving, such as a monthly SIP, where growth can build on growth over many years (with market ups and downs).</li>\n<li>Credit cards, loans and late payments, where unpaid interest gets charged interest.</li>\n</ul>\n<p>See how monthly saving can grow over time with the free <a href=\"https://moneyviel.com/money-tools/sip-calculator/\">SIP Calculator</a>, and see what a few years of delay can cost with <a href=\"https://moneyviel.com/money-tools/cost-of-waiting/\">The Cost of Waiting</a>. More plain-English terms: <a href=\"https://moneyviel.com/money-words/\">MoneyViel Money Words</a>. For personal investment decisions, speak to a SEBI-registered investment adviser.</p>",
+  "small_step": "Write down one debt you pay interest on and one saving that earns interest. Next to each, write whether compounding is working for you or against you.",
+  "jetpack_message": "Is time working FOR you or AGAINST you? ⏳\n\n₹10,000 at an assumed 8% for 10 years: simple interest gives ₹18,000. Compound interest gives ₹21,589. That's interest earning interest.\n\nBut an unpaid card at about 3% a month compounds to ~42.6% a year.\n\nWhich side are YOU on? 👇\n\n#MoneyViel #PersonalFinance #CompoundInterest #MoneyWords",
+  "x_caption": "Compound interest = interest on interest. ₹10,000 at an assumed 8% for 10 yrs: ₹18,000 simple vs ₹21,589 compound. It works on debt too: about 3% a month on a card ≈ 42.6% a year. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Compound interest is the quiet force behind both long-term savings and runaway debt.",
+  "linkedin_bullets": [
+   "₹10,000 at an assumed 8% for 10 years: ₹18,000 with simple interest, ₹21,589 with compounding.",
+   "Time matters more than size: the last years add the most.",
+   "An unpaid card at about 3% a month compounds to about 42.6% a year."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #CompoundInterest",
+  "yt_title": "Compound Interest Explained: Guess the 10-Year Total #MoneyViel #shorts",
+  "yt_desc_hook": "Compound interest explained simply: ₹10,000 at an assumed 8% for 10 years. Guess the total, then make one real choice.",
+  "tool_name": "SIP Calculator",
+  "tool_path": "moneyviel.com/money-tools/sip-calculator",
+  "yt_hashtags": "#CompoundInterest #MoneyWords",
+  "yt_tags": "compound interest explained, what is compound interest, compound interest in simple words, compound vs simple interest, rule of 72, money words, power of compounding",
+  "featured": {
+   "title": "What Is Compound Interest?",
+   "emoji": "⏳",
+   "badge": "MONEY WORD",
+   "lines": "What Is|Compound Interest?"
+  },
+  "pinned_question": "Spare money each month: prepay the loan, or save it? What would YOU do? 👇",
+  "theme": "saving and investing basics",
+  "short": {
+   "format": "guess",
+   "label": "MONEY WORD",
+   "hook": {
+    "text": "Can YOU guess what ₹10,000 becomes?",
+    "emoji": "⏳"
+   },
+   "promise": "Guess the 10-year total",
+   "scenes": [
+    {
+     "type": "guess",
+     "q": "₹10,000 grows 8% a year (assumed). After 10 years?",
+     "options": [
+      "₹18,000",
+      "₹21,589",
+      "₹80,000"
+     ],
+     "answer": 1,
+     "value": 21589,
+     "prefix": "₹",
+     "why": "Interest earns interest. Simple interest gives only ₹18,000."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Spare ₹2,000 a month. Prepay the home loan, or save?",
+     "options": [
+      {
+       "t": "Prepay the loan",
+       "e": "🏠"
+      },
+      {
+       "t": "Save it every month",
+       "e": "🌱"
+      }
+     ],
+     "answer": 0,
+     "why": "Both use compounding: one cuts interest, one grows money."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Time is the secret ingredient ⏳",
+     "Save this for later"
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Compound interest = interest earned on interest.",
+   "₹10,000 at an assumed 8% for 10 yrs: ₹18,000 simple, ₹21,589 compound.",
+   "Time matters more than size: later years add the most.",
+   "Debt compounds too: ~3% a month on a card ≈ 42.6% a year."
+  ],
+  "mv_try": "Write one debt and one saving you have. Next to each, write \"for me\" or \"against me\".",
+  "mv_quiz": [
+   {
+    "q": "₹10,000 earns an assumed 8% a year, compounded, for 10 years. About how much is it then?",
+    "o": [
+     "₹18,000",
+     "₹21,589",
+     "₹80,000"
+    ],
+    "a": 1,
+    "why": "Interest earns interest: ₹10,000 × 1.08^10 ≈ ₹21,589."
+   },
+   {
+    "q": "An unpaid card balance is charged about 3% a month. Roughly what is that over a year?",
+    "o": [
+     "36%",
+     "About 42.6%",
+     "3%"
+    ],
+    "a": 1,
+    "why": "Interest on interest: 1.03^12 − 1 ≈ 42.6%."
+   }
+  ],
+  "quora_title": "What is compound interest, in plain words?",
+  "quora_lines": [
+   "Compound interest means your interest starts earning interest too.",
+   "Example: ₹10,000 at an assumed 8% a year for 10 years becomes ₹21,589, versus ₹18,000 with simple interest.",
+   "The later years add the most, so time matters more than the amount.",
+   "It works on debt too: about 3% a month on an unpaid card is about 42.6% a year."
+  ],
+  "checks": [
+   {
+    "claim": "₹10,000 at assumed 8% compounded yearly, 10 years",
+    "computed": "₹10,000 × 1.08^10 = ₹21,589"
+   },
+   {
+    "claim": "Simple interest, same rate and years",
+    "computed": "₹10,000 + 10 × ₹800 = ₹18,000"
+   },
+   {
+    "claim": "Extra from compounding",
+    "computed": "₹21,589 − ₹18,000 = ₹3,589"
+   },
+   {
+    "claim": "Interest in year 1 vs year 10",
+    "computed": "₹800 vs ₹10,000 × 1.08^9 × 8% = ₹1,599"
+   },
+   {
+    "claim": "Card balance at about 3% a month, compounded, in a year",
+    "computed": "1.03^12 − 1 = 42.6%"
+   },
+   {
+    "claim": "Rule of 72 at 8%",
+    "computed": "72 ÷ 8 = 9 years to roughly double"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "weekday": "Friday",
+  "category": 66,
+  "kind": "challenge",
+  "title": "Weekend Challenge: Pick Your 2027 52-Week Saving Amount",
+  "slug": "weekend-challenge-52-week-saving-amount",
+  "excerpt": "Pick one small weekly step this weekend: ₹10, rising by ₹10 a week, adds up to ₹13,780 in 2027. Choose an amount you can keep.",
+  "content_html": "<p>This weekend's challenge takes 20 minutes: <strong>choose your 2027 saving challenge amount</strong>, and get everything ready so week 1 starts on Friday, 1 January.</p>\n<p>The popular \"52-week\" idea is simple. In week 1 you save a small amount. Each week you add the same small step. With a step of ₹10, you save ₹10 in week 1, ₹20 in week 2, and so on, up to ₹520 in week 52. By the end of the year that is <strong>₹13,780</strong>, without one big sacrifice.</p>\n<h2>Why it helps</h2>\n<p>Most saving plans fail because they start too big. A tiny first week feels easy, so you begin. By the time the weekly amount grows, saving has become a habit. And because you choose the step, it fits your pay, not someone else's.</p>\n<h2>Step by step (about 20 minutes)</h2>\n<ol>\n<li><strong>Pick your step</strong> using the table below. The test: could you manage the <em>last</em> week's amount in a normal week? If not, pick a smaller step.</li>\n<li><strong>Pick where the money goes.</strong> A separate savings account, a recurring deposit or a simple envelope, anywhere it will not mix with spending money.</li>\n<li><strong>Pick a day.</strong> Payday week or every Friday. Set a weekly phone reminder.</li>\n<li><strong>Make a 52-box chart</strong> on paper. Write each week's amount in its box. Ticking a box is half the fun.</li>\n<li><strong>Write the goal</strong> at the top: what will this money be for? An emergency fund, next year's festival, a course.</li>\n</ol>\n<h2>Choose your step</h2>\n<ul>\n<li>₹10 step: week 52 is ₹520, year total <strong>₹13,780</strong>.</li>\n<li>₹20 step: week 52 is ₹1,040, year total <strong>₹27,560</strong>.</li>\n<li>₹50 step: week 52 is ₹2,600, year total <strong>₹68,900</strong>.</li>\n</ul>\n<p>One honest warning: in the rising version, the biggest weeks land in December, when festivals and year-end costs arrive. With a ₹10 step, the last four weeks alone need ₹2,020. Two fixes: run the list backwards (start with ₹520 in January, when motivation is high, and end with ₹10), or save the same ₹265 every week. All three ways reach the same ₹13,780.</p>\n<h2>How to note the result</h2>\n<p>On Sunday evening, write three things in your notes: the step you chose, where the money will go, and your week 1 date. Then tick your first box on 1 January. If you miss a week, do not quit. Just pick up the next box.</p>\n<p>Want one money habit to go with each week, too? Try the free <a href=\"https://moneyviel.com/money-tools/52-week-challenge/\">52-Week Money Challenge</a>.</p>",
+  "small_step": "Draw a 52-box chart tonight, write ₹10 in box 1, and set a Friday reminder on your phone.",
+  "jetpack_message": "Could YOU save ₹13,780 in 2027 without feeling it? 🗓️\n\nWeek 1: ₹10. Week 2: ₹20. Add ₹10 each week. Week 52: ₹520.\n\nThis weekend: pick your step, pick where the money goes, set a Friday reminder.\n\nWhich step will YOU pick? 👇\n\n#MoneyViel #PersonalFinance #SavingMoney #52WeekChallenge",
+  "x_caption": "Could you save ₹13,780 in 2027? Week 1: ₹10, week 2: ₹20, add ₹10 a week. This weekend pick your step, your savings spot and a Friday reminder. Save this. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "A ₹10 start can become ₹13,780 in a year. The trick is the habit, not the amount.",
+  "linkedin_bullets": [
+   "The 52-week idea: save ₹10 in week 1 and add ₹10 every week.",
+   "A ₹10 step totals ₹13,780; ₹20 totals ₹27,560; ₹50 totals ₹68,900.",
+   "December gets heavy, so run it backwards or save a flat ₹265 a week."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #SavingMoney",
+  "yt_title": "52 Week Saving Challenge: Rate YOUR Saving Habits #MoneyViel #shorts",
+  "yt_desc_hook": "The 52 week saving challenge for 2027: a ₹10 step adds up to ₹13,780. Rate your saving habits, then pick your style.",
+  "tool_name": "52-Week Money Challenge",
+  "tool_path": "moneyviel.com/money-tools/52-week-challenge",
+  "yt_hashtags": "#52WeekChallenge #SavingMoney",
+  "yt_tags": "52 week saving challenge, 52 week money challenge, new year money saving challenge, money saving challenge chart, how to save money, saving habits, 2027 money goals",
+  "featured": {
+   "title": "Pick Your 2027 Saving Amount",
+   "emoji": "🗓️",
+   "badge": "WEEKEND CHALLENGE",
+   "lines": "Pick Your 2027|52-Week Saving Amount"
+  },
+  "pinned_question": "Rising (₹10 → ₹520) or flat ₹265 every week: which would YOU keep up? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "rate",
+   "label": "WEEKEND CHALLENGE",
+   "hook": {
+    "text": "Could YOU save ₹13,780 in 2027?",
+    "emoji": "🗓️"
+   },
+   "promise": "Rate yourself in 20 seconds",
+   "scenes": [
+    {
+     "type": "rate",
+     "items": [
+      "I save before I spend",
+      "I have a 2027 goal",
+      "My savings are separate",
+      "I kept a habit 3 months"
+     ],
+     "meaning": [
+      "4? Start week 1 💪",
+      "2–3? Pick a small step",
+      "0–1? Start with ₹10"
+     ]
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Same ₹13,780 total. Which style suits YOU?",
+     "options": [
+      {
+       "t": "Rising ₹10 → ₹520",
+       "e": "📈"
+      },
+      {
+       "t": "Flat ₹265 a week",
+       "e": "➖"
+      }
+     ],
+     "answer": 0,
+     "why": "Rising starts easy. Flat avoids a heavy December."
+    }
+   ],
+   "end": {
+    "emoji": "🗓️",
+    "lines": [
+     "52 boxes. One small step a week."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Save ₹10 in week 1 and add ₹10 a week: ₹13,780 by week 52.",
+   "Pick a step whose last week you could still manage.",
+   "Keep the money apart from spending money.",
+   "Heavy December? Run it backwards or save ₹265 flat."
+  ],
+  "mv_try": "Draw a 52-box chart, write ₹10 in box 1 and set a Friday reminder.",
+  "mv_quiz": [
+   {
+    "q": "You save ₹10 in week 1 and add ₹10 every week. What is the total after 52 weeks?",
+    "o": [
+     "₹520",
+     "₹13,780",
+     "₹520"
+    ],
+    "a": 1,
+    "why": "₹10 × (1 + 2 + … + 52) = ₹13,780."
+   },
+   {
+    "q": "You want the same ₹13,780 but an even amount every week. How much a week?",
+    "o": [
+     "₹265",
+     "₹520",
+     "₹10"
+    ],
+    "a": 0,
+    "why": "₹13,780 ÷ 52 = ₹265."
+   }
+  ],
+  "quora_title": "Could you save ₹13,780 in 2027 starting with just ₹10?",
+  "quora_lines": [
+   "The 52-week idea: save ₹10 in week 1, then add ₹10 each week, up to ₹520 in week 52.",
+   "That adds up to ₹13,780 by the end of the year.",
+   "Pick a step whose LAST week you could still afford, and keep the money in a separate place.",
+   "December weeks are the heaviest, so you can run it backwards or save a flat ₹265 a week."
+  ],
+  "checks": [
+   {
+    "claim": "10 rising by 10 each week for 52 weeks",
+    "computed": "10 × (1 + 2 + … + 52) = 10 × 1,378 = ₹13,780"
+   },
+   {
+    "claim": "Last week amount (₹10 step)",
+    "computed": "10 × 52 = ₹520"
+   },
+   {
+    "claim": "Same total, flat weekly amount",
+    "computed": "₹13,780 ÷ 52 = ₹265"
+   },
+   {
+    "claim": "₹20 step total / last week",
+    "computed": "₹27,560 / ₹1,040"
+   },
+   {
+    "claim": "₹50 step total / last week",
+    "computed": "₹68,900 / ₹2,600"
+   },
+   {
+    "claim": "Last 4 weeks of the ₹10 version (December)",
+    "computed": "490 + 500 + 510 + 520 = ₹2,020"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "weekday": "Saturday",
+  "category": 66,
+  "kind": "family",
+  "title": "Family Money: The Viels' New Year Coin Jar Count",
+  "slug": "family-money-new-year-coin-jar-count",
+  "excerpt": "A 15-minute year-end game: empty the coin jar, count it together, and let the children split it into treat, save and give.",
+  "content_html": "<p>Every 31 December, when Victor, Ronnie and Nia were small, Grandma Rosa did the same thing after dinner. She carried the big glass coin jar to the kitchen table, tipped it out with a crash, and said: \"Right. Let's see what this family saved without noticing.\"</p>\n<p>It became the Viels' favourite year-end game. It takes about 15 minutes, needs nothing but a jar of coins, and quietly teaches counting, sharing and planning. Here is how to play it with your children.</p>\n<h2>How the Viels played it</h2>\n<p>All year, loose coins went into the jar: change from shopping, coins found in coat pockets, the odd one under the sofa. On the night, each child got a job. Nia, the youngest, sorted coins into piles by size. Ronnie counted each pile in tens. Victor, the eldest, wrote the totals on paper.</p>\n<p>One year the piles looked like this:</p>\n<ul>\n<li>120 coins of ₹1 = ₹120</li>\n<li>90 coins of ₹2 = ₹180</li>\n<li>140 coins of ₹5 = ₹700</li>\n<li>86 coins of ₹10 = ₹860</li>\n</ul>\n<p>That is 436 coins and <strong>₹1,860</strong> in total. Grandpa Soren always gasped at the total as if it were treasure, and the children loved that part most.</p>\n<h2>The vote: treat, save, give</h2>\n<p>Then came the real lesson. Rosa set out three empty jars: <strong>Treat</strong>, <strong>Save</strong> and <strong>Give</strong>. The family's one rule: every jar gets something. The children discussed, argued a little, and voted.</p>\n<p>The year Ronnie wanted it all for treats, Victor did the maths out loud: split equally, ₹1,860 ÷ 3 = <strong>₹620</strong> per jar. \"₹620 of treats is still a lot of treats,\" said Ronnie, and the vote passed. The treat jar paid for a family outing to the cinema, the save jar started next year's school-supplies fund, and the give jar went to a neighbour's food drive that the children chose.</p>\n<p>Mr. Hoot, who has watched many families count many jars, puts it simply: \"Children remember what they counted with their own hands.\"</p>\n<h2>Try it at home (age tips)</h2>\n<ul>\n<li><strong>Ages 5–8:</strong> sort coins by size and colour, make towers of 10, count the towers. Let them drop coins into the three jars.</li>\n<li><strong>Ages 9–12:</strong> multiply each pile (coins × value), add the totals, and split the money three ways. Let them check the split with a calculator.</li>\n<li><strong>Ages 13+:</strong> ask them to propose the plan: what each jar is for, what it will cost, and what happens if the treat costs more than its jar.</li>\n</ul>\n<h2>Tips for grown-ups</h2>\n<ul>\n<li>Keep it light. The aim is fun with numbers, not a lecture.</li>\n<li>Let children decide inside a simple rule (\"every jar gets something\"). Small sums are the cheapest place to learn.</li>\n<li>Don't compare with other families. Every jar is a good jar.</li>\n<li>Start a new jar the same night, so next year's count begins at once.</li>\n</ul>\n<p>More family money games are waiting in <a href=\"https://moneyviel.com/money-tools/kids/\">MoneyViel for Kids</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "Put an empty jar by the door tonight, tell the family every loose coin goes in, and mark 31 December as count night.",
+  "jetpack_message": "When did YOUR family last count the coin jar? 🫙\n\nEvery 31 Dec, Grandma Rosa tipped it out: 436 coins, ₹1,860. The kids sorted, counted and voted: treat, save, give. ₹620 each.\n\n15 minutes. Counting, sharing, planning.\n\nWould YOUR kids vote for treats? 👇\n\n#MoneyViel #PersonalFinance #KidsAndMoney #FamilyMoney",
+  "x_caption": "A 15-minute year-end game: empty the coin jar, let the kids sort and count it (436 coins, ₹1,860 for the Viels), then vote: treat, save, give. ₹620 each. Try it on 31 Dec. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "One of the simplest money lessons for children happens at the kitchen table on 31 December.",
+  "linkedin_bullets": [
+   "Empty the family coin jar and let children sort and count it.",
+   "Split it three ways: treat, save and give, with one rule: every jar gets something.",
+   "Small sums are the cheapest place for children to practise choices."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #KidsAndMoney",
+  "yt_title": "Teach Kids About Money: The New Year Coin Jar Game #MoneyViel #shorts",
+  "yt_desc_hook": "Teach kids about money with a 15-minute New Year coin jar game: count it together (₹1,860), then treat, save and give. Two real parent choices.",
+  "tool_name": "family money games for kids",
+  "tool_path": "moneyviel.com/money-tools/kids",
+  "yt_hashtags": "#KidsAndMoney #FamilyMoney",
+  "yt_tags": "teach kids about money, money games for kids, coin jar game, kids saving habits, save spend share jars, new year family activity, family money talk",
+  "featured": {
+   "title": "The New Year Coin Jar Count",
+   "emoji": "🫙",
+   "badge": "FAMILY MONEY",
+   "lines": "The Viels' New Year|Coin Jar Count"
+  },
+  "pinned_question": "Kids vote to spend it ALL on treats. Do YOU let the vote stand? 👇",
+  "theme": "family money tools",
+  "short": {
+   "format": "thisorthat",
+   "label": "FAMILY MONEY",
+   "hook": {
+    "text": "The kids counted ₹1,860. Now they vote.",
+    "emoji": "🫙"
+   },
+   "promise": "Two real parent choices",
+   "promise_sub": "No wrong answers. Just YOU ✋",
+   "scenes": [
+    {
+     "type": "thisorthat",
+     "open": true,
+     "q": "The kids vote: all coins on treats.",
+     "a": {
+      "e": "🗳️",
+      "title": "Let the vote stand",
+      "lines": [
+       "They learn from it"
+      ],
+      "result": "Their choice"
+     },
+     "b": {
+      "e": "🫙",
+      "title": "Every jar gets some",
+      "lines": [
+       "₹620 each: treat, save, give"
+      ],
+      "result": "A simple rule"
+     },
+     "answer": "a",
+     "why": "Both teach. Small sums make cheap lessons."
+    },
+    {
+     "type": "thisorthat",
+     "open": true,
+     "q": "Who picks where the Give jar goes?",
+     "a": {
+      "e": "🧒",
+      "title": "The children",
+      "lines": [
+       "They choose the cause"
+      ],
+      "result": "They care more"
+     },
+     "b": {
+      "e": "🧑",
+      "title": "The parents",
+      "lines": [
+       "You pick a trusted cause"
+      ],
+      "result": "Safe and simple"
+     },
+     "answer": "a",
+     "why": "Kids choosing builds care. Parents choosing keeps it safe."
+    }
+   ],
+   "end": {
+    "emoji": "🫙",
+    "lines": [
+     "One jar. One count. One vote."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Empty the coin jar on 31 Dec and count it together.",
+   "Little ones sort, middle ones multiply, teens plan.",
+   "Split three ways: treat, save, give. Every jar gets some.",
+   "Start next year's jar the same night."
+  ],
+  "mv_try": "Put an empty jar by the door today and tell everyone loose coins go in it.",
+  "mv_quiz": [
+   {
+    "q": "The Viels counted 120 × ₹1, 90 × ₹2, 140 × ₹5 and 86 × ₹10. What was the total?",
+    "o": [
+     "₹1,600",
+     "₹1,860",
+     "₹2,160"
+    ],
+    "a": 1,
+    "why": "₹120 + ₹180 + ₹700 + ₹860 = ₹1,860."
+   },
+   {
+    "q": "₹1,860 split equally into treat, save and give jars is how much per jar?",
+    "o": [
+     "₹620",
+     "₹930",
+     "₹600"
+    ],
+    "a": 0,
+    "why": "₹1,860 ÷ 3 = ₹620."
+   }
+  ],
+  "quora_title": "What is a simple year-end money game for kids?",
+  "quora_lines": [
+   "In this Mr. Hoot story, Grandma Rosa empties the family coin jar every 31 December.",
+   "The children sort and count it (436 coins, ₹1,860 one year).",
+   "Then they vote on three jars: treat, save and give, ₹620 each, with one rule: every jar gets something.",
+   "Little ones sort, older children multiply and split, teens plan what each jar is for."
+  ],
+  "checks": [
+   {
+    "claim": "Coin jar total",
+    "computed": "120 × ₹1 + 90 × ₹2 + 140 × ₹5 + 86 × ₹10 = ₹1,860"
+   },
+   {
+    "claim": "Number of coins",
+    "computed": "120 + 90 + 140 + 86 = 436"
+   },
+   {
+    "claim": "Three equal jars (treat, save, give)",
+    "computed": "₹1,860 ÷ 3 = ₹620 each"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "weekday": "Sunday",
+  "category": 38,
+  "kind": "quiz",
+  "title": "Quiz: 3 Questions on Affording a Trip With Friends",
+  "slug": "quiz-3-questions-trip-with-friends",
+  "excerpt": "Ronnie's friends planned a ₹12,000 trip on his first ₹20,000 pay. Three quick questions, then how he went without borrowing.",
+  "content_html": "<p>All week on Pinterest, Mr. Hoot told the story of <strong>Ronnie's Trip Test</strong>: Ronnie Viel's first pay of ₹20,000 had just landed when his friends planned a trip costing ₹12,000 each. Could he go without breaking his new \"save a tenth first\" habit, and without borrowing? Here is the whole story as a 3-question quiz. Answer first, then check below.</p>\n<p>Ronnie had split his pay like this: ₹2,000 saved first (a tenth), ₹12,000 for needs, ₹3,000 for the family, and ₹3,000 for fun. The trip was two months away, so two more paydays would come before it. But ₹2,500 of this month's fun money was already promised to a friend's party.</p>\n<h2>Question 1</h2>\n<p>By the trip, how much fun money will Ronnie have, and how much short of ₹12,000 is he?</p>\n<p>A. ₹9,000, short by ₹3,000<br>B. ₹6,500, short by ₹5,500<br>C. ₹6,000, short by ₹6,000</p>\n<h2>Question 2</h2>\n<p>His brother Victor offers his credit card for the gap. If the card bill is not paid in full, it can cost about 3% a month, depending on the card. About how much interest is that on ₹5,500 in the first month alone?</p>\n<p>A. ₹55<br>B. ₹165<br>C. ₹1,650</p>\n<h2>Question 3</h2>\n<p>Ronnie suggests a cheaper plan to the group: 2 nights, shared rooms, ₹6,000 each. How much of his fun money is left over?</p>\n<p>A. ₹500<br>B. ₹1,500<br>C. Nothing: he is still short</p>\n<h2>Answers</h2>\n<p><strong>1. B: ₹6,500, short by ₹5,500.</strong> This month's fun money after the party is ₹3,000 − ₹2,500 = ₹500. Two more paydays add ₹3,000 each: ₹500 + ₹3,000 + ₹3,000 = ₹6,500. And ₹12,000 − ₹6,500 = ₹5,500. The trip was 60% of a month's pay, which is why it felt so big.</p>\n<p><strong>2. B: about ₹165.</strong> 3% of ₹5,500 is ₹165, and unpaid card interest keeps compounding: about 3% a month works out to roughly 42.6% a year. Borrowing between brothers also carries a cost that is not on any statement: a favour owed. Ronnie decided on a rule: never borrow for fun.</p>\n<p><strong>3. A: ₹500.</strong> ₹6,500 − ₹6,000 = ₹500. No borrowing, and his savings stay untouched.</p>\n<h2>How the story ended</h2>\n<p>Then the group chat raised the stakes: \"Book by Friday or the price goes up 25%.\" ₹12,000 would become ₹15,000, and Ronnie's gap would grow to ₹8,500. He still would not borrow. Instead he typed the awkward message, deleted it twice, and finally sent it: \"What if we do 2 nights and share rooms? ₹6,000 each.\"</p>\n<p>Three friends said yes. One replied \"Cheapskate 🙄\". Then, the night before payday, a phone sale flashed up: a ₹20,000 phone at 30% off, ₹14,000, \"pay later\". His phone worked fine. He waited.</p>\n<p>The trip happened. Five friends on a beach at sunset, the photo taken on Ronnie's old phone, and yes, the \"cheapskate\" friend came too. The trip was paid from fun money, his saved tenth reached ₹6,000, and he borrowed nothing.</p>\n<p>Mr. Hoot's three lessons:</p>\n<ul>\n<li><strong>Price a plan in months of fun money</strong>, not just in rupees. ₹12,000 was 4 months of Ronnie's fun money.</li>\n<li><strong>Don't borrow for fun.</strong> Interest and favours make a holiday cost more than its price.</li>\n<li><strong>Suggest the cheaper plan.</strong> Good friends adjust, and often someone else was hoping you would say it.</li>\n</ul>\n<h2>What your score means</h2>\n<ul>\n<li><strong>3 out of 3:</strong> you can say yes to friends without saying no to your future.</li>\n<li><strong>2 out of 3:</strong> nearly there. Try pricing your next plan in months of fun money.</li>\n<li><strong>0 or 1:</strong> no problem. Read the answer to Question 1 once more; it is the one that matters most.</li>\n</ul>\n<p>Read how it all began: <a href=\"https://moneyviel.com/learn/smart-money-habits/story-ronnie-first-paycheck-plan/\">Story: Ronnie's First Paycheck Plan</a>.</p>\n<h2>Check your full money health</h2>\n<p>Want to see your whole money picture in two minutes? Take the free <a href=\"https://moneyviel.com/money-tools/money-health-report/\">Money Health Report</a>.</p>\n<p><strong>Quote of the week:</strong> \"A good trip ends with photos, not payments.\"</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "Before saying yes to your next group plan, divide its cost by your monthly fun money. Write down how many months it would take.",
+  "jetpack_message": "Friends plan a ₹12,000 trip. YOUR fun money by then: ₹6,500. What now? 🏖️\n\nRonnie's choice: no borrowing, no dipping into savings. He suggested a ₹6,000 plan instead, and went.\n\n3 quick questions + how the story ended on the blog. Comment your score! 👇\n\n#MoneyViel #PersonalFinance #MoneyQuiz #SavingMoney",
+  "x_caption": "Friends plan a ₹12,000 trip; your fun money by then is ₹6,500. Borrow, dip into savings, or suggest a ₹6,000 plan? Ronnie chose the cheaper plan and went. Your move? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "How do you say yes to friends without saying no to your savings?",
+  "linkedin_bullets": [
+   "Price a plan in months of fun money: ₹12,000 was 4 months of Ronnie's.",
+   "Borrowing the ₹5,500 gap on a card could cost about ₹165 in the first month alone.",
+   "Suggesting a cheaper ₹6,000 plan kept his savings and his friends."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #FirstSalary",
+  "yt_title": "Trip With Friends on a First Salary: Can YOU Get 2/2? #MoneyViel #shorts",
+  "yt_desc_hook": "Trip with friends on a first salary: Ronnie's friends plan a ₹12,000 trip. Two quick questions, then one real choice. Keep score!",
+  "tool_name": "Money Health Report",
+  "tool_path": "moneyviel.com/money-tools/money-health-report",
+  "yt_hashtags": "#FirstSalary #MoneyQuiz",
+  "yt_tags": "trip with friends budget, first salary money tips, how to save money for travel, peer pressure spending, money quiz, budgeting for fun, save money for a trip",
+  "featured": {
+   "title": "Ronnie's Trip Test Quiz",
+   "emoji": "🏖️",
+   "badge": "QUIZ",
+   "lines": "Afford a Trip With|Friends? 3 Questions"
+  },
+  "pinned_question": "Friends' plan costs more than your fun money. Change the plan, or change your budget? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "quiz",
+   "label": "QUIZ",
+   "hook": {
+    "text": "Friends plan a ₹12,000 trip. Can YOU afford it?",
+    "emoji": "🏖️"
+   },
+   "promise": "2 questions + 1 big choice",
+   "scenes": [
+    {
+     "type": "question",
+     "q": "Fun money by the trip: ₹6,500. Trip: ₹12,000. Short by?",
+     "options": [
+      {
+       "t": "₹3,500",
+       "e": "💸"
+      },
+      {
+       "t": "₹5,500",
+       "e": "💸"
+      },
+      {
+       "t": "₹6,500",
+       "e": "💸"
+      }
+     ],
+     "answer": 1,
+     "why": "₹12,000 − ₹6,500 = ₹5,500."
+    },
+    {
+     "type": "question",
+     "q": "Gap on a card at ~3% a month. Month-1 interest?",
+     "options": [
+      {
+       "t": "₹55",
+       "e": "💳"
+      },
+      {
+       "t": "₹165",
+       "e": "💳"
+      },
+      {
+       "t": "₹1,650",
+       "e": "💳"
+      }
+     ],
+     "answer": 1,
+     "why": "3% of ₹5,500 = ₹165. Then it compounds."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Friends' plan costs more than your fun money. You…",
+     "options": [
+      {
+       "t": "Suggest a cheaper plan",
+       "e": "💬"
+      },
+      {
+       "t": "Skip this trip",
+       "e": "🏠"
+      }
+     ],
+     "answer": 0,
+     "why": "Both protect savings. One keeps you on the trip."
+    }
+   ],
+   "end": {
+    "lines": [
+     "2/2? Trip-ready 💪",
+     "1/2? Almost there",
+     "0/2? Save and retry"
+    ],
+    "cta": "Comment your score 👇"
+   }
+  },
+  "mv_tldr": [
+   "Ronnie's fun money by the trip: ₹6,500; trip ₹12,000; gap ₹5,500.",
+   "A card at about 3% a month: ₹165 on ₹5,500 in month 1.",
+   "A cheaper ₹6,000 plan fit, with ₹500 to spare.",
+   "Price plans in months of fun money; don't borrow for fun."
+  ],
+  "mv_try": "Divide your next group plan's cost by your monthly fun money before you say yes.",
+  "mv_quiz": [
+   {
+    "q": "Fun money by the trip is ₹6,500 and the trip costs ₹12,000. How short is Ronnie?",
+    "o": [
+     "₹3,500",
+     "₹5,500",
+     "₹6,500"
+    ],
+    "a": 1,
+    "why": "₹12,000 − ₹6,500 = ₹5,500."
+   },
+   {
+    "q": "A ₹12,000 trip price rises 25% after Friday. What is the new price?",
+    "o": [
+     "₹15,000",
+     "₹12,250",
+     "₹13,000"
+    ],
+    "a": 0,
+    "why": "₹12,000 × 1.25 = ₹15,000."
+   }
+  ],
+  "quora_title": "How do you afford a trip with friends on your first salary?",
+  "quora_lines": [
+   "In this Mr. Hoot story, Ronnie's friends plan a ₹12,000 trip: 60% of his first ₹20,000 pay.",
+   "His fun money by the trip: ₹6,500. Gap: ₹5,500. Borrowing it on a card could cost about ₹165 in month 1 alone.",
+   "He suggested a ₹6,000 plan (2 nights, shared rooms) and went, with ₹500 to spare and savings untouched.",
+   "Price plans in months of fun money, and don't borrow for fun."
+  ],
+  "checks": [
+   {
+    "claim": "Ronnie's split",
+    "computed": "₹2,000 + ₹12,000 + ₹3,000 + ₹3,000 = ₹20,000"
+   },
+   {
+    "claim": "Trip as % of pay",
+    "computed": "₹12,000 ÷ ₹20,000 = 60%"
+   },
+   {
+    "claim": "Fun money by the trip",
+    "computed": "(₹3,000 − ₹2,500) + ₹3,000 + ₹3,000 = ₹6,500"
+   },
+   {
+    "claim": "Gap",
+    "computed": "₹12,000 − ₹6,500 = ₹5,500"
+   },
+   {
+    "claim": "Card interest first month at about 3%",
+    "computed": "3% × ₹5,500 = ₹165"
+   },
+   {
+    "claim": "Price after +25%",
+    "computed": "₹12,000 × 1.25 = ₹15,000; gap ₹8,500"
+   },
+   {
+    "claim": "Cheaper plan spare",
+    "computed": "₹6,500 − ₹6,000 = ₹500"
+   },
+   {
+    "claim": "Saved tenth after 3 paydays",
+    "computed": "3 × ₹2,000 = ₹6,000"
+   },
+   {
+    "claim": "Phone at 30% off",
+    "computed": "₹20,000 × 70% = ₹14,000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "weekday": "Monday",
+  "category": 66,
+  "kind": "myth",
+  "title": "Myth or Fact: Renting Is Throwing Money Away",
+  "slug": "myth-or-fact-renting-is-throwing-money-away",
+  "excerpt": "Mostly a myth. Rent buys a home to live in and flexibility. In a loan's early years, most of each EMI is interest, which builds no ownership either.",
+  "content_html": "<p><strong>Verdict: Mostly a myth.</strong> Rent is not \"thrown away\": it buys you a safe place to live, and the freedom to move. Owning a home has its own costs that build no ownership at all, especially in the early years of a home loan, when most of each EMI is interest.</p>\n<p>Buying a home can be a good goal. But it is a decision about your life and your numbers, not a race to stop \"wasting\" rent.</p>\n<h2>A simple ₹ example</h2>\n<p>Kavya rents a flat for ₹15,000 a month. A similar flat nearby costs ₹60,00,000. Here is what buying might look like, using made-up but realistic numbers. The loan rate is an assumption for learning; real rates differ by lender and change over time.</p>\n<ul>\n<li>Down payment (20%): <strong>₹12,00,000</strong> from savings.</li>\n<li>Home loan: ₹48,00,000 for 20 years at an assumed 8% a year. EMI: <strong>₹40,149</strong> a month.</li>\n<li>In month 1, interest is ₹48,00,000 × 8% ÷ 12 = <strong>₹32,000</strong>. Only ₹8,149 of the EMI repays the loan. That is, about 80% of the first EMI is interest.</li>\n<li>Add maintenance (say ₹3,000) and property tax and home insurance (say ₹1,000 a month).</li>\n</ul>\n<p>So in the first month, the owner pays ₹32,000 + ₹3,000 + ₹1,000 = <strong>₹36,000</strong> that builds no ownership, more than double Kavya's ₹15,000 rent. Over the full 20 years, the interest alone adds up to about ₹48,35,790. And the ₹12,00,000 down payment is no longer available for other goals or emergencies.</p>\n<p>None of this means buying is wrong. The interest share falls every year, and at the end the owner has a home and no rent. It just means \"rent is wasted, EMI is saving\" is too simple.</p>\n<h2>Why the myth feels true</h2>\n<p>Rent leaves your account and you get nothing you can sell later. That feels like a loss. An EMI feels like \"paying for something of mine\". But a large part of every early EMI is the price of borrowing, just as rent is the price of living somewhere.</p>\n<h2>What to do instead</h2>\n<ul>\n<li><strong>Compare like with like:</strong> rent versus the owner's costs that build no ownership (interest, maintenance, tax, insurance), not rent versus the whole EMI.</li>\n<li><strong>Check the basics before buying:</strong> a down payment that does not empty your emergency fund, a stable income, and an EMI that leaves room to save. Many lenders look at how much of your take-home pay goes to EMIs; keep it comfortable for you, not just \"approved\".</li>\n<li><strong>Think about time:</strong> if you may move city or job in a few years, renting keeps you free. If you plan to stay long, owning can make more sense.</li>\n</ul>\n<p>See any loan's full cost with the free <a href=\"https://moneyviel.com/money-tools/emi-calculator/\">EMI Calculator</a> and <a href=\"https://moneyviel.com/money-tools/before-you-borrow/\">Before You Borrow</a> check. For a decision this size, talk to a qualified financial adviser who can look at your whole situation.</p>",
+  "small_step": "Write your rent next to what an owner of your home would pay each month in interest, maintenance and tax. Use the EMI Calculator for the interest part.",
+  "jetpack_message": "Is YOUR rent really thrown away? 🏠\n\nOn a ₹48,00,000 home loan at an assumed 8%, about 80% of the first EMI is interest. Add upkeep and tax: ₹36,000 a month that builds no ownership, vs ₹15,000 rent.\n\nBuying can be great. But 'rent is wasted' is a myth.\n\nRent or buy: what's YOUR plan? 👇\n\n#MoneyViel #PersonalFinance #RentVsBuy #HomeLoan",
+  "x_caption": "'Rent is money thrown away' is mostly a myth. On a ₹48,00,000 loan at an assumed 8%, ~80% of the first EMI is interest. Owner costs that build no ownership: ₹36,000/month vs ₹15,000 rent. Your plan? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "\"Rent is dead money\" is one of the most repeated money myths.",
+  "linkedin_bullets": [
+   "Rent buys a home to live in plus the freedom to move.",
+   "In a 20-year loan's first month (assumed 8%), about 80% of the EMI is interest.",
+   "Compare rent with interest + upkeep + tax, not with the whole EMI."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #HomeLoan",
+  "yt_title": "Rent vs Buy a House: Is Rent Wasted Money? #MoneyViel #shorts",
+  "yt_desc_hook": "Rent vs buy a house: is rent really thrown away? Spot which owner cost builds ownership on a ₹48,00,000 loan (assumed 8%).",
+  "tool_name": "EMI Calculator",
+  "tool_path": "moneyviel.com/money-tools/emi-calculator",
+  "yt_hashtags": "#RentVsBuy #HomeLoan",
+  "yt_tags": "rent vs buy house, is rent a waste of money, rent or buy house india, home loan interest explained, home loan emi breakdown, first home buying tips, renting vs owning",
+  "featured": {
+   "title": "Is Rent Money Thrown Away?",
+   "emoji": "🏠",
+   "badge": "MYTH OR FACT",
+   "lines": "Renting Is Throwing|Money Away?"
+  },
+  "pinned_question": "EMI would be 35% of YOUR pay. Buy now, or rent and save a bigger down payment? 👇",
+  "theme": "everyday money fixes",
+  "short": {
+   "format": "spot",
+   "label": "MYTH OR FACT",
+   "hook": {
+    "text": "Is YOUR rent really thrown away?",
+    "emoji": "🏠"
+   },
+   "promise": "Spot it in 10 seconds",
+   "scenes": [
+    {
+     "type": "spot",
+     "title": "Owner, month 1",
+     "q": "Which line builds ownership?",
+     "lines": [
+      {
+       "t": "Loan interest",
+       "v": "₹32,000"
+      },
+      {
+       "t": "Maintenance",
+       "v": "₹3,000"
+      },
+      {
+       "t": "Tax + insurance",
+       "v": "₹1,000"
+      },
+      {
+       "t": "Loan repaid",
+       "v": "₹8,149"
+      }
+     ],
+     "answer": 3,
+     "why": "Only ₹8,149 builds ownership. Rent here: ₹15,000."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "EMI = 35% of pay. Buy now, or rent longer?",
+     "options": [
+      {
+       "t": "Buy now, own sooner",
+       "e": "🔑"
+      },
+      {
+       "t": "Rent, save more first",
+       "e": "🏢"
+      }
+     ],
+     "answer": 0,
+     "why": "Both work. A safety fund and stable job decide."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Rent is not wasted. It buys a home."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Rent buys a place to live and the freedom to move.",
+   "Assumed 8% loan: about 80% of the first EMI is interest.",
+   "Compare rent with interest + upkeep + tax, not the full EMI.",
+   "Buy when the down payment, job and EMI all feel safe."
+  ],
+  "mv_try": "List your rent beside an owner's monthly interest, upkeep and tax for a home like yours.",
+  "mv_quiz": [
+   {
+    "q": "A ₹48,00,000 loan at an assumed 8% a year. What is the interest in month 1?",
+    "o": [
+     "₹8,000",
+     "₹32,000",
+     "₹40,149"
+    ],
+    "a": 1,
+    "why": "₹48,00,000 × 8% ÷ 12 = ₹32,000."
+   },
+   {
+    "q": "Which owner cost actually builds ownership?",
+    "o": [
+     "Loan interest",
+     "Loan principal repaid",
+     "Maintenance"
+    ],
+    "a": 1,
+    "why": "Only the principal part reduces what you owe."
+   }
+  ],
+  "quora_title": "Is renting really throwing money away?",
+  "quora_lines": [
+   "Mostly a myth: rent buys you a place to live and the freedom to move.",
+   "Example: a ₹48,00,000 home loan at an assumed 8% for 20 years has an EMI of ₹40,149; in month 1, ₹32,000 of it is interest.",
+   "Add upkeep and tax and the owner pays about ₹36,000 a month that builds no ownership, vs ₹15,000 rent.",
+   "Buying can still be a great goal; decide on stability, down payment and a comfortable EMI."
+  ],
+  "checks": [
+   {
+    "claim": "Down payment and loan",
+    "computed": "20% of ₹60,00,000 = ₹12,00,000; loan ₹48,00,000"
+   },
+   {
+    "claim": "EMI at assumed 8% for 20 years",
+    "computed": "₹40,149 a month"
+   },
+   {
+    "claim": "Month 1 interest",
+    "computed": "₹48,00,000 × 8% ÷ 12 = ₹32,000"
+   },
+   {
+    "claim": "Month 1 principal",
+    "computed": "₹40,149 − ₹32,000 = ₹8,149"
+   },
+   {
+    "claim": "Interest share of first EMI",
+    "computed": "₹32,000 ÷ ₹40,149 ≈ 80%"
+   },
+   {
+    "claim": "Owner costs that build no ownership, month 1",
+    "computed": "₹32,000 + ₹3,000 + ₹1,000 = ₹36,000"
+   },
+   {
+    "claim": "Total interest over 20 years",
+    "computed": "₹40,149 × 240 − ₹48,00,000 ≈ ₹48,35,790"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "weekday": "Tuesday",
+  "category": 66,
+  "kind": "story",
+  "title": "Story: Grandpa Soren's 'Account Freeze' Call",
+  "slug": "story-grandpa-soren-account-freeze-call",
+  "excerpt": "A caller said Grandpa Soren's account would freeze in 10 minutes unless he read out a code. One rule saved his savings: hang up, call back.",
+  "content_html": "<p><em>From Mr. Hoot's Money Stories.</em></p>\n<p>Grandpa Soren was halfway through his morning tea when the phone rang. A calm, polite voice: \"Good morning, Mr. Viel. This is your bank's security team. We've seen a suspicious login on your account. To protect it, we must freeze it within the next 10 minutes.\"</p>\n<p>Soren put down his cup. His account held <strong>₹480,000</strong>, most of what he and Rosa had saved over a lifetime.</p>\n<h2>The pressure</h2>\n<p>\"Don't worry, sir,\" the voice went on. \"We have just sent a code to your phone. Read it to me and we will secure your account at once.\" The caller even knew his full name and the last four digits of his card. That made it feel real.</p>\n<p>The message arrived. Soren's finger hovered over it. \"Only a few minutes left, sir,\" said the voice, a little faster now.</p>\n<p>Mr. Hoot has seen this moment many times. \"A real emergency gives you time to think,\" he says. \"A fake one takes it away.\"</p>\n<h2>The turning point</h2>\n<p>Then Soren remembered the family group chat. Last week, his grandson Ronnie had warned everyone about a stranger who asked him for money to \"unlock\" easy tasks: \"If anyone asks for money or a code in a hurry, stop and show someone first.\"</p>\n<p>Soren took a breath. \"I'll call my bank back myself,\" he said, and hung up.</p>\n<p>He turned his bank card over, dialled the number printed on the back, and waited in the queue. The bank's real team checked: no suspicious login, no freeze. \"We never ask customers to read out a code,\" the bank said. \"Please report the call.\" He also reported it on his country's official cyber-fraud channel (in India, the national helpline 1930).</p>\n<p>That evening Rosa made him a second cup of tea, and Soren told the whole family, a little embarrassed. Nia hugged him. \"You did the smart thing, Grandpa. You hung up.\"</p>\n<h2>Mr. Hoot's 3 lessons</h2>\n<ul>\n<li><strong>No real bank asks you to read out a code, PIN or password.</strong> That code is the key to your account; whoever has it can move your money.</li>\n<li><strong>Urgency is the red flag.</strong> \"Only 10 minutes\" is there to stop you thinking. Knowing your name or card digits proves nothing: scammers often have bits of leaked data.</li>\n<li><strong>Hang up and call back</strong> on the number on your card, statement or the bank's official website. Never use a number the caller gives you.</li>\n</ul>\n<h2>Try this today</h2>\n<p>Sit with the oldest and youngest people in your family for five minutes. Agree one family rule: \"No codes on calls, ever. Hang up, call back, tell someone.\" Write the bank's official number on a card by the phone.</p>\n<p>Check your family's money safety and more with the free <a href=\"https://moneyviel.com/money-tools/money-health-report/\">Money Health Report</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "Write your bank's official phone number (from the back of your card) on a note by the phone, and share the \"no codes on calls\" rule with an older relative.",
+  "jetpack_message": "\"Your account freezes in 10 minutes. Read us the code.\" Would YOU? ⏰\n\nGrandpa Soren almost did. Then he hung up and called the number on his card. No freeze. It was a scam.\n\nRule: no real bank asks for a code on a call. Share this with your parents 👇\n\n#MoneyViel #PersonalFinance #ScamAlert #FraudAwareness",
+  "x_caption": "\"Your account freezes in 10 minutes. Read us the code.\" Grandpa Soren hung up and called the number on his card: no freeze, just a scam. No real bank asks for a code on a call. Share with your parents. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "\"Read us the code to secure your account.\" That one sentence empties savings every day.",
+  "linkedin_bullets": [
+   "No real bank asks you to read out a code, PIN or password.",
+   "Urgency and \"we know your card digits\" are pressure tricks, not proof.",
+   "Hang up and call back on the number printed on your card."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #ScamAwareness",
+  "yt_title": "Bank Call Scam Story: What Should Grandpa Do? #MoneyViel #shorts",
+  "yt_desc_hook": "A bank call scam story: a caller says Grandpa Soren's account freezes in 10 minutes unless he reads out a code. What would YOU do?",
+  "tool_name": "Money Health Report",
+  "tool_path": "moneyviel.com/money-tools/money-health-report",
+  "yt_hashtags": "#ScamAlert #FraudAwareness",
+  "yt_tags": "bank call scam, fake bank call, otp scam, account freeze scam, scam calls to elderly, how to spot a phone scam, scam awareness",
+  "featured": {
+   "title": "Grandpa Soren's 'Account Freeze' Call",
+   "emoji": "📞",
+   "badge": "STORY",
+   "lines": "Grandpa Soren's|'Account Freeze' Call"
+  },
+  "pinned_question": "Nearly fooled by a scam: tell the family, or keep it quiet? What would YOU do? 👇",
+  "theme": "scams and safety",
+  "short": {
+   "format": "chat",
+   "label": "STORY",
+   "hook": {
+    "text": "\"Your account freezes in 10 minutes.\"",
+    "emoji": "📞"
+   },
+   "promise": "Make the smart move",
+   "scenes": [
+    {
+     "type": "chat",
+     "bubbles": [
+      {
+       "from": "them",
+       "t": "Bank security: suspicious login ⚠️"
+      },
+      {
+       "from": "them",
+       "t": "Read us the code we sent 🔢"
+      },
+      {
+       "from": "them",
+       "t": "Only 10 minutes left, sir! ⏰"
+      }
+     ],
+     "q": "What should Soren do?",
+     "options": [
+      {
+       "t": "Read the code fast",
+       "e": "🔢"
+      },
+      {
+       "t": "Ask them to wait",
+       "e": "⏳"
+      },
+      {
+       "t": "Hang up, call bank",
+       "e": "📞"
+      }
+     ],
+     "answer": 2,
+     "why": "No real bank asks for a code. Call back yourself."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Nearly fooled. Tell the family, or keep quiet?",
+     "options": [
+      {
+       "t": "Tell them, warn others",
+       "e": "📣"
+      },
+      {
+       "t": "Keep it private",
+       "e": "🤐"
+      }
+     ],
+     "answer": 0,
+     "why": "Both are human. Sharing helps the next person."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Got it? Scam-smart 💪",
+     "Share with your parents"
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "No real bank asks you to read out a code, PIN or password.",
+   "Urgency is the red flag: \"only 10 minutes\" stops you thinking.",
+   "Knowing your name or card digits proves nothing.",
+   "Hang up and call back on the number on your card."
+  ],
+  "mv_try": "Write your bank's official number by the phone and tell one older relative: \"No codes on calls.\"",
+  "mv_quiz": [
+   {
+    "q": "A caller from \"your bank\" asks you to read out the code they just sent. What is it?",
+    "o": [
+     "A normal security step",
+     "A scam: never share it",
+     "Fine if they know your name"
+    ],
+    "a": 1,
+    "why": "Real banks never ask you to read out a code."
+   },
+   {
+    "q": "Which number should you call to check?",
+    "o": [
+     "The one the caller gives",
+     "The number on your card",
+     "The number in the text message"
+    ],
+    "a": 1,
+    "why": "Only use official numbers you find yourself."
+   }
+  ],
+  "quora_title": "A caller says your bank account will freeze unless you read out a code. What do you do?",
+  "quora_lines": [
+   "In this Mr. Hoot story, a caller tells Grandpa Soren his account freezes in 10 minutes unless he reads out a code.",
+   "He hangs up and calls the number on his card: no freeze. It was a scam.",
+   "No real bank asks you to read out a code, PIN or password, and knowing your card digits proves nothing.",
+   "Hang up, call back on an official number, and report the call."
+  ],
+  "checks": [
+   {
+    "claim": "Savings at risk (illustrative)",
+    "computed": "₹480,000"
+   },
+   {
+    "claim": "Deadline the caller set",
+    "computed": "10 minutes"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "weekday": "Wednesday",
+  "category": 38,
+  "kind": "guide",
+  "title": "50/30/20 Rule Explained With an Indian Example",
+  "slug": "50-30-20-rule-indian-example",
+  "excerpt": "Split take-home pay: 50% needs, 30% wants, 20% savings. On ₹40,000: ₹20,000, ₹12,000 and ₹8,000. Adjust it when rent is high.",
+  "content_html": "<p>The <strong>50/30/20 rule</strong> is a simple way to budget: put about 50% of your take-home pay towards needs, 30% towards wants, and 20% towards savings and paying off debt. On a take-home pay of ₹40,000, that is ₹20,000 for needs, ₹12,000 for wants and ₹8,000 for savings.</p>\n<p>It is a starting point, not a law. In many Indian cities rent alone pushes needs above 50%, so the smart move is to adjust the split while protecting the savings part.</p>\n<h2>What counts as needs, wants and savings</h2>\n<ul>\n<li><strong>Needs (50%):</strong> things you must pay to live and work: rent or home EMI, groceries, electricity, water, gas, phone and internet, school fees, transport to work, insurance premiums, and the minimum payments on any loans.</li>\n<li><strong>Wants (30%):</strong> things that make life nicer but can be cut: eating out, food delivery, shopping, subscriptions, trips, gadgets and hobbies.</li>\n<li><strong>Savings and debt (20%):</strong> your emergency fund, money for goals, long-term saving such as a monthly SIP, and paying more than the minimum on loans or card balances.</li>\n</ul>\n<p>Use <strong>take-home pay</strong> (what lands in your account after tax and deductions), not your salary on paper.</p>\n<h2>A worked example on ₹40,000</h2>\n<p>Rahul takes home ₹40,000 a month. The textbook split is:</p>\n<ul>\n<li>Needs: 50% = <strong>₹20,000</strong></li>\n<li>Wants: 30% = <strong>₹12,000</strong></li>\n<li>Savings: 20% = <strong>₹8,000</strong></li>\n</ul>\n<p>But Rahul lives in a big city. His needs are rent ₹14,000, groceries ₹6,000, transport ₹2,500 and bills ₹2,000: ₹24,500 in all, which is 61.2% of his pay.</p>\n<p>So he keeps savings at ₹8,000 (20%) and lets wants shrink: ₹40,000 − ₹24,500 − ₹8,000 = <strong>₹7,500</strong> for wants, about 18.8%. His real split is roughly 61/19/20. That still works. The rule bent where it had to, and the savings did not.</p>\n<p>Kept up for a year, ₹8,000 a month is ₹96,000. If his needs settle at ₹20,000 a month, an emergency fund of 6 months of needs (₹1,20,000) would take about 15 months at that pace.</p>\n<h2>When 50/30/20 doesn't fit</h2>\n<ul>\n<li><strong>Needs above 50%:</strong> common with high rent or a small salary. Try 60/20/20 or 70/20/10, and look for one need you can lower (a cheaper plan, shared rent, a different commute).</li>\n<li><strong>Small take-home pay:</strong> on ₹20,000, even 10% (₹2,000) is a real start. The habit matters more than the percentage.</li>\n<li><strong>Costly debt:</strong> if you carry credit card balances, put more of the 20% towards clearing them first; card interest usually costs far more than savings earn.</li>\n<li><strong>Bonus or raise:</strong> send most of the increase to savings before your lifestyle grows into it.</li>\n</ul>\n<h2>Common mistakes</h2>\n<ul>\n<li><strong>Calling wants \"needs\".</strong> A phone plan is a need; the most expensive plan usually is not. Be honest when you mark each line.</li>\n<li><strong>Saving what is left at the end of the month.</strong> Usually nothing is left. Move the savings part on salary day, before spending starts.</li>\n<li><strong>Forgetting yearly bills.</strong> Insurance renewals, school fees and festival costs belong in the plan too: divide each by 12 and set that amount aside monthly.</li>\n<li><strong>Giving up after one bad month.</strong> A wedding, a repair or a hospital visit can break any budget for a month. Restart next month; the rule is a guide for the year, not a test you pass or fail.</li>\n</ul>\n<h2>Your 50/30/20 checklist</h2>\n<ol>\n<li>Find your exact take-home pay from your last salary credit.</li>\n<li>List last month's spending from your bank statement.</li>\n<li>Mark each item N (need), W (want) or S (saving).</li>\n<li>Add up each group and work out its percentage.</li>\n<li>Decide your target split (50/30/20 or an adjusted one).</li>\n<li>On salary day, move the savings amount first, before you spend.</li>\n<li>Check again after 3 months and adjust.</li>\n</ol>\n<h2>Quick answers</h2>\n<p><strong>Is the 50/30/20 rule on gross salary or take-home pay?</strong><br>Take-home pay: the amount that actually reaches your account.</p>\n<p><strong>Do EMIs count as needs?</strong><br>Minimum payments on loans count as needs. Anything extra you pay to clear debt faster counts in the 20% savings-and-debt part.</p>\n<p><strong>What if I can't save 20%?</strong><br>Start with what you can, even 5–10%, and raise it by 1–2% every few months or with each raise.</p>\n<p>Test your budget in a game with <a href=\"https://moneyviel.com/money-tools/budget-boss/\">Budget Boss</a>, and work out your safety net with the <a href=\"https://moneyviel.com/money-tools/emergency-fund-calculator/\">Emergency Fund Calculator</a>. More reading: <a href=\"https://moneyviel.com/learn/articles/monthly-budget-25000-salary/\">How to Make a Monthly Budget on a ₹25,000 Salary</a> and <a href=\"https://moneyviel.com/learn/smart-money-habits/myth-or-fact-you-need-a-big-salary-to-start-saving/\">Myth or Fact: You Need a Big Salary to Start Saving</a>. For personal investment decisions, speak to a SEBI-registered investment adviser.</p>",
+  "small_step": "Open last month's bank statement and mark each spend N, W or S. Add up the three groups and see how close you are to 50/30/20.",
+  "jetpack_message": "Does YOUR salary follow the 50/30/20 rule? 💰\n\n50% needs, 30% wants, 20% savings. On ₹40,000: ₹20,000 / ₹12,000 / ₹8,000.\n\nRent too high? Bend the wants, protect the savings. Rahul's real split: 61/19/20.\n\nWhat's YOUR split? 👇\n\n#MoneyViel #PersonalFinance #Budgeting #503020Rule",
+  "x_caption": "50/30/20 rule: 50% needs, 30% wants, 20% savings. On ₹40,000 take-home: ₹20,000 / ₹12,000 / ₹8,000. Rent too high? Let wants shrink, keep the 20%. What's your split? #MoneyViel #PersonalFinance",
+  "linkedin_hook": "The 50/30/20 rule is the simplest budget there is, and it bends without breaking.",
+  "linkedin_bullets": [
+   "On ₹40,000 take-home: ₹20,000 needs, ₹12,000 wants, ₹8,000 savings.",
+   "City rent can push needs to 61.2%: shrink wants, protect savings.",
+   "Small pay? Start at 10% and raise it with every raise."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Budgeting",
+  "yt_title": "50 30 20 Rule Explained: Guess YOUR Savings Amount #MoneyViel #shorts",
+  "yt_desc_hook": "The 50 30 20 rule explained with an Indian example: on ₹40,000 take-home, how much goes to savings? Guess, then make one real choice.",
+  "tool_name": "Budget Boss",
+  "tool_path": "moneyviel.com/money-tools/budget-boss",
+  "yt_hashtags": "#Budgeting #503020Rule",
+  "yt_tags": "50 30 20 rule, 50 30 20 rule explained, 50 30 20 rule india, how to budget salary, budgeting for beginners, needs wants savings, monthly budget plan",
+  "featured": {
+   "title": "50/30/20 Rule Explained",
+   "emoji": "💰",
+   "badge": "GUIDE",
+   "lines": "The 50/30/20 Rule|With an Indian Example"
+  },
+  "pinned_question": "Needs take 60% of YOUR pay. Cut wants, or save less for now? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "guess",
+   "label": "GUIDE",
+   "hook": {
+    "text": "Does YOUR salary follow 50/30/20?",
+    "emoji": "💰"
+   },
+   "promise": "Guess the savings part",
+   "scenes": [
+    {
+     "type": "guess",
+     "q": "Take-home ₹40,000. 50/30/20 savings part?",
+     "options": [
+      "₹4,000",
+      "₹8,000",
+      "₹12,000"
+     ],
+     "answer": 1,
+     "value": 8000,
+     "prefix": "₹",
+     "why": "20% of ₹40,000 = ₹8,000. Needs ₹20,000, wants ₹12,000."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Rent pushes needs to 61%. What gives?",
+     "options": [
+      {
+       "t": "Cut wants, keep 20%",
+       "e": "✂️"
+      },
+      {
+       "t": "Save 10% for now",
+       "e": "🐢"
+      }
+     ],
+     "answer": 0,
+     "why": "Both can work. Keep saving something every month."
+    }
+   ],
+   "end": {
+    "lines": [
+     "50 needs · 30 wants · 20 savings"
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "50% needs, 30% wants, 20% savings, on take-home pay.",
+   "On ₹40,000: ₹20,000 needs, ₹12,000 wants, ₹8,000 savings.",
+   "High rent? Let wants shrink first and protect savings.",
+   "Small pay? Start at 10% and raise it with each raise."
+  ],
+  "mv_try": "Mark last month's spends N, W or S and add up each group.",
+  "mv_quiz": [
+   {
+    "q": "Take-home pay is ₹40,000. Under 50/30/20, how much goes to savings?",
+    "o": [
+     "₹4,000",
+     "₹8,000",
+     "₹12,000"
+    ],
+    "a": 1,
+    "why": "20% of ₹40,000 = ₹8,000."
+   },
+   {
+    "q": "Minimum EMI payments on a loan count as…",
+    "o": [
+     "Needs",
+     "Wants",
+     "Savings"
+    ],
+    "a": 0,
+    "why": "Minimum payments must be paid, so they are needs."
+   }
+  ],
+  "quora_title": "What is the 50/30/20 rule, with an Indian example?",
+  "quora_lines": [
+   "Split take-home pay: about 50% needs, 30% wants, 20% savings and extra debt payments.",
+   "On ₹40,000: ₹20,000 needs, ₹12,000 wants, ₹8,000 savings.",
+   "In a big city, rent can push needs to 61.2%; keep savings at 20% and let wants shrink to about 18.8%.",
+   "On a small salary, start at 10% and raise it with every raise."
+  ],
+  "checks": [
+   {
+    "claim": "50/30/20 on ₹40,000 take-home",
+    "computed": "₹20,000 + ₹12,000 + ₹8,000 = ₹40,000"
+   },
+   {
+    "claim": "Metro needs",
+    "computed": "14,000 + 6,000 + 2,500 + 2,000 = ₹24,500 = 61.2% of ₹40,000"
+   },
+   {
+    "claim": "Keep 20% savings, wants become",
+    "computed": "₹40,000 − ₹24,500 − ₹8,000 = ₹7,500 (18.8%)"
+   },
+   {
+    "claim": "10% of ₹20,000",
+    "computed": "₹2,000"
+   },
+   {
+    "claim": "Savings in a year",
+    "computed": "₹8,000 × 12 = ₹96,000"
+   },
+   {
+    "claim": "6 months of needs; months to build at ₹8,000",
+    "computed": "₹20,000 × 6 = ₹1,20,000; ₹1,20,000 ÷ ₹8,000 = 15"
+   }
+  ]
+ }
+]

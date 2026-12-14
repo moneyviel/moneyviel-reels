@@ -1,0 +1,69 @@
+{
+ "format": "chat",
+ "label": "STORY",
+ "hook": {
+  "text": "\"Your account freezes in 10 minutes.\"",
+  "emoji": "📞"
+ },
+ "promise": "Make the smart move",
+ "scenes": [
+  {
+   "type": "chat",
+   "bubbles": [
+    {
+     "from": "them",
+     "t": "Bank security: suspicious login ⚠️"
+    },
+    {
+     "from": "them",
+     "t": "Read us the code we sent 🔢"
+    },
+    {
+     "from": "them",
+     "t": "Only 10 minutes left, sir! ⏰"
+    }
+   ],
+   "q": "What should Soren do?",
+   "options": [
+    {
+     "t": "Read the code fast",
+     "e": "🔢"
+    },
+    {
+     "t": "Ask them to wait",
+     "e": "⏳"
+    },
+    {
+     "t": "Hang up, call bank",
+     "e": "📞"
+    }
+   ],
+   "answer": 2,
+   "why": "No real bank asks for a code. Call back yourself."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Nearly fooled. Tell the family, or keep quiet?",
+   "options": [
+    {
+     "t": "Tell them, warn others",
+     "e": "📣"
+    },
+    {
+     "t": "Keep it private",
+     "e": "🤐"
+    }
+   ],
+   "answer": 0,
+   "why": "Both are human. Sharing helps the next person."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Got it? Scam-smart 💪",
+   "Share with your parents"
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

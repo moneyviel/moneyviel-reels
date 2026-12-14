@@ -1,0 +1,48 @@
+{
+ "format": "guess",
+ "label": "MONEY WORD",
+ "hook": {
+  "text": "Can YOU guess what ₹10,000 becomes?",
+  "emoji": "⏳"
+ },
+ "promise": "Guess the 10-year total",
+ "scenes": [
+  {
+   "type": "guess",
+   "q": "₹10,000 grows 8% a year (assumed). After 10 years?",
+   "options": [
+    "₹18,000",
+    "₹21,589",
+    "₹80,000"
+   ],
+   "answer": 1,
+   "value": 21589,
+   "prefix": "₹",
+   "why": "Interest earns interest. Simple interest gives only ₹18,000."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Spare ₹2,000 a month. Prepay the home loan, or save?",
+   "options": [
+    {
+     "t": "Prepay the loan",
+     "e": "🏠"
+    },
+    {
+     "t": "Save it every month",
+     "e": "🌱"
+    }
+   ],
+   "answer": 0,
+   "why": "Both use compounding: one cuts interest, one grows money."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Time is the secret ingredient ⏳",
+   "Save this for later"
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

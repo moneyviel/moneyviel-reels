@@ -1,0 +1,76 @@
+{
+ "format": "quiz",
+ "label": "QUIZ",
+ "hook": {
+  "text": "Friends plan a ₹12,000 trip. Can YOU afford it?",
+  "emoji": "🏖️"
+ },
+ "promise": "2 questions + 1 big choice",
+ "scenes": [
+  {
+   "type": "question",
+   "q": "Fun money by the trip: ₹6,500. Trip: ₹12,000. Short by?",
+   "options": [
+    {
+     "t": "₹3,500",
+     "e": "💸"
+    },
+    {
+     "t": "₹5,500",
+     "e": "💸"
+    },
+    {
+     "t": "₹6,500",
+     "e": "💸"
+    }
+   ],
+   "answer": 1,
+   "why": "₹12,000 − ₹6,500 = ₹5,500."
+  },
+  {
+   "type": "question",
+   "q": "Gap on a card at ~3% a month. Month-1 interest?",
+   "options": [
+    {
+     "t": "₹55",
+     "e": "💳"
+    },
+    {
+     "t": "₹165",
+     "e": "💳"
+    },
+    {
+     "t": "₹1,650",
+     "e": "💳"
+    }
+   ],
+   "answer": 1,
+   "why": "3% of ₹5,500 = ₹165. Then it compounds."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Friends' plan costs more than your fun money. You…",
+   "options": [
+    {
+     "t": "Suggest a cheaper plan",
+     "e": "💬"
+    },
+    {
+     "t": "Skip this trip",
+     "e": "🏠"
+    }
+   ],
+   "answer": 0,
+   "why": "Both protect savings. One keeps you on the trip."
+  }
+ ],
+ "end": {
+  "lines": [
+   "2/2? Trip-ready 💪",
+   "1/2? Almost there",
+   "0/2? Save and retry"
+  ],
+  "cta": "Comment your score 👇"
+ }
+}

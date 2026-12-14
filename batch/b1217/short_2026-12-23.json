@@ -1,0 +1,47 @@
+{
+ "format": "guess",
+ "label": "GUIDE",
+ "hook": {
+  "text": "Does YOUR salary follow 50/30/20?",
+  "emoji": "💰"
+ },
+ "promise": "Guess the savings part",
+ "scenes": [
+  {
+   "type": "guess",
+   "q": "Take-home ₹40,000. 50/30/20 savings part?",
+   "options": [
+    "₹4,000",
+    "₹8,000",
+    "₹12,000"
+   ],
+   "answer": 1,
+   "value": 8000,
+   "prefix": "₹",
+   "why": "20% of ₹40,000 = ₹8,000. Needs ₹20,000, wants ₹12,000."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Rent pushes needs to 61%. What gives?",
+   "options": [
+    {
+     "t": "Cut wants, keep 20%",
+     "e": "✂️"
+    },
+    {
+     "t": "Save 10% for now",
+     "e": "🐢"
+    }
+   ],
+   "answer": 0,
+   "why": "Both can work. Keep saving something every month."
+  }
+ ],
+ "end": {
+  "lines": [
+   "50 needs · 30 wants · 20 savings"
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}
