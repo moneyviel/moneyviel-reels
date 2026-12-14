@@ -58,8 +58,14 @@ Channel: **@moneyvielkids** (UCZmZj7a0pktCih6UgiNkJqA), Made for Kids. Audience:
 | 27 | Sikka's Coin Puzzle 🧩 | Different coins, same amount | 10 + 10 + 5 = 25 | Only 5s: 5 × 5 = 25 |
 | 28 | The Wait-and-See List 📝 | Wait before you buy | 15 + 25 + 10 = 50 > 30 | A week later only the kite: 30 − 25 = 5 |
 | 29 | The Hole in the Pocket 👖 | Keep coins in a safe place | 40 − 5 − 5 − 5 = 25 | Pocket or safe at home → home |
-| 30 | The Gift Budget 🎁 | Budget for gifts (planned next; Ep 29 teases it) | — | — |
-(Ep 16–22 specs: tools/kids/episodes_src2.py, scheduled 3–9 Dec 2026. Ep 23–29: tools/kids/episodes_src3.py, 10–16 Dec 2026; payloads `python3 tools/kids/build_kids_payloads.py episodes_src3`.)
+| 30 | The Gift Budget 🎁 | Budget for gifts | 40 ÷ 4 = 10 each | Toy 15 → 40 − 15 = 25 < 30 → keep it at 10 + a drawn card |
+| 31 | Helping Hands ⛄ | Earning by helping (do it well) | 3 jobs × 5 = 15 a day | Rushed, water spilled → do it well; 15 + 15 = 30 |
+| 32 | The Warm Scarf 🧣 | Needs first, then wants | 20 + 25 = 45 > 30 | Scarf first → 30 − 20 = 10 left |
+| 33 | Piggu's Coin Diary 📒 | Write down what you spend | 5 + 10 + 5 = 20 (30 − 20 = 10) | Snacks 5 + 5 = 10 → write it down |
+| 34 | The Team Jar 🤝 | Saving together, sharing fairly | 20 + 20 = 40 | 60 ÷ 10 = 6 turns → 3 each |
+| 35 | Piggu Adds It Up ✅ | Add it up before you pay | 12 + 8 = 20 ≤ 25 | Stickers 10: 30 > 25 → put one back |
+| 36 | The Strong Pencil ✏️ | Cheap can cost more | 3 × 5 = 15 | Strong pencil 10 lasts 3 weeks → 5 saved; next: festive winter special (Thu 24 Dec) |
+(Ep 16–22 specs: tools/kids/episodes_src2.py, scheduled 3–9 Dec 2026. Ep 23–29: tools/kids/episodes_src3.py, 10–16 Dec 2026; payloads `python3 tools/kids/build_kids_payloads.py episodes_src3`. Ep 30–36: tools/kids/episodes_src4.py, 17–23 Dec 2026.)
 After Ep 16: continue with new stories on the same lesson list (saving goal, earning, needs vs wants, sharing, comparing, budgeting, waiting, taking care), with fresh situations (school fair, rainy-day jar, birthday party, garden, picnic, festival lights, snow day, beach trip).
 
 ## Global and festivals
