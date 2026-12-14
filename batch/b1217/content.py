@@ -147,7 +147,7 @@ ITEMS.append(dict(
   end=dict(emoji='🗓️', lines=['52 boxes. One small step a week.'], cta='Comment A or B 👇')),
  mv_tldr=[f'Save {r(step)} in week 1 and add {r(step)} a week: {r(total10)} by week 52.', 'Pick a step whose last week you could still manage.', 'Keep the money apart from spending money.', f'Heavy December? Run it backwards or save {r(flat)} flat.'],
  mv_try=f'Draw a 52-box chart, write {r(step)} in box 1 and set a Friday reminder.',
- mv_quiz=[{'q': f'You save {r(step)} in week 1 and add {r(step)} every week. What is the total after 52 weeks?', 'o': [r(last10), r(total10), r(step * weeks)], 'a': 1, 'why': f'{r(step)} × (1 + 2 + … + 52) = {r(total10)}.'},
+ mv_quiz=[{'q': f'You save {r(step)} in week 1 and add {r(step)} every week. What is the total after 52 weeks?', 'o': [r(last10), r(total10), r(2 * total10)], 'a': 1, 'why': f'{r(step)} × (1 + 2 + … + 52) = {r(total10)}.'},
           {'q': f'You want the same {r(total10)} but an even amount every week. How much a week?', 'o': [r(flat), r(last10), r(step)], 'a': 0, 'why': f'{r(total10)} ÷ 52 = {r(flat)}.'}],
  quora_title=f'Could you save {r(total10)} in 2027 starting with just {r(step)}?',
  quora_lines=[f'The 52-week idea: save {r(step)} in week 1, then add {r(step)} each week, up to {r(last10)} in week 52.', f'That adds up to {r(total10)} by the end of the year.', 'Pick a step whose LAST week you could still afford, and keep the money in a separate place.', f'December weeks are the heaviest, so you can run it backwards or save a flat {r(flat)} a week.'],
@@ -250,7 +250,7 @@ ITEMS.append(dict(
  date='2026-12-20', weekday='Sunday', category=38, kind='quiz',
  title='Quiz: 3 Questions on Affording a Trip With Friends', slug='quiz-3-questions-trip-with-friends',
  excerpt=f'Ronnie\'s friends planned a {g(trip)} trip on his first {g(pay)} pay. Three quick questions, then how he went without borrowing.',
- content_html=f"""<p>All week on Pinterest, Mr. Hoot told the story of <strong>Ronnie's Trip Test</strong>: Ronnie Viel's first pay of {g(pay)} had just landed when his friends planned a trip costing {g(trip)} each. Could he go without breaking his new "save a tenth first" habit, and without borrowing? Here is the whole story as a 3-question quiz. Answer first, then check below.</p>
+ content_html=f"""<p>All week on Pinterest, Mr. Hoot told the story of <strong>Ronnie's Trip Test</strong>: Ronnie Viel's first pay of {g(pay)} had just landed when his friends planned a trip costing {g(trip)} each. Could he go without breaking his new "save a tenth first" habit, and without borrowing? Answer first, then check below.</p>
 <p>Ronnie had split his pay like this: {g(save_p)} saved first (a tenth), {g(needs)} for needs, {g(fam)} for the family, and {g(fun)} for fun. The trip was two months away, so two more paydays would come before it. But {g(party)} of this month's fun money was already promised to a friend's party.</p>
 <h2>Question 1</h2>
 <p>By the trip, how much fun money will Ronnie have, and how much short of {g(trip)} is he?</p>
@@ -274,12 +274,6 @@ ITEMS.append(dict(
 <li><strong>Price a plan in months of fun money</strong>, not just in rupees. {g(trip)} was 4 months of Ronnie's fun money.</li>
 <li><strong>Don't borrow for fun.</strong> Interest and favours make a holiday cost more than its price.</li>
 <li><strong>Suggest the cheaper plan.</strong> Good friends adjust, and often someone else was hoping you would say it.</li>
-</ul>
-<h2>What your score means</h2>
-<ul>
-<li><strong>3 out of 3:</strong> you can say yes to friends without saying no to your future.</li>
-<li><strong>2 out of 3:</strong> nearly there. Try pricing your next plan in months of fun money.</li>
-<li><strong>0 or 1:</strong> no problem. Read the answer to Question 1 once more; it is the one that matters most.</li>
 </ul>
 <p>Read how it all began: <a href="https://moneyviel.com/learn/smart-money-habits/story-ronnie-first-paycheck-plan/">Story: Ronnie's First Paycheck Plan</a>.</p>
 <h2>Check your full money health</h2>
@@ -404,10 +398,10 @@ ITEMS.append(dict(
 <p>The message arrived. Soren's finger hovered over it. "Only a few minutes left, sir," said the voice, a little faster now.</p>
 <p>Mr. Hoot has seen this moment many times. "A real emergency gives you time to think," he says. "A fake one takes it away."</p>
 <h2>The turning point</h2>
-<p>Then Soren remembered the family group chat. Last week, his grandson Ronnie had warned everyone about a stranger who asked him for money to "unlock" easy tasks: "If anyone asks for money or a code in a hurry, stop and show someone first."</p>
+<p>Then Soren remembered the family group chat. Last week, his son Ronnie had warned everyone about a stranger who asked him for money to "unlock" easy tasks: "If anyone asks for money or a code in a hurry, stop and show someone first."</p>
 <p>Soren took a breath. "I'll call my bank back myself," he said, and hung up.</p>
-<p>He turned his bank card over, dialled the number printed on the back, and waited in the queue. The bank's real team checked: no suspicious login, no freeze. "We never ask customers to read out a code," the bank said. "Please report the call." He also reported it on his country's official cyber-fraud channel (in India, the national helpline 1930).</p>
-<p>That evening Rosa made him a second cup of tea, and Soren told the whole family, a little embarrassed. Nia hugged him. "You did the smart thing, Grandpa. You hung up."</p>
+<p>He turned his bank card over, dialled the number printed on the back, and waited in the queue. The bank's real team checked: no suspicious login, no freeze. "We never ask customers to read out a code," the bank said. "Please report the call." He also reported the call to the official cyber-fraud helpline where he lives.</p>
+<p>That evening Rosa made him a second cup of tea, and Soren told the whole family, a little embarrassed. Nia hugged him. "You did the smart thing, Dad. You hung up."</p>
 <h2>Mr. Hoot's 3 lessons</h2>
 <ul>
 <li><strong>No real bank asks you to read out a code, PIN or password.</strong> That code is the key to your account; whoever has it can move your money.</li>
@@ -453,19 +447,20 @@ nd, wt, sv = take * 50 // 100, take * 30 // 100, take * 20 // 100
 assert (nd, wt, sv) == (20000, 12000, 8000) and nd + wt + sv == take
 metro = dict(rent=14000, groceries=6000, transport=2500, bills=2000)
 m_needs = sum(metro.values()); assert m_needs == 24500
-m_pct = round(m_needs * 100 / take, 1); assert m_pct == 61.2
+m_pct = round(m_needs * 100 / take, 2); assert m_pct == 61.25
+m_pct_r = round(m_needs * 100 / take); assert m_pct_r == 61
 adj_w = take - m_needs - sv; assert adj_w == 7500
 adj_w_pct = round(adj_w * 100 / take, 1); assert adj_w_pct == 18.8
 small = 20000; s_save = small * 10 // 100; assert s_save == 2000
 year_sv = sv * 12; assert year_sv == 96000
-ef6 = nd * 6; assert ef6 == 120000
-months_ef = ef6 / sv; assert months_ef == 15
+ef6 = m_needs * 6; assert ef6 == 147000
+months_ef = round(ef6 / sv, 1); assert months_ef == 18.4
 c7 = [{'claim': '50/30/20 on ₹40,000 take-home', 'computed': f'{r(nd)} + {r(wt)} + {r(sv)} = {r(take)}'},
       {'claim': 'Metro needs', 'computed': f'14,000 + 6,000 + 2,500 + 2,000 = {r(m_needs)} = {m_pct}% of {r(take)}'},
       {'claim': 'Keep 20% savings, wants become', 'computed': f'{r(take)} − {r(m_needs)} − {r(sv)} = {r(adj_w)} ({adj_w_pct}%)'},
       {'claim': '10% of ₹20,000', 'computed': r(s_save)},
       {'claim': 'Savings in a year', 'computed': f'{r(sv)} × 12 = {r(year_sv)}'},
-      {'claim': '6 months of needs; months to build at ₹8,000', 'computed': f'{r(nd)} × 6 = {r(ef6)}; {r(ef6)} ÷ {r(sv)} = 15'}]
+      {'claim': '6 months of needs; months to build at ₹8,000', 'computed': f'{r(m_needs)} × 6 = {r(ef6)}; {r(ef6)} ÷ {r(sv)} ≈ {months_ef} months'}]
 ITEMS.append(dict(
  date='2026-12-23', weekday='Wednesday', category=38, kind='guide',
  title='50/30/20 Rule Explained With an Indian Example', slug='50-30-20-rule-indian-example',
@@ -488,7 +483,7 @@ ITEMS.append(dict(
 </ul>
 <p>But Rahul lives in a big city. His needs are rent {r(metro['rent'])}, groceries {r(metro['groceries'])}, transport {r(metro['transport'])} and bills {r(metro['bills'])}: {r(m_needs)} in all, which is {m_pct}% of his pay.</p>
 <p>So he keeps savings at {r(sv)} (20%) and lets wants shrink: {r(take)} − {r(m_needs)} − {r(sv)} = <strong>{r(adj_w)}</strong> for wants, about {adj_w_pct}%. His real split is roughly 61/19/20. That still works. The rule bent where it had to, and the savings did not.</p>
-<p>Kept up for a year, {r(sv)} a month is {r(year_sv)}. If his needs settle at {r(nd)} a month, an emergency fund of 6 months of needs ({r(ef6)}) would take about 15 months at that pace.</p>
+<p>Kept up for a year, {r(sv)} a month is {r(year_sv)}. With needs of {r(m_needs)} a month, an emergency fund of 6 months of needs ({r(ef6)}) would take about 18 to 19 months at that pace.</p>
 <h2>When 50/30/20 doesn't fit</h2>
 <ul>
 <li><strong>Needs above 50%:</strong> common with high rent or a small salary. Try 60/20/20 or 70/20/10, and look for one need you can lower (a cheaper plan, shared rent, a different commute).</li>
@@ -522,7 +517,7 @@ ITEMS.append(dict(
  jetpack_message=f"Does YOUR salary follow the 50/30/20 rule? 💰\n\n50% needs, 30% wants, 20% savings. On {r(take)}: {r(nd)} / {r(wt)} / {r(sv)}.\n\nRent too high? Bend the wants, protect the savings. Rahul's real split: 61/19/20.\n\nWhat's YOUR split? 👇\n\n#MoneyViel #PersonalFinance #Budgeting #503020Rule",
  x_caption=f"50/30/20 rule: 50% needs, 30% wants, 20% savings. On {r(take)} take-home: {r(nd)} / {r(wt)} / {r(sv)}. Rent too high? Let wants shrink, keep the 20%. What's your split? #MoneyViel #PersonalFinance",
  linkedin_hook='The 50/30/20 rule is the simplest budget there is, and it bends without breaking.',
- linkedin_bullets=[f'On {r(take)} take-home: {r(nd)} needs, {r(wt)} wants, {r(sv)} savings.', f'City rent can push needs to {m_pct}%: shrink wants, protect savings.', 'Small pay? Start at 10% and raise it with every raise.'],
+ linkedin_bullets=[f'On {r(take)} take-home: {r(nd)} needs, {r(wt)} wants, {r(sv)} savings.', f'City rent can push needs to about {m_pct_r}%: shrink wants, protect savings.', 'Small pay? Start at 10% and raise it with every raise.'],
  linkedin_tags='#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Budgeting',
  yt_title='50 30 20 Rule Explained: Guess YOUR Savings Amount #MoneyViel #shorts',
  yt_desc_hook=f'The 50 30 20 rule explained with an Indian example: on {r(take)} take-home, how much goes to savings? Guess, then make one real choice.',
@@ -543,7 +538,7 @@ ITEMS.append(dict(
  mv_quiz=[{'q': f'Take-home pay is {r(take)}. Under 50/30/20, how much goes to savings?', 'o': [r(4000), r(sv), r(wt)], 'a': 1, 'why': f'20% of {r(take)} = {r(sv)}.'},
           {'q': 'Minimum EMI payments on a loan count as…', 'o': ['Needs', 'Wants', 'Savings'], 'a': 0, 'why': 'Minimum payments must be paid, so they are needs.'}],
  quora_title='What is the 50/30/20 rule, with an Indian example?',
- quora_lines=['Split take-home pay: about 50% needs, 30% wants, 20% savings and extra debt payments.', f'On {r(take)}: {r(nd)} needs, {r(wt)} wants, {r(sv)} savings.', f'In a big city, rent can push needs to {m_pct}%; keep savings at 20% and let wants shrink to about {adj_w_pct}%.', 'On a small salary, start at 10% and raise it with every raise.'],
+ quora_lines=['Split take-home pay: about 50% needs, 30% wants, 20% savings and extra debt payments.', f'On {r(take)}: {r(nd)} needs, {r(wt)} wants, {r(sv)} savings.', f'In a big city, rent can push needs to about {m_pct_r}%; keep savings at 20% and let wants shrink to about {adj_w_pct}%.', 'On a small salary, start at 10% and raise it with every raise.'],
  checks=c7))
 
 if __name__ == '__main__':

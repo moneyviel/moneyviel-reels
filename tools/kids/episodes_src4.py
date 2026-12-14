@@ -8,7 +8,7 @@ NOTEBOOK = {'svg': '<rect x="24" y="12" width="54" height="76" rx="6" fill="#5bc
 COIN = {'svg': '<circle cx="50" cy="50" r="36" fill="#e39b00"/><circle cx="50" cy="47" r="36" fill="#ffc533"/><circle cx="50" cy="47" r="27" fill="none" stroke="#e39b00" stroke-width="4"/><path d="M50 30 L55 42 L68 43 L58 51 L61 64 L50 57 L39 64 L42 51 L32 43 L45 42 Z" fill="#fff3c4"/>'}  # plain play coin (not a real currency)
 EPS = [
 dict(no=30, date='2026-12-17', title="The Gift Budget", bg='dusk', checks=[['40/4', 10], ['10*4', 40], ['40-15', 25], ['25<30', True], ['15-10', 5]],
- next="Helping Hands! ⛄", lesson_short="Budget for gifts", tl="Gift Budget",
+ next="Helping Hands! ⛄", lesson_short="Budget for gifts", tl="Budgeting",
  beats=[
  {'k':'hook','text':'4 gifts,<br>40 coins? 🎁','prop':'🎁','cover':True},
  {'k':'say','who':'piggu','text':'Gifts for my<br>4 best friends! 🎁','prop':'🎁','mp':'wow'},
@@ -91,7 +91,7 @@ dict(no=34, date='2026-12-21', title="The Team Jar", bg='sky', checks=[['20+20',
  {'k':'win','who':'sikka','text':'Saved together,<br>shared together! 🤝','prop':'🛷'},
  {'k':'lesson','text':'Save together,<br>share fairly! 🤝','next':'Piggu Adds It Up! ✅'}],
  story=["A snowy hill! Piggu wants a sled that costs 40 coins, but Piggu has only 20.", "Sikka has 20 coins too. \"Let's make a team jar and buy one sled together!\""],
- guess=["Piggu has 20 coins and Sikka has 20 coins. Is that enough for a 40-coin sled?", "<strong>Answer: Yes!</strong> 20 + 20 = 40.", "But then, who rides first? They have 60 minutes of snow time and take turns of 10 minutes. How many turns each? <strong>3 turns each!</strong> 60 ÷ 10 = 6 turns, and 6 ÷ 2 = 3. Taking turns is fair."],
+ guess=["Piggu has 20 coins and Sikka has 20 coins. Is that enough for a 40-coin sled?", "<strong>Answer: Yes!</strong> 20 + 20 = 40.", "But then, how do they share the sled? They have 60 minutes of snow time and take turns of 10 minutes. How many turns each? <strong>3 turns each!</strong> 60 ÷ 10 = 6 turns, and 6 ÷ 2 = 3. Taking turns is fair."],
  activity="Make a team jar with a family member or friend for something you can share, like a board game. Draw it on paper and colour in a part each time you both add a pretend coin.",
  yt="The Team Jar 🤝 One Sled, Two Friends? | Piggu & Sikka | MoneyViel Kids Ep 34",
  desc="A money story for kids about saving together: a sled costs 40 coins, and Piggu has only 20. 🛷\nPause and guess: Piggu 20 + Sikka 20. Enough for 40?\nBut then… who rides first?\n\nLesson: Save together, share fairly! 🤝",
