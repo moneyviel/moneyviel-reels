@@ -62,7 +62,7 @@ dict(no=32, date='2026-12-19', title="The Warm Scarf", bg='mint', checks=[['20+2
  desc="A money story for kids about needs and wants: Piggu is cold, but the toy robot looks fun. 🧣\nPause and guess: scarf 20 + robot 25. How much for both?\nBut then… Piggu only has 30 coins!\n\nLesson: Needs first, then wants! 🧣",
  tags=["piggu and sikka", "moneyviel kids", "money story for kids", "needs and wants for kids", "winter story for kids", "addition story for kids", "kids cartoon money lesson"]),
 dict(no=33, date='2026-12-20', title="Piggu's Coin Diary", bg='sun', checks=[['5+10+5', 20], ['30-20', 10], ['5+5', 10]],
- next="The Team Jar! 🤝", lesson_short="Write down your spending", tl="Tracking Spending",
+ next="The Team Jar! 🤝", lesson_short="Write down your spending", tl="Spending Diary",
  beats=[
  {'k':'hook','text':'Where did<br>my coins go? 📒','prop':'📒','cover':True},
  {'k':'say','who':'piggu','text':'I had 30 coins.<br>Now only 10! 😮','mp':'wow','dur':4.8},

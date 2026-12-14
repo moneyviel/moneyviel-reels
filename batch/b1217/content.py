@@ -344,7 +344,7 @@ ITEMS.append(dict(
 <li>Add maintenance (say {r(maint)}) and property tax and home insurance (say {r(taxins)} a month).</li>
 </ul>
 <p>So in the first month, the owner pays {r(int1)} + {r(maint)} + {r(taxins)} = <strong>{r(gone)}</strong> that builds no ownership, more than double Kavya's {r(rent)} rent. Over the full {yrs_l} years, the interest alone adds up to about {r(tot_int)}. And the {r(down)} down payment is no longer available for other goals or emergencies.</p>
-<p>None of this means buying is wrong. The interest share falls every year, and at the end the owner has a home and no rent. It just means "rent is wasted, EMI is saving" is too simple.</p>
+<p>None of this means buying is wrong. The interest share falls every year, and at the end the owner has a home and no rent. Rent also tends to rise over the years, while a home's value can rise or fall. It just means "rent is wasted, EMI is saving" is too simple.</p>
 <h2>Why the myth feels true</h2>
 <p>Rent leaves your account and you get nothing you can sell later. That feels like a loss. An EMI feels like "paying for something of mine". But a large part of every early EMI is the price of borrowing, just as rent is the price of living somewhere.</p>
 <h2>What to do instead</h2>
@@ -398,7 +398,7 @@ ITEMS.append(dict(
 <p>The message arrived. Soren's finger hovered over it. "Only a few minutes left, sir," said the voice, a little faster now.</p>
 <p>Mr. Hoot has seen this moment many times. "A real emergency gives you time to think," he says. "A fake one takes it away."</p>
 <h2>The turning point</h2>
-<p>Then Soren remembered the family group chat. Last week, his son Ronnie had warned everyone about a stranger who asked him for money to "unlock" easy tasks: "If anyone asks for money or a code in a hurry, stop and show someone first."</p>
+<p>Then Soren remembered the family group chat. Not long ago, his son Ronnie had warned everyone about a stranger who asked him for money to "unlock" easy tasks: "If anyone asks for money or a code in a hurry, stop and show someone first."</p>
 <p>Soren took a breath. "I'll call my bank back myself," he said, and hung up.</p>
 <p>He turned his bank card over, dialled the number printed on the back, and waited in the queue. The bank's real team checked: no suspicious login, no freeze. "We never ask customers to read out a code," the bank said. "Please report the call." He also reported the call to the official cyber-fraud helpline where he lives.</p>
 <p>That evening Rosa made him a second cup of tea, and Soren told the whole family, a little embarrassed. Nia hugged him. "You did the smart thing, Dad. You hung up."</p>
@@ -410,12 +410,12 @@ ITEMS.append(dict(
 </ul>
 <h2>Try this today</h2>
 <p>Sit with the oldest and youngest people in your family for five minutes. Agree one family rule: "No codes on calls, ever. Hang up, call back, tell someone." Write the bank's official number on a card by the phone.</p>
-<p>Check your family's money safety and more with the free <a href="https://moneyviel.com/money-tools/money-health-report/">Money Health Report</a>.</p>
+<p>See how ready your family's money is for surprises with the free <a href="https://moneyviel.com/money-tools/money-health-report/">Money Health Report</a>.</p>
 <p><em>{CUR}</em></p>""",
  small_step='Write your bank\'s official phone number (from the back of your card) on a note by the phone, and share the "no codes on calls" rule with an older relative.',
  jetpack_message=f"\"Your account freezes in {mins} minutes. Read us the code.\" Would YOU? ⏰\n\nGrandpa Soren almost did. Then he hung up and called the number on his card. No freeze. It was a scam.\n\nRule: no real bank asks for a code on a call. Share this with your parents 👇\n\n#MoneyViel #PersonalFinance #ScamAlert #FraudAwareness",
  x_caption=f"\"Your account freezes in {mins} minutes. Read us the code.\" Grandpa Soren hung up and called the number on his card: no freeze, just a scam. No real bank asks for a code on a call. Share with your parents. #MoneyViel #PersonalFinance",
- linkedin_hook='"Read us the code to secure your account." That one sentence empties savings every day.',
+ linkedin_hook='"Read us the code to secure your account." That one sentence has emptied many savings accounts.',
  linkedin_bullets=['No real bank asks you to read out a code, PIN or password.', 'Urgency and "we know your card digits" are pressure tricks, not proof.', 'Hang up and call back on the number printed on your card.'],
  linkedin_tags='#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #ScamAwareness',
  yt_title='Bank Call Scam Story: What Should Grandpa Do? #MoneyViel #shorts',
