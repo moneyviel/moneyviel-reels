@@ -497,5 +497,30 @@
    "Site Health items needing OK: Jetpack Social major update, remove 3 inactive themes"
   ],
   "next_run": "15 Dec 19:40: GATE 4 kids Ep 28 + Story 2716; share 2716 (Reel/Threads/LinkedIn/Quora), pinned question, IG+FB Story; Ronnie Ep2 check."
+ },
+ "run_2026-12-15_evening": {
+  "done": [
+   "GATE 4: 2716 (Story: Ronnie's Easy Task, 19:30) live, HEAD 200, Jetpack FB/IG/Threads success; Shorts IzWtliaK2_U + kids Ep 28 5K0Yrh2nvWU public",
+   "Kids Ep 28 post 2730 had MISSED its 18:05 schedule (still future at 19:40) - published it, HEAD 200, Jetpack FB/IG/Threads success",
+   "Spam 4582 (casino) marked spam",
+   "2716: pinned question on IzWtliaK2_U, FB+IG Reel Dg-OSIAxAv7 (remix Don't allow, FB story on; captions re-added by Edit on both), Threads video Dg-O27pISFY, LinkedIn Page video, Quora Space post (image top, link card, NFR clicked)",
+   "IG+FB Story posted (2 frames, fresh-eyes reviewer FIX applied; FB swipe-up link to the article)",
+   "YouTube main comments: none unresponded"
+  ],
+  "skipped": [
+   "X: paused by founder"
+  ],
+  "notes": [
+   "Meta reels composer still drops the caption even with real typing: always re-add via IG Edit + Business Suite (reel insights -> Actions -> Edit post).",
+   "Quora: coordinate clicks/keys are refused without a screenshot; use JS ClipboardEvent paste + ref clicks. Image goes where the editor's own caret is: upload the image into the EMPTY editor first, then ref-click the empty line under it and paste text. Pasting an <a> alone creates a link-preview card.",
+   "tools/make_story_frame.py: optional 'note' key for the footer line."
+  ],
+  "not_done": [
+   "Nia Pinterest saga 21-27 Dec: plan + make + schedule by Sat 19 Dec (16 Dec 10:40 run)",
+   "BA6 (Wed 23 Dec 17:00) due from 16 Dec run",
+   "FB group draft",
+   "Site Health items needing OK: Jetpack Social major update, remove 3 inactive themes"
+  ],
+  "next_run": "16 Dec 10:40: Ronnie Ep2 live check if not confirmed; Nia saga; BA6; FB group draft; Quora draft if <2 waiting; Wed YouTube Post."
  }
 }

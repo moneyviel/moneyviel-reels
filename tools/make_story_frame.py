@@ -36,7 +36,7 @@ body{{background:linear-gradient(165deg,#1B1640 0%,#2a1f6e 55%,#3B2A9A 100%);pos
 .n{{position:absolute;top:1632px;left:0;right:0;text-align:center;font-family:Q;font-weight:700;font-size:30px;opacity:.9}}
 </style><body><div class=o style="width:520px;height:520px;left:-200px;top:900px"></div><div class=o style="width:380px;height:380px;right:-140px;top:300px"></div>
 <div id=lg><img id=li></div><div id=c><div class=l>{e(spec['label'])}</div><div class=q>{br(spec['q'])}</div>{opts}{why}</div>
-<div id=f><span>{e(spec.get('foot','moneyviel.com'))}</span></div><div class=n>Assumed rates, for learning only. Not financial advice.</div>
+<div id=f><span>{e(spec.get('foot','moneyviel.com'))}</span></div><div class=n>{e(spec.get('note','Assumed rates, for learning only. Not financial advice.'))}</div>
 <script>{logojs}
 (async()=>{{await document.fonts.load('700 104px Q');await document.fonts.load('700 80px P');const r=await mvDrawLogo('Q',true);document.getElementById('li').src=r.logo.toDataURL();window.done=1;}})();</script></body>"""
 with sync_playwright() as p:

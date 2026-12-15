@@ -628,5 +628,26 @@
   "quora": "skipped (kids post)",
   "jetpack": "FB/IG/Threads success",
   "date": "2026-12-14"
+ },
+ "2716": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "done 2026-12-15 ~19:57 IST (native video post as the Page, verified on Published list)",
+  "quora": "https://moneyviel.quora.com/A-stranger-paid-YOU-for-easy-tasks-Now-they-want-a-deposit-What-do-you-do-In-this-Mr-Hoot-story-Ronnie-gets-450-f",
+  "quora_note": "image top (file upload), article link as Quora link-preview card (the 'Aa > link' route did not take via script tonight), Not for Reproduction clicked once",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-15",
+  "reel_ig": "https://www.instagram.com/moneyvielcom/reel/Dg-OSIAxAv7/",
+  "reel_fb": "posted with IG via Business Suite reels composer (remix: Don't allow, FB story on); caption lost again on both, re-added via IG Edit and Business Suite Edit post",
+  "threads_video": "https://www.threads.com/@moneyvielcom/post/Dg-O27pISFY",
+  "pinned_question": "posted + pinned on IzWtliaK2_U 2026-12-15 ~19:43 IST",
+  "story": "IG+FB Story 2 frames (social-queue/stories/2026-12-15-*.jpg, fresh-eyes FIX applied), FB swipe-up link to article; 'Your story has been published'"
+ },
+ "2730": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-15",
+  "note": "WP missed its 18:05 schedule (still 'future' at 19:40); published by the 19:40 run with the original date"
  }
 }
