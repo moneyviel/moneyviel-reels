@@ -184,9 +184,24 @@
   "date": "2026-12-14",
   "question": "How do I become a crorepati by SIP or mutual funds?",
   "link": "https://www.quora.com/How-do-I-become-a-crorepati-by-SIP-or-mutual-funds",
-  "status": "Draft saved on Quora (quora.com/drafts, top), waiting for Mukesh to tap Post",
+  "status": "POSTED by Mukesh (left Drafts), checked 2026-12-15",
   "reviewers": "R1 fixes applied (illustrative label, step-up instalment, after-expense note, 3-5 yr wording); R2 PASS",
   "sources": "amfiindia.com (benchmark comparison), SEBI categories/riskometer; all numbers computed in code",
   "file": "state/quora/2026-12-14-crorepati-by-sip.md"
+ },
+ {
+  "date": "2026-12-15",
+  "question": "If I am drawing Rs. 130,000 per month, what will be the income tax after deductions?",
+  "link": "https://www.quora.com/drafts (top item)",
+  "status": "Draft saved on Quora, waiting for Mukesh to tap Post",
+  "reviewer1": "FIX -> applied (new-Act section-name note, NPS lock-in/take-home caveat, take-home wording, TDS caveat)",
+  "reviewer2": "PASS after 2 fixes (illustrative example label, tax year heading) + prof-tax note",
+  "sources": [
+   "incometaxindia.gov.in Tax rates (new regime slabs, Rs 60,000 rebate up to Rs 12 lakh from AY 2026-27, old slabs, 4% cess)",
+   "Moneylife 1 Feb 2026 Budget 2026-27 no change in slabs (Rs 75,000 std deduction)",
+   "Business Today 1 Feb 2026",
+   "All numbers computed in code"
+  ],
+  "file": "state/quora/2026-12-15-tax-on-130000-per-month.md"
  }
 ]
