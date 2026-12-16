@@ -80,7 +80,7 @@ Characters: Piggu, Sikka, **Granny Owl** (kind grandmother, gives wise advice; `
 | 3 | Mr Hop's Busy Shop 🥕 | shop (new world) | Earning by helping | 4 jobs × 10 = 40 coins |
 | 4 | The Birthday Party Plan 🎂 | home + shop | Make a list, keep a little spare (Sikka's surprise party; done 16 Dec, https://youtu.be/dCgm69-SArk) | 60 coins: 25+15+10+5 = 55 → 5 spare → one more pack of hats |
 | 5 | Treasure Map of Saving 🗺️ | park (new world) | Goals and steps | 5 steps of 10 = 50 |
-| 6 | The Big Swap Market 🔄 | fair | Fair trades | 2 stickers = 1 pencil |
+| 6 | The Big Swap Market 🔄 | fair | Fair trades (done 16 Dec for Wed 23 Dec, https://youtu.be/omJt0rQyGfY, post 2808) | 2 stickers = 1 pencil |
 | 7 | Snow Day Lemonade… Hot Cocoa! ☕ | home | Earning + costs | 8 cups × 5 = 40, costs 15 → 25 |
 | 8 | Granny's Garden Coins 🌱 | park | Keep adding, watch it grow | 10 a week × 8 = 80 |
 Festival specials (Diwali, Christmas, Eid, Lunar New Year) replace the normal episode on the nearest Wed/Sat.

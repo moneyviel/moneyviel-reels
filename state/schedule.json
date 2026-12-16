@@ -677,6 +677,19 @@
      "post_id": 2791
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "note": "BA6",
+   "items": [
+    {
+     "date": "2026-12-23",
+     "kind": "big_adventure",
+     "title": "The Big Swap Market",
+     "url": "https://youtu.be/omJt0rQyGfY",
+     "post_id": 2808
+    }
+   ]
   }
  ],
  "force_next_batch": false,
@@ -685,7 +698,7 @@
  "kidsyt_last_ep": 36,
  "kidsyt_last_long": "2026-12-05",
  "main_long_last_date": "2026-12-01",
- "big_last_date": "2026-12-19",
- "big_last_no": 5,
+ "big_last_date": "2026-12-23",
+ "big_last_no": 6,
  "main_long_autopilot": false
 }
