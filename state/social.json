@@ -649,5 +649,33 @@
   "jetpack": "FB/IG/Threads success",
   "date": "2026-12-15",
   "note": "WP missed its 18:05 schedule (still 'future' at 19:40); published by the 19:40 run with the original date"
+ },
+ "2718": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "done 2026-12-16 ~19:55 IST (native video post as the Page, 'Post successful')",
+  "quora": "https://moneyviel.quora.com/60-000-to-invest-all-at-once-or-10-000-a-month-Which-ends-higher-A-lump-sum-puts-all-your-money-in-on-day-one-A",
+  "quora_note": "image top (file upload), 'Read it on MoneyViel' link verified on live post, Not for Reproduction confirmed",
+  "jetpack": "FB/IG/Threads success (Jetpack Social 11)",
+  "date": "2026-12-16",
+  "reel_ig": "https://www.instagram.com/moneyvielcom/reel/DhAzB0jJjmE/",
+  "reel_fb": "posted with IG via Business Suite reels composer (remix: Don't allow, FB story on); caption kept this time on IG",
+  "threads_video": "https://www.threads.com/@moneyvielcom/post/DhAzXAsjvyP (newest; video + question)",
+  "pinned_question": "NOT done: YouTube/Google session signed out ('Verify it's you') - needs Mukesh",
+  "story": "IG+FB Story 2 frames (social-queue/stories/2026-12-16-*.jpg, fresh-eyes FIX applied), FB swipe-up link on frame 2; composer returned to calendar (no error)"
+ },
+ "2732": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-16",
+  "note": "WP missed its 18:05 schedule again (still 'future' at 19:40); published by the 19:40 run with the original date"
+ },
+ "2741": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-16"
  }
 }

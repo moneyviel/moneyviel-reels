@@ -547,5 +547,27 @@
    "Site Kit 1.194.0 and Astra theme update no longer needed (Astra deleted); Site Kit minor update can go with the next Site Health run (1 Jan)."
   ],
   "next_run": "16 Dec 19:40: GATE 4 for BA4 2741 (17:05), kids Ep 29 2732 (18:05), SIP vs Lump Sum 2718 (19:30); share 2718 (Reel/Threads/LinkedIn/Quora), pinned question, IG+FB Story; Ronnie Ep3 live check. 17 Dec 10:40: post the YouTube quiz answer comment (state/checks.json yt_posts_log)."
+ },
+ "run_2026-12-16_evening": {
+  "done": [
+   "GATE 4: BA4 2741 (17:05) and SIP vs Lump Sum 2718 (19:30) live, HEAD 200; kids Ep 29 2732 had MISSED its 18:05 schedule again - published at 19:45 with original date, HEAD 200. Jetpack Social 11: FB/IG/Threads success on all 3 (update confirmed OK). Spam 4587, 4588 marked spam.",
+   "2718: FB+IG Reel DhAzB0jJjmE (Don't allow remix, FB story on, caption kept), Threads video DhAzXAsjvyP, LinkedIn Page video, Quora Space post (image, link, NFR)",
+   "IG+FB Story 2 frames (SIP vs lump sum quiz + answer, fresh-eyes FIX applied)",
+   "Pinterest Ronnie Ep3 still in scheduled queue for 20:00 (run checked at 19:56)",
+   "mv_tldr/try/quiz added to 1611 (reviewer FIX applied: 'Term life insurance')"
+  ],
+  "blocked": [
+   "YouTube/Google signed out in the MoneyViel Chrome ('Verify it's you' for moneyviel.com@gmail.com): pinned question on Ccnz1h7kNZo not posted; YouTube comment checks + Studio work blocked until Mukesh signs in again"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "FB group draft: same reasons as morning"
+  ],
+  "not_done": [
+   "Pinned question on Ccnz1h7kNZo after YouTube sign-in",
+   "WP scheduled posts missing their time (2730, 2732): likely WP-Cron not firing at 18:05 - consider a real cron/uptime ping; tell Mukesh",
+   "social-queue/2026-12-16-guide.mp4 can be deleted once pinned question is done (all 4 natives done; X paused)"
+  ],
+  "next_run": "17 Dec 10:40: if YouTube signed in: pinned question on Ccnz1h7kNZo + quiz answer comment (yt_posts_log); Ronnie Ep3 live check; usual GATE 4."
  }
 }
