@@ -10,7 +10,7 @@
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
  "wp_login": "2026-12-03: hPanel route retired (blocked by the permission check). Owner logged in once with Remember Me; Code Snippet 20 keeps it for 1 year with weekly renewal. Runs open moneyviel.com/wp-admin directly (RUNBOOK section 6).",
- "mv_tldr_backfill": "1611 corrected 16 Dec (fields still empty). 1593 (stock-picking story): waiting for Mukesh's go-ahead on an education-only rewrite (checklist, no recommendations).",
+ "mv_tldr_backfill": "1593 done 16 Dec (rewrite). 1611 corrected 16 Dec (mv fields still empty - add next run). Then newest published 38/66 posts without mv_tldr.",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [],
@@ -532,7 +532,10 @@
    "BA6 'The Big Swap Market' spec tools/kids/big/ba006.js, GATE 1 FIX applied; preview 0 freezes; thumb + feature (media 2807) + captions in upload/kids; 4K render started",
    "Comments: none unresponded on YouTube main or LinkedIn Page",
    "BA6 'The Big Swap Market' 4K60 (smooth PASS, 0 freezes) scheduled Wed 23 Dec 17:00 on MoneyViel Kids: https://youtu.be/omJt0rQyGfY (made for kids, thumbnail, English captions, Big Adventures playlist); website post 2808 at 17:05 (cat 67, comments closed)",
-   "Mukesh asked (16 Dec): post 1611 corrected - life insurance no longer 'pays' on layoff; story now uses emergency fund + general-insurer job-loss cover (3 EMIs) and adds a quick guide (term life, health, job-loss cover, ESIC ABVKY till 30 Jun 2027, emergency fund), correction note + disclaimer. Reviewer PASS (2 fixes applied). Post is Elementor-built: edited _elementor_data via REST, then Elementor Tools > Clear Files & Data; live page checked, homepage/shop/kids 200."
+   "Mukesh asked (16 Dec): post 1611 corrected - life insurance no longer 'pays' on layoff; story now uses emergency fund + general-insurer job-loss cover (3 EMIs) and adds a quick guide (term life, health, job-loss cover, ESIC ABVKY till 30 Jun 2027, emergency fund), correction note + disclaimer. Reviewer PASS (2 fixes applied). Post is Elementor-built: edited _elementor_data via REST, then Elementor Tools > Clear Files & Data; live page checked, homepage/shop/kids 200.",
+   "Mukesh OK (16 Dec): Jetpack Social 10.1.0 -> 11.0.0 updated (changelog: bug fixes + min WP 7.1; no pricing/plan change; sharing stays free; FB/IG/Threads connections intact; site 200s, snippets 5-20 active). Evening run: confirm tonight's posts shared OK.",
+   "Mukesh OK: deleted unused themes Astra, Ipsum, Twenty Twenty-Two (kept active Blocksy + Twenty Twenty-Five as WordPress's fallback); site pages 200.",
+   "Mukesh OK: post 1593 rewritten as 'Before You Buy a Share: A Beginner's Stock Market Checklist' (education only, no names/calls; two reviewers PASS; mv_tldr/try/quiz added; URL unchanged; Elementor data + cache cleared; live checked)."
   ],
   "skipped": [
    "X: paused by founder",
@@ -541,7 +544,7 @@
   ],
   "not_done": [
    "FB group draft",
-   "Site Health items needing OK: Jetpack Social major update, remove 3 inactive themes"
+   "Site Kit 1.194.0 and Astra theme update no longer needed (Astra deleted); Site Kit minor update can go with the next Site Health run (1 Jan)."
   ],
   "next_run": "16 Dec 19:40: GATE 4 for BA4 2741 (17:05), kids Ep 29 2732 (18:05), SIP vs Lump Sum 2718 (19:30); share 2718 (Reel/Threads/LinkedIn/Quora), pinned question, IG+FB Story; Ronnie Ep3 live check. 17 Dec 10:40: post the YouTube quiz answer comment (state/checks.json yt_posts_log)."
  }
