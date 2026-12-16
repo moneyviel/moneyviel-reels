@@ -10,7 +10,7 @@
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
  "wp_login": "2026-12-03: hPanel route retired (blocked by the permission check). Owner logged in once with Remember Me; Code Snippet 20 keeps it for 1 year with weekly renewal. Runs open moneyviel.com/wp-admin directly (RUNBOOK section 6).",
- "mv_tldr_backfill": "2026-12-08 evening: 1674 skipped (stock-analysis article, flagged to owner). Next: 1611.",
+ "mv_tldr_backfill": "1611 corrected 16 Dec (fields still empty). 1593 (stock-picking story): waiting for Mukesh's go-ahead on an education-only rewrite (checklist, no recommendations).",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [],
@@ -531,7 +531,8 @@
    "Quora: 15 Dec tax draft posted by Mukesh; new backlog draft saved: 'How can families effectively manage their finances...' (double review)",
    "BA6 'The Big Swap Market' spec tools/kids/big/ba006.js, GATE 1 FIX applied; preview 0 freezes; thumb + feature (media 2807) + captions in upload/kids; 4K render started",
    "Comments: none unresponded on YouTube main or LinkedIn Page",
-   "BA6 'The Big Swap Market' 4K60 (smooth PASS, 0 freezes) scheduled Wed 23 Dec 17:00 on MoneyViel Kids: https://youtu.be/omJt0rQyGfY (made for kids, thumbnail, English captions, Big Adventures playlist); website post 2808 at 17:05 (cat 67, comments closed)"
+   "BA6 'The Big Swap Market' 4K60 (smooth PASS, 0 freezes) scheduled Wed 23 Dec 17:00 on MoneyViel Kids: https://youtu.be/omJt0rQyGfY (made for kids, thumbnail, English captions, Big Adventures playlist); website post 2808 at 17:05 (cat 67, comments closed)",
+   "Mukesh asked (16 Dec): post 1611 corrected - life insurance no longer 'pays' on layoff; story now uses emergency fund + general-insurer job-loss cover (3 EMIs) and adds a quick guide (term life, health, job-loss cover, ESIC ABVKY till 30 Jun 2027, emergency fund), correction note + disclaimer. Reviewer PASS (2 fixes applied). Post is Elementor-built: edited _elementor_data via REST, then Elementor Tools > Clear Files & Data; live page checked, homepage/shop/kids 200."
   ],
   "skipped": [
    "X: paused by founder",
