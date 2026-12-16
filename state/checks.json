@@ -373,6 +373,14 @@
     "No rule yet: I decide each time"
    ],
    "review": "self-check against GATE 1 (no products, no advice, all options defensible, education line)"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "Wed quiz (text poll): SIP average cost per unit, answer ₹9.73 to post as a comment on 17 Dec",
+   "url": "https://www.youtube.com/post/UgkxoSf6CyGPrNKdWn12bQlZl4_-PbFg1ox-",
+   "tied_to": "SIP vs Lump Sum Short/post 2718 (16 Dec 19:30)",
+   "answer_comment": "Answer: ₹9.73. ₹1,000 bought 100 units at ₹10, 125 at ₹8 and 83.33 at ₹12 = 308.33 units for ₹3,000. ₹3,000 ÷ 308.33 = ₹9.73. A fixed amount buys more units when the price is low; this is called rupee-cost averaging. Your average cost is never higher than the simple average of the prices, and it is lower whenever prices move. But it does not guarantee a profit. Education only, not financial advice.",
+   "review": "reviewer 1 PASS (answer-comment wording fix applied)"
   }
  ],
  "site_health_log": [

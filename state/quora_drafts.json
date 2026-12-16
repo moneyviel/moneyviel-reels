@@ -203,5 +203,20 @@
    "All numbers computed in code"
   ],
   "file": "state/quora/2026-12-15-tax-on-130000-per-month.md"
+ },
+ {
+  "date": "2026-12-16",
+  "question": "How can families effectively manage their finances and create a budget that works for everyone?",
+  "link": "https://www.quora.com/How-can-families-effectively-manage-their-finances-and-create-a-budget-that-works-for-everyone",
+  "file": "state/quora/2026-12-16-family-budget.html",
+  "reviewers": [
+   "1: PASS with 3 fixes (20% context, where to keep emergency fund, high-interest debt + insurance) - applied",
+   "2: PASS with 2 fixes (15% vs 20% link, 6-month note) - applied"
+  ],
+  "sources": [
+   "https://www.stlouisfed.org/publications/page-one-economics/2025/sep/when-unexpected-happens-be-ready-with-emergency-fund (3-6 months guideline)",
+   "https://rbi.org.in/FinancialEducation/fame.aspx"
+  ],
+  "note": "table pasted as a list (Quora editor flattens tables)"
  }
 ]

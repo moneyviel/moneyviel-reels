@@ -239,7 +239,8 @@
      "cliffhanger": "His brother Victor slides his credit card across the table: 'Use mine. Pay me back later.'",
      "pin_title": "Use Savings for a Trip or Keep Them Untouched? Ep 2 | Mr. Hoot's Money Stories",
      "desc": "Episode 2: Ronnie's fun money will reach ₹6,500 by the trip; the trip costs ₹12,000. Dip into new savings, or find another way? Amounts in ₹. The same maths works in any currency. Education only.",
-     "scheduled": "2026-12-15 20:00 IST"
+     "scheduled": "2026-12-15 20:00 IST",
+     "live": "checked on board 16 Dec 10:40 run (pin 237142736627147720)"
     },
     {
      "id": "Ep3",
@@ -325,7 +326,144 @@
     }
    ],
    "episode_link": "https://moneyviel.com/learn/smart-money-habits/story-ronnie-first-paycheck-plan/"
+  },
+  {
+   "story": "Nia's First Earnings",
+   "status": "SCHEDULED 16 Dec ~11:30 IST: Ep1-7 on 21-27 Dec 8:00 PM IST, board Mr. Hoot's Money Stories, all linking to post 2663 (HEAD 200); verified on /moneyviel/scheduled-pins/ (12 pins incl. Ronnie Ep3-7, right order/dates). Later runs: confirm each day's pin went live.",
+   "question": "Nia earns her first ₹5,000. Can she make it count, when the real number is smaller than it looks and next month's may be smaller still?",
+   "stake": "Her first money of her own, a laptop she needs for college by June, friends' shopping carts and a post-Christmas sale.",
+   "accent": "teal #14B8A6 on MoneyViel navy #1b1340",
+   "accent_hex": "#14B8A6",
+   "motif": "teal paintbrush",
+   "motif_emoji": "🖌️",
+   "setting": "Nia's desk and paint table, the family kitchen, a year-end craft market",
+   "lead": "Nia",
+   "question_type": "trade-offs and what-would-you-do",
+   "series_name": "Nia's First Earnings",
+   "slug": "nia-earnings",
+   "link_episodes": "post 2663 'Story: Ronnie's First Paycheck Plan' (split before you spend; REST link, HEAD 200). TODO for batch 24-30 Dec: Sun 27 Dec website post should retell Nia's story; if Pinterest lets you edit the scheduled finale's link, point it there.",
+   "numbers_checked_in_code": {
+    "earned": "3,000 tutoring (2 children x 1,500 a month) + 2,000 cards (40 x 50) = 5,000",
+    "costs": "bus 400 + paint and card 600 = 1,000; real earnings 4,000",
+    "hourly": "tutoring (3,000-400)/16 h = 162.50; cards (2,000-600)/10 h = 140",
+    "january": "one family moves: tutoring 1,500",
+    "split": "1,200 cushion + 1,200 laptop pot + 400 gifts + 1,200 fun = 4,000 (30/30/10/30%)",
+    "sale": "2,499 -> 1,999 = 500 off (20%); fun money 1,200, short 799"
+   },
+   "pins": [
+    {
+     "id": "Ep1",
+     "date": "2026-12-21",
+     "badge": "Ep 1/7",
+     "title": "Nia's first ₹5,000",
+     "previously": "New story: the youngest Viel starts earning.",
+     "scene": "Nia at her desk, an envelope of cash and a stack of hand-painted cards; a paintbrush behind her ear.",
+     "text": "A month of maths tutoring for two neighbours' children (₹1,500 each) and 40 painted cards at the year-end market (₹50 each). ₹5,000, all hers. Her friends' chat lights up: 'Treat us!' Mr. Hoot: 'First money. The most popular money in any family.'",
+     "question": "A teen's first earnings: should the family agree a few simple rules for it, or let her learn by deciding everything herself?",
+     "cliffhanger": "Then her phone buzzes: 'Your cart is waiting. Sale ends tonight.'",
+     "pin_title": "A Teen's First Earnings: What Should She Do First? Ep 1 | Mr. Hoot's Money Stories",
+     "desc": "Episode 1: Nia earns her first ₹5,000 from tutoring and painted cards. Family rules, or her own call? A 7-part money story. Amounts in ₹. The same maths works in any currency. Characters are fictional; education only.",
+     "scheduled": "2026-12-21 20:00 IST"
+    },
+    {
+     "id": "Ep2",
+     "date": "2026-12-22",
+     "badge": "Ep 2/7",
+     "title": "The ₹4,800 cart",
+     "previously": "Previously: Nia earned her first ₹5,000.",
+     "scene": "Nia's phone screen: headphones, a jacket and a phone case in a cart; a banner 'Free delivery from ₹4,999'.",
+     "text": "Her cart: ₹4,800, almost all of her first pay. The site offers free delivery if she adds ₹199 more. Victor looks over her shoulder: 'That's more than a whole month of tutoring.' Mr. Hoot: 'Free delivery. The most expensive two words online.'",
+     "question": "Add one more thing to reach free delivery, pay the delivery fee, or close the app and sleep on it?",
+     "cliffhanger": "Nia closes the app. Then Grandpa Soren asks a question nobody has asked yet: 'And what did it cost you to earn it?'",
+     "pin_title": "Shopping Cart Full of First Pay? Add More or Sleep On It? Ep 2 | Mr. Hoot's Money Stories",
+     "desc": "Episode 2: a ₹4,800 cart and a 'free delivery from ₹4,999' banner. Spend more to save on delivery, or sleep on it? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-22 20:00 IST"
+    },
+    {
+     "id": "Ep3",
+     "date": "2026-12-23",
+     "badge": "Ep 3/7",
+     "title": "The real number",
+     "previously": "Previously: Nia nearly spent her first ₹5,000 in one cart.",
+     "scene": "Kitchen table: Soren and Nia with a pencil, receipts for bus rides, paint and card paper.",
+     "text": "Bus to tutoring: ₹400. Paint and card paper: ₹600. Both came out of her pocket money first, so ₹1,000 goes back to cover them. Her real earnings: ₹4,000, not ₹5,000. Per hour: tutoring ₹162.50 (16 hours), cards ₹140 (10 hours). Soren: 'Now you know what your time is worth.' Mr. Hoot: 'Receipts. The most honest people in the house.'",
+     "question": "Raise the card price from ₹50 to sell fewer at a better margin, or keep ₹50 so more people buy?",
+     "cliffhanger": "Then a text from one tutoring family: 'We're moving in January.'",
+     "pin_title": "Side Income After Costs: What Do You Really Earn? Ep 3 | Mr. Hoot's Money Stories",
+     "desc": "Episode 3: ₹5,000 earned, ₹1,000 in costs, ₹4,000 real earnings. Tutoring works out to ₹162.50 an hour, cards ₹140. Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-23 20:00 IST"
+    },
+    {
+     "id": "Ep4",
+     "date": "2026-12-24",
+     "badge": "Ep 4/7",
+     "title": "January gets smaller",
+     "previously": "Previously: Nia's real earnings were ₹4,000, and one tutoring family is moving away.",
+     "scene": "Nia looking at a calendar with January circled; one tutoring notebook put away on a shelf.",
+     "text": "From January, tutoring drops from ₹3,000 to ₹1,500 a month, and the card market only comes once a year. New income often goes up and down like this. Ronnie: 'At least yours is real. My first offer was a scam.' Mr. Hoot: 'Good months are lovely. Plan for the other kind.'",
+     "question": "When income is new and uneven, would you plan your spending on your best month, your average month or your worst month?",
+     "cliffhanger": "Nia takes Grandma Rosa's gold notebook from the shelf and opens a blank page.",
+     "pin_title": "Irregular Income: Plan on Your Best or Worst Month? Ep 4 | Mr. Hoot's Money Stories",
+     "desc": "Episode 4: Nia's tutoring income halves from ₹3,000 to ₹1,500 in January. Plan on the best month or the worst? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-24 20:00 IST"
+    },
+    {
+     "id": "Ep5",
+     "date": "2026-12-25",
+     "badge": "Ep 5/7",
+     "title": "Nia's four pots",
+     "previously": "Previously: Nia learned January will be smaller, and opened Rosa's notebook.",
+     "scene": "Four paper envelopes on her desk, each with a painted label; Rosa smiling at the door.",
+     "text": "Before spending anything, she splits her ₹4,000: ₹1,200 for slow months, ₹1,200 to her college laptop pot (the family has been filling it every month), ₹400 for painted-card gifts for the family, ₹1,200 for fun. Rosa: 'You even wrapped the plan.' Mr. Hoot: 'Envelopes. Old technology. Still undefeated.'",
+     "question": "Would you put part of your own first earnings toward a goal your family is already paying for, or keep it all for yourself?",
+     "cliffhanger": "Her phone lights up: 'Post-Christmas sale. Your headphones: 20% off. Today only.'",
+     "pin_title": "How to Split Your First Earnings: The 4-Pot Plan, Ep 5 | Mr. Hoot's Money Stories",
+     "desc": "Episode 5: Nia splits her ₹4,000 into four pots: slow months, laptop, gifts and fun (30/30/10/30%). Would you share a family goal? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-25 20:00 IST"
+    },
+    {
+     "id": "Ep6",
+     "date": "2026-12-26",
+     "badge": "Ep 6/7",
+     "title": "₹500 off, today only",
+     "previously": "Previously: Nia split her ₹4,000 into four pots.",
+     "scene": "The headphones on her screen: ₹2,499 crossed out, ₹1,999 in red, a countdown clock.",
+     "text": "₹500 off. Her fun pot holds ₹1,200, so she is ₹799 short. The slow-months pot holds exactly ₹1,200. Ronnie, who skipped two sales this month, says nothing and just raises an eyebrow. Mr. Hoot: 'This sale ends tonight. There is always another one soon.'",
+     "question": "Borrow ₹799 from your own slow-months pot to save ₹500 now, or wait until your fun pot can pay for it?",
+     "cliffhanger": "Nia's finger hovers over 'Buy now'.",
+     "pin_title": "20% Off Sale: Use Savings or Wait? Ep 6 | Mr. Hoot's Money Stories",
+     "desc": "Episode 6: headphones drop from ₹2,499 to ₹1,999. Nia's fun pot has ₹1,200. Dip into savings for ₹500 off, or wait? Amounts in ₹. The same maths works in any currency. Education only.",
+     "scheduled": "2026-12-26 20:00 IST"
+    },
+    {
+     "id": "Ep7",
+     "date": "2026-12-27",
+     "badge": "Ep 7/7 Finale",
+     "title": "What ₹4,000 taught Nia",
+     "previously": "Previously: a 'today only' sale tested Nia's four pots.",
+     "scene": "A quiet Sunday after Christmas: Nia painting at the kitchen table, the four envelopes pinned above it, the family around her.",
+     "text": "She waited. The slow-months pot stays full for January, the laptop pot got ₹1,200 more, and her family got painted cards. Mr. Hoot's 3 lessons: count earnings after costs; plan on your smaller months; split before you spend. Nia: 'And never trust a countdown clock.'",
+     "question": "What's the best thing a young person can do with their first earnings: split it, save it all, or spend some and learn?",
+     "cliffhanger": "Coming soon: a new year, and a new Viel Family money story.",
+     "pin_title": "First Earnings Money Plan for Teens and Students: Finale | Mr. Hoot's Money Stories",
+     "desc": "Finale: how Nia turned her first ₹5,000 into a plan: earnings after costs, planning on smaller months, and splitting before spending. See how Ronnie split his first pay on MoneyViel. Amounts in ₹. The same maths works in any currency. Education only, not financial advice.",
+     "scheduled": "2026-12-27 20:00 IST"
+    }
+   ],
+   "episode_link": "https://moneyviel.com/learn/smart-money-habits/story-ronnie-first-paycheck-plan/",
+   "review_log": [
+    {
+     "reviewer": 1,
+     "date": "2026-12-16",
+     "verdict": "FIX (Ep2 text + scene, Ep3 costs line, Ep7 tease) - all applied; all numbers recomputed correct"
+    },
+    {
+     "reviewer": 2,
+     "date": "2026-12-16",
+     "verdict": "PASS (2 optional fixes applied: Ep3 costs line, Ep6 Mr. Hoot line); numbers recomputed correct"
+    }
+   ]
   }
  ],
- "next": "After Ronnie's Trip Test: Nia's first earnings saga (teased in the 20 Dec finale) for Mon 21 - Sun 27 Dec; plan + schedule by Sat 19 Dec."
+ "next": "After Nia's First Earnings (21-27 Dec): next Viel Family saga for Mon 28 Dec - Sun 3 Jan; plan + schedule by Sat 26 Dec."
 }
