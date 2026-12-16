@@ -522,5 +522,26 @@
    "Site Health items needing OK: Jetpack Social major update, remove 3 inactive themes"
   ],
   "next_run": "16 Dec 10:40: Ronnie Ep2 live check if not confirmed; Nia saga; BA6; FB group draft; Quora draft if <2 waiting; Wed YouTube Post."
+ },
+ "run_2026-12-16_1040": {
+  "done": [
+   "Step 0: queues healthy (main/kids/kids-channel to 23 Dec); BA6 due (big_last_date 19 Dec). Nothing published since last run; 3 spam comments (4583-4585) marked spam",
+   "YouTube Wed quiz post (SIP average cost, answer Rs 9.73 to comment on 17 Dec): https://www.youtube.com/post/UgkxoSf6CyGPrNKdWn12bQlZl4_-PbFg1ox-",
+   "Pinterest: Ronnie Ep2 live; Nia's First Earnings saga Ep1-7 (21-27 Dec 8 PM) planned, double-reviewed, rendered and scheduled; queue verified (12 pins)",
+   "Quora: 15 Dec tax draft posted by Mukesh; new backlog draft saved: 'How can families effectively manage their finances...' (double review)",
+   "BA6 'The Big Swap Market' spec tools/kids/big/ba006.js, GATE 1 FIX applied; preview 0 freezes; thumb + feature (media 2807) + captions in upload/kids; 4K render started",
+   "Comments: none unresponded on YouTube main or LinkedIn Page"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "FB group draft: Financial Literacy feed has only promos; our 12 Dec post still pending admin approval",
+   "mv_tldr backfill: 1611 (insurance story says life insurance paid out on a layoff - factually wrong) and 1593 (stock-picking story) skipped, flagged to owner"
+  ],
+  "not_done": [
+   "BA6 4K render (~2.5 h), upload to MoneyViel Kids for Wed 23 Dec 17:00 + website post 17:05 (if this session ends first: re-render on the next run)",
+   "FB group draft",
+   "Site Health items needing OK: Jetpack Social major update, remove 3 inactive themes"
+  ],
+  "next_run": "16 Dec 19:40: GATE 4 for BA4 2741 (17:05), kids Ep 29 2732 (18:05), SIP vs Lump Sum 2718 (19:30); share 2718 (Reel/Threads/LinkedIn/Quora), pinned question, IG+FB Story; Ronnie Ep3 live check. 17 Dec 10:40: post the YouTube quiz answer comment (state/checks.json yt_posts_log)."
  }
 }
