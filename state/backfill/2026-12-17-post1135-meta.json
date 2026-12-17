@@ -1,0 +1,5 @@
+{
+ "mv_tldr": "Write 3 goals with amounts and dates.\nSave on salary day: 50/30/20 is a starting guide.\nEmergency fund first: 3–6 months of essentials.\nKnow EPF, PPF and NPS; get health cover, and term cover if someone depends on you.",
+ "mv_try": "Open your latest payslip and find your EPF deduction (if there is one), then set an auto-transfer of your savings for the day after salary day.",
+ "mv_quiz": "[{\"q\": \"Kunal's essentials cost ₹15,000 a month. What is a 3-month emergency fund?\", \"o\": [\"₹15,000\", \"₹45,000\", \"₹90,000\"], \"a\": 1, \"why\": \"3 × ₹15,000 = ₹45,000; 6 months would be ₹90,000.\"}, {\"q\": \"Which is true about building a credit history in India?\", \"o\": [\"You must open a credit card\", \"Paying any loan EMI on time helps\", \"Checking your own report lowers your score\"], \"a\": 1, \"why\": \"On-time repayment of any loan builds history; checking your own report does not hurt it.\"}]"
+}

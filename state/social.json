@@ -677,5 +677,26 @@
   "quora": "skipped (kids post)",
   "jetpack": "FB/IG/Threads success",
   "date": "2026-12-16"
+ },
+ "2765": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "done 2026-12-17 ~20:00 IST (native video post as the Page)",
+  "quora": "https://moneyviel.quora.com/What-is-compound-interest-in-plain-words-Compound-interest-means-your-interest-starts-earning-interest-too-Example",
+  "quora_note": "image top (file upload), 'Read it on MoneyViel' link verified on live post, Not for Reproduction confirmed",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-17",
+  "reel_ig": "https://www.instagram.com/moneyvielcom/reel/DhDYfQFnl9r/",
+  "reel_fb": "posted with IG via Business Suite reels composer (remix: Don't allow, FB story on); caption kept on IG",
+  "threads_video": "https://www.threads.com/@moneyvielcom/post/DhDYmGPHChZ",
+  "pinned_question": "posted + pinned on fAywJ1r56qg",
+  "story": "IG+FB Story 2 frames (social-queue/stories/2026-12-17-*.jpg, fresh-eyes PASS), FB swipe-up link on frame 2, 'Your story has been published'"
+ },
+ "2779": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-17",
+  "note": "published on time at 18:05"
  }
 }

@@ -591,7 +591,24 @@
   "next_run": "17 Dec 19:40: (1) MUKESH OK (17 Dec, in chat): rewrite post 1135 'Personal Finance Blueprint for an Early-Career Professional' the same way as 1593/1611 on 16 Dec - education only, Indian context (EPF/PPF/NPS concepts instead of IRA/employer match; no '20% individual stocks', no 'open a credit card' push; no product/fund names, no return promises; any rule or limit verified by web search with 'as of Dec 2026'), keep the URL/slug, add a short correction note + the standard disclaimer, two reviewers PASS before saving, then add mv_tldr/mv_try/mv_quiz; if the post is Elementor-built edit _elementor_data via REST and run Elementor > Tools > Clear Files & Data; check the live page (200, new text) and homepage/shop/kids 200. (2) GATE 4 for kids Ep 30 2779 (18:05; publish if missed) + Money Word 2765 (19:30); share 2765 (FB+IG Reel, Threads video, LinkedIn Page video, Quora Space post), pinned question on its Short, IG+FB Story; Ronnie Ep4 live check."
  },
  "rewrite_1135": {
-  "approved": "2026-12-17 by Mukesh in chat: rewrite during the 17 Dec 19:40 run like 1593/1611",
-  "status": "todo"
+  "approved": "2026-12-17 by Mukesh in chat",
+  "status": "DONE 17 Dec ~19:55 IST: rewritten for India (EPF/VPF/PPF/NPS concepts, credit history without pushing a card, no individual-stock allocation, no products), correction note + disclaimer, URL/slug kept; reviewer 1 PASS (3 optional fixes applied), reviewer 2 PASS after 2 fixes; mv_tldr/try/quiz added; not Elementor-built (plain content edit); live page 200 with new text; home/shop/kids 200. Source: state/backfill/2026-12-17-post1135-rewrite.html"
+ },
+ "run_2026-12-17_evening": {
+  "done": [
+   "GATE 4: kids Ep 30 2779 (18:05, on time) + Money Word: Compound Interest 2765 (19:30) live, HEAD 200, Jetpack FB/IG/Threads success; no pending comments",
+   "Post 1135 rewritten (see rewrite_1135)",
+   "2765: pinned question on fAywJ1r56qg, LinkedIn Page video, FB+IG Reel DhDYfQFnl9r (Don't allow remix, FB story on, caption kept), Threads video DhDYmGPHChZ, Quora Space post (image, link, NFR)",
+   "IG+FB Story 2 frames (start at 25 vs 35 trade-off; fresh-eyes PASS)",
+   "YouTube main comments: none unresponded"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "FB group draft: evening run (morning run handles it)"
+  ],
+  "notes": [
+   "Video for LinkedIn/Meta/Threads re-encoded to 1080x1920 30fps 8.4 MB (file_upload limit 10 MB). Quora: paste goes where the editor's caret is: dispatch mousedown/mouseup/click on the empty section under the image before pasting; link via toolbar 'Add link' (JS click keeps selection) + Enter URL + Add Link; NFR needs the OK confirm dialog."
+  ],
+  "next_run": "18 Dec 10:40: Ronnie Ep4 live check if not confirmed tonight; FB group draft; Quora draft if <2 waiting; usual GATE 4."
  }
 }
