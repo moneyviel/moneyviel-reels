@@ -586,9 +586,12 @@
    "Story + Reels: evening run (tie to tonight's 2765)"
   ],
   "flag_for_mukesh": [
-   "Post 1135 'Personal Finance Blueprint for an Early-Career Professional' (2023) uses US terms (IRAs, employer match) and suggests 20% in individual stocks and opening a credit card: needs a rewrite like 1593/1611 - ask before changing.",
    "Kids posts 2730 and 2732 missed their 18:05 time (WP-Cron); watch tonight's 2779."
   ],
-  "next_run": "17 Dec 19:40: GATE 4 for kids Ep 30 2779 (18:05; publish if missed) + Money Word 2765 (19:30); share 2765 (FB+IG Reel, Threads video, LinkedIn Page video, Quora Space post), pinned question on its Short, IG+FB Story; Ronnie Ep4 live check."
+  "next_run": "17 Dec 19:40: (1) MUKESH OK (17 Dec, in chat): rewrite post 1135 'Personal Finance Blueprint for an Early-Career Professional' the same way as 1593/1611 on 16 Dec - education only, Indian context (EPF/PPF/NPS concepts instead of IRA/employer match; no '20% individual stocks', no 'open a credit card' push; no product/fund names, no return promises; any rule or limit verified by web search with 'as of Dec 2026'), keep the URL/slug, add a short correction note + the standard disclaimer, two reviewers PASS before saving, then add mv_tldr/mv_try/mv_quiz; if the post is Elementor-built edit _elementor_data via REST and run Elementor > Tools > Clear Files & Data; check the live page (200, new text) and homepage/shop/kids 200. (2) GATE 4 for kids Ep 30 2779 (18:05; publish if missed) + Money Word 2765 (19:30); share 2765 (FB+IG Reel, Threads video, LinkedIn Page video, Quora Space post), pinned question on its Short, IG+FB Story; Ronnie Ep4 live check."
+ },
+ "rewrite_1135": {
+  "approved": "2026-12-17 by Mukesh in chat: rewrite during the 17 Dec 19:40 run like 1593/1611",
+  "status": "todo"
  }
 }
