@@ -9,33 +9,8 @@
  "copies_checked": "2026-12-11",
  "copies_checked_note": "2026-12-11: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video) + YouTube search \"Piggu Sikka\" and \"MoneyViel\": only our own MoneyViel Kids uploads or unrelated videos; no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-15T11:45+05:30",
+ "replies_last": "2026-12-17T11:30+05:30",
  "replies_log": [
-  {
-   "date": "2026-11-26",
-   "count": 0,
-   "note": "19:40 run: no unresponded main YouTube comments, no X mentions, no pending website comments."
-  },
-  {
-   "date": "2026-11-27",
-   "count": 0,
-   "note": "10:40 run: no unresponded main YouTube comments, no X mentions, no LinkedIn Page comments, Quora Space 0 comments, website: 3 pending = spam."
-  },
-  {
-   "date": "2026-11-27",
-   "count": 0,
-   "note": "19:40 run: no unresponded main YouTube comments, no X mentions, no LinkedIn Page comments; website: 1 pending = spam."
-  },
-  {
-   "date": "2026-11-28",
-   "count": 1,
-   "note": "10:40 run: 1 YouTube reply (Meal Planning Short sOou8dIIntY, comment 'Yes please'); no X mentions, no LinkedIn Page comments, Quora Space 0 comments; website: 3 pending = link spam (4531-4533) marked spam."
-  },
-  {
-   "date": "2026-11-29",
-   "count": 0,
-   "note": "10:40 run: no unresponded main YouTube comments, no X mentions, no LinkedIn Page comments. Website comments not checked (wp-admin logged out). Website: no pending comments (checked after owner login)."
-  },
   {
    "date": "2026-11-29",
    "count": 0,
@@ -100,6 +75,11 @@
    "date": "2026-12-15",
    "count": 0,
    "note": "10:40 run: no unresponded main YouTube comments, no LinkedIn Page activity, no genuine pending website comments. X paused."
+  },
+  {
+   "date": "2026-12-17",
+   "count": 0,
+   "note": "10:40 run: no unresponded main YouTube comments, no new LinkedIn Page comments, website: 1 spam (4590) marked spam. X paused."
   }
  ],
  "numbers_week": "2026-12-14",
@@ -218,7 +198,7 @@
   }
  ],
  "quora_nfr_last": "2026-12-05 ~07:40 IST: Space post (bank statement check) marked Not for Reproduction.",
- "comments_hold_checked": "2026-12-15: 1 spam (4581) marked spam",
+ "comments_hold_checked": "2026-12-17: 1 spam (4590) marked spam",
  "x_replies_log": [
   {
    "date": "2026-12-04",
@@ -380,7 +360,8 @@
    "url": "https://www.youtube.com/post/UgkxoSf6CyGPrNKdWn12bQlZl4_-PbFg1ox-",
    "tied_to": "SIP vs Lump Sum Short/post 2718 (16 Dec 19:30)",
    "answer_comment": "Answer: ₹9.73. ₹1,000 bought 100 units at ₹10, 125 at ₹8 and 83.33 at ₹12 = 308.33 units for ₹3,000. ₹3,000 ÷ 308.33 = ₹9.73. A fixed amount buys more units when the price is low; this is called rupee-cost averaging. Your average cost is never higher than the simple average of the prices, and it is lower whenever prices move. But it does not guarantee a profit. Education only, not financial advice.",
-   "review": "reviewer 1 PASS (answer-comment wording fix applied)"
+   "review": "reviewer 1 PASS (answer-comment wording fix applied)",
+   "answer_posted": "2026-12-17 10:40 run (comment as MoneyViel)"
   }
  ],
  "site_health_log": [

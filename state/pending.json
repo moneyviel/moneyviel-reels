@@ -10,7 +10,7 @@
  },
  "x_blocked": "Resolved 2026-11-19 10:30 IST: no email popup on X; 2231 shared.",
  "wp_login": "2026-12-03: hPanel route retired (blocked by the permission check). Owner logged in once with Remember Me; Code Snippet 20 keeps it for 1 year with weekly renewal. Runs open moneyviel.com/wp-admin directly (RUNBOOK section 6).",
- "mv_tldr_backfill": "1593 done 16 Dec (rewrite). 1611 corrected 16 Dec (mv fields still empty - add next run). Then newest published 38/66 posts without mv_tldr.",
+ "mv_tldr_backfill": "Done 17 Dec: 2480, 1144 (reviewer PASS). Skipped 1135 (old 2023 post with US terms 'IRA'/'employer match' and '20% to individual stocks' - needs a rewrite, flagged to Mukesh). Left without fields: 1674 (stock-market red flags), 1526, 1142, 1133.",
  "batch_b1203": {
   "status": "DONE 2026-11-30: 7 main + 7 kids Shorts scheduled, 14 posts scheduled (see batch/b1203/post_ids.json).",
   "todo": [],
@@ -569,5 +569,26 @@
    "social-queue/2026-12-16-guide.mp4 can be deleted once pinned question is done (all 4 natives done; X paused)"
   ],
   "next_run": "17 Dec 10:40: if YouTube signed in: pinned question on Ccnz1h7kNZo + quiz answer comment (yt_posts_log); Ronnie Ep3 live check; usual GATE 4."
+ },
+ "run_2026-12-17_1040": {
+  "done": [
+   "Step 0: queues healthy (main/kids/kids-channel/BA to 23 Dec); no batch. Nothing published since last run (tonight: kids Ep 30 2779 18:05, Money Word: Compound Interest 2765 19:30)",
+   "YouTube signed in again: pinned question posted + pinned on Ccnz1h7kNZo (SIP vs Lump Sum); Wed quiz answer comment (Rs 9.73) posted on the YouTube post; social-queue/2026-12-16-guide.mp4 deleted",
+   "Website: spam 4590 marked spam; mv_tldr/try/quiz added to 2480 + 1144 (reviewer PASS)",
+   "Quora: 16 Dec family-budget draft posted by Mukesh; new backlog draft saved: 'Is 50,000 INR salary per month enough to live in India?' (double review)",
+   "Pinterest Ronnie Ep3 live (Ep4 due 20:00 tonight)",
+   "Comments: none unresponded on YouTube main, LinkedIn Page"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "FB group draft: Financial Literacy feed still only promos/reels; our 12 Dec post still pending admin approval (5 days)",
+   "YouTube Post: Thu (Mon/Wed/Fri only)",
+   "Story + Reels: evening run (tie to tonight's 2765)"
+  ],
+  "flag_for_mukesh": [
+   "Post 1135 'Personal Finance Blueprint for an Early-Career Professional' (2023) uses US terms (IRAs, employer match) and suggests 20% in individual stocks and opening a credit card: needs a rewrite like 1593/1611 - ask before changing.",
+   "Kids posts 2730 and 2732 missed their 18:05 time (WP-Cron); watch tonight's 2779."
+  ],
+  "next_run": "17 Dec 19:40: GATE 4 for kids Ep 30 2779 (18:05; publish if missed) + Money Word 2765 (19:30); share 2765 (FB+IG Reel, Threads video, LinkedIn Page video, Quora Space post), pinned question on its Short, IG+FB Story; Ronnie Ep4 live check."
  }
 }

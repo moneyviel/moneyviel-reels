@@ -218,5 +218,21 @@
    "https://rbi.org.in/FinancialEducation/fame.aspx"
   ],
   "note": "table pasted as a list (Quora editor flattens tables)"
+ },
+ {
+  "date": "2026-12-17",
+  "question": "Is 50,000 INR salary per month enough to live in India?",
+  "link": "https://www.quora.com/Is-50-000-INR-salary-per-month-enough-to-live-in-India",
+  "file": "state/quora/2026-12-17-50000-salary-enough.html",
+  "reviewers": [
+   "1: PASS (optional opening tone fix applied)",
+   "2: PASS with fixes - term life cover for dependants, checklist wording, food-inflation line applied; SEBI-adviser disclaimer change NOT applied (founder's exact 0w wording kept)"
+  ],
+  "sources": [
+   "https://www.incometaxindia.gov.in/w/tax-rates%E2%80%8B (87A rebate, new regime)",
+   "https://www.businesstoday.in/personal-finance/tax/story/income-tax-slabs-fy-2026-27-will-rates-change-from-april-1-under-new-tax-rules-details-523303-2026-04-01 (FY 2026-27 unchanged, std deduction 75,000)",
+   "https://ddindia.co.in/2026/12/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/ (CPI Nov 2026 6.17%, food 9.04%, MoSPI 14 Dec)"
+  ],
+  "note": "Budgets pasted as 3 lines (Quora flattens tables). PF specifics avoided (EPF rules changed in 2026)."
  }
 ]
