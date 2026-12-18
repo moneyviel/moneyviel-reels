@@ -250,5 +250,20 @@
    "https://www.5paisa.com/blog/sebi-extends-accredited-investor-compliance-deadline-for-angel-funds-to-march-2027"
   ],
   "note": "Backlog item; old draft text replaced. Lists pasted as numbered/bullet lines (Quora flattens <ol>/<ul>)."
+ },
+ {
+  "date": "2026-12-19",
+  "question": "If we invest 100 rupees daily, how much will we get in 3 years? What is the best method for investment?",
+  "link": "https://www.quora.com/drafts (backlog draft, text replaced)",
+  "file": "state/quora/2026-12-19-100-daily-3-years.md",
+  "reviewers": [
+   "1: PASS with 2 fixes (debt funds wording, softer short answer) + optional (5-7 years, tax year 2026-27) - all applied",
+   "2: PASS with 2 fixes (short-answer equity line with assumed 12%, checklist wording) - applied"
+  ],
+  "sources": [
+   "https://upstox.com/news/personal-finance/investing/fixed-deposit-interest-rates-december-2026-6-banks-hike-fd-rates-after-rbi-s-repo-rate-increase-full-list/article-204694/ (repo 6% on 4 Dec 2026; 2-3 yr FDs 6.25-6.55%)",
+   "https://www.hdfc.bank.in/blogs/mutual-funds/mutual-fund-taxation-in-fy-2026-27 (STCG 20%, LTCG 12.5% above 1.25 lakh, debt at slab)"
+  ],
+  "note": "All numbers computed in Python (RD quarterly compounding, SIP monthly-equivalent). Pasted as text/html only, no <a>. Drafts waiting: this + 50,000 salary (17 Dec)."
  }
 ]
