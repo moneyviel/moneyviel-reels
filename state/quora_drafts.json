@@ -234,5 +234,21 @@
    "https://ddindia.co.in/2026/12/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/ (CPI Nov 2026 6.17%, food 9.04%, MoSPI 14 Dec)"
   ],
   "note": "Budgets pasted as 3 lines (Quora flattens tables). PF specifics avoided (EPF rules changed in 2026)."
+ },
+ {
+  "date": "2026-12-18",
+  "question": "Starting your own business vs investing into start ups, which can give you financial freedom (if successful)?",
+  "link": "https://www.quora.com/Starting-your-own-business-vs-investing-into-start-ups-which-can-give-you-financial-freedom-if-successful",
+  "file": "state/quora/2026-12-18-business-vs-startups.md",
+  "reviewers": [
+   "1: PASS with minor fixes (lower-risk wording, compounding method, BLS cohort/date, liquidity softened, SEBI dates, rule-of-thumb) - applied",
+   "2: PASS after 2 fixes (SIP timing, accredited-investor/unregulated-deals warning) + optional India-inflation note - applied"
+  ],
+  "sources": [
+   "https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm",
+   "https://www.khaitanco.com/sites/default/files/2025-09/ERGO%20-%20Revised%20regulatory%20framework%20for%20Angel%20Funds%20under%20AIF%20regulations%20-%2016%20September%202025.pdf",
+   "https://www.5paisa.com/blog/sebi-extends-accredited-investor-compliance-deadline-for-angel-funds-to-march-2027"
+  ],
+  "note": "Backlog item; old draft text replaced. Lists pasted as numbered/bullet lines (Quora flattens <ol>/<ul>)."
  }
 ]

@@ -610,5 +610,25 @@
    "Video for LinkedIn/Meta/Threads re-encoded to 1080x1920 30fps 8.4 MB (file_upload limit 10 MB). Quora: paste goes where the editor's caret is: dispatch mousedown/mouseup/click on the empty section under the image before pasting; link via toolbar 'Add link' (JS click keeps selection) + Enter URL + Add Link; NFR needs the OK confirm dialog."
   ],
   "next_run": "18 Dec 10:40: Ronnie Ep4 live check if not confirmed tonight; FB group draft; Quora draft if <2 waiting; usual GATE 4."
+ },
+ "run_2026-12-18_1040": {
+  "done": [
+   "Step 0: queues healthy (main/kids/kids-channel/BA to 23 Dec); no batch. Nothing published since last run (tonight: kids Ep 31 2781 18:05, Weekend Challenge 2767 19:30)",
+   "Website: spam 4592, 4593 marked spam; mv_tldr/try/quiz added to 1142 (reviewer FIX applied); live page shows 60-second card",
+   "YouTube Fri image post: https://www.youtube.com/post/UgkxhFNpoxv4nDDb5hPlpOUAFwquSku40PAM",
+   "Quora: backlog draft saved (business vs startup investing, double review); 50,000 salary draft still waiting for Mukesh",
+   "FB group: comment typed (not posted) on Financial Literacy retire-55-or-65 post, tab left open",
+   "Pinterest: Ronnie Ep4 live (gone from scheduled queue); 10 pins queued (Ronnie Ep5-7, Nia Ep1-7)",
+   "Weekly copy check: no copies",
+   "Comments: none unresponded on YouTube main, LinkedIn Page"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "Story + Reels: evening run (tie to tonight's 2767)"
+  ],
+  "notes": [
+   "Two Chrome browsers are now connected to the account; this run selected 'Browser 1' (f16014b1..., the runbook's MoneyViel Chrome) and confirmed wp-admin, Quora and YouTube are the MoneyViel accounts."
+  ],
+  "next_run": "18 Dec 19:40: GATE 4 for 2781 + 2767 (watch 18:05 WP-Cron); share 2767: pinned question on i5WRRod1C_8, FB+IG Reel, Threads video, LinkedIn Page video, Quora Space post; Story frames; Ronnie Ep5 live check. Backfill next: 1133, 1526 (1674 needs care: stock-market content)."
  }
 }
