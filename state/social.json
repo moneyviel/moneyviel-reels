@@ -698,5 +698,26 @@
   "jetpack": "FB/IG/Threads success",
   "date": "2026-12-17",
   "note": "published on time at 18:05"
+ },
+ "2781": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-18",
+  "note": "published on time at 18:05"
+ },
+ "2767": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "done 2026-12-19 ~02:05 IST (native video post as the Page; 1080p copy, 9.3 MB, because the upload tool takes max 10 MB)",
+  "quora": "https://moneyviel.quora.com/Could-YOU-save-13-780-in-2027-starting-with-just-10-The-52-week-challenge-is-simple-save-10-in-week-1-then-add",
+  "quora_note": "image top (file_upload into the editor's image input after ctrl+Home), link via select + ctrl+K + typed URL + Enter (JS-only linking does not stick), verified <a> on live post; Not for Reproduction confirmed (page data isNotForReproduction:true)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-18",
+  "pinned_question": "posted + pinned on i5WRRod1C_8 (19 Dec ~02:20 IST)",
+  "reel_ig": "pending: next run (this run started late, ~01:35 IST)",
+  "reel_fb": "pending: next run",
+  "threads_video": "pending: next run",
+  "story": "18 Dec Story not done (run started after midnight IST)"
  }
 }

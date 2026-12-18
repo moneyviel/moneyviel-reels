@@ -630,5 +630,6 @@
    "Two Chrome browsers are now connected to the account; this run selected 'Browser 1' (f16014b1..., the runbook's MoneyViel Chrome) and confirmed wp-admin, Quora and YouTube are the MoneyViel accounts."
   ],
   "next_run": "18 Dec 19:40: GATE 4 for 2781 + 2767 (watch 18:05 WP-Cron); share 2767: pinned question on i5WRRod1C_8, FB+IG Reel, Threads video, LinkedIn Page video, Quora Space post; Story frames; Ronnie Ep5 live check. Backfill next: 1133, 1526 (1674 needs care: stock-market content)."
- }
+ },
+ "next_run": "19 Dec 10:40: (1) post 2767's Short (social-queue/2026-12-18-challenge.mp4) as IG+FB Reel and Threads video (use a <10 MB 1080p copy for the file_upload tool), then delete the mp4; (2) 19 Dec items: GATE 4 for BA5 2763 (17:05) and Ep 32 2783 (18:05) in the evening run, Family Money 19:30 share (LinkedIn video, Quora, Reel, Threads, pinned question), IG+FB Story, Pinterest saga check, Quora draft (max 2 waiting), FB group draft. Note: the 18 Dec 19:40 run fired ~6 h late (started 01:35 IST 19 Dec)."
 }
