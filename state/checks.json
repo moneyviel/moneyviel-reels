@@ -1,6 +1,6 @@
 {
  "kids_ads_note": "2026-12-15: snippet 5 active; /kids/, /wonder-trail/, /kids-money-corner/, newest kids post (Ep 27): no AdSense, no gtag; normal post (2714) has both.",
- "gate4_last": "2026-12-18 19:40 run (started 19 Dec ~01:35 IST): 2781 + 2767 live, HEAD 200, Jetpack FB/IG/Threads success",
+ "gate4_last": "2026-12-19 19:40 run (started ~22:45 IST): 2763 + 2783 + 2769 live, HEAD 200, Jetpack FB/IG/Threads success",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
  "comments_swept": "2026-12-15",
@@ -9,18 +9,8 @@
  "copies_checked": "2026-12-18",
  "copies_checked_note": "2026-12-18: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video) + YouTube search \"Piggu Sikka MoneyViel Kids\", \"MoneyViel\", \"The Strong Pencil Piggu\": only our own MoneyViel Kids uploads or unrelated videos (Mr. Pig's Money Adventures Short is 8 months old, not ours); no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-19T02:25+05:30",
+ "replies_last": "2026-12-19T23:15+05:30",
  "replies_log": [
-  {
-   "date": "2026-12-02",
-   "count": 0,
-   "note": "10:40 run: no unresponded main YouTube comments, no X mentions, LinkedIn Page activity empty, no pending website comments."
-  },
-  {
-   "date": "2026-12-02",
-   "count": 0,
-   "note": "21:35 run: no unresponded main YouTube comments, no X mentions. IG/FB/LinkedIn/website comments not scanned."
-  },
   {
    "date": "2026-12-05",
    "count": 0,
@@ -80,6 +70,11 @@
    "date": "2026-12-19",
    "count": 0,
    "note": "18 Dec evening run (late): no unresponded main YouTube comments; website 3 spam marked; X paused."
+  },
+  {
+   "date": "2026-12-19",
+   "count": 0,
+   "note": "evening run: no unresponded main YouTube comments, no comments on IG reels, LinkedIn 0 notifications, no genuine website comments."
   }
  ],
  "numbers_week": "2026-12-14",
@@ -198,7 +193,7 @@
   }
  ],
  "quora_nfr_last": "2026-12-05 ~07:40 IST: Space post (bank statement check) marked Not for Reproduction.",
- "comments_hold_checked": "2026-12-19: 3 spam (4594 casino link, 4595, 4596 off-topic foreign promo) marked spam",
+ "comments_hold_checked": "2026-12-19 (evening): 2 spam (4597 off-topic foreign promo, 4598 link spam) marked spam",
  "x_replies_log": [
   {
    "date": "2026-12-04",
