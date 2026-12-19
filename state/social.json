@@ -751,5 +751,20 @@
   "jetpack": "FB/IG/Threads success",
   "date": "2026-12-19",
   "note": "Big Adventure 5 post, published 17:05"
+ },
+ "2771": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "date": "2026-12-20",
+  "note": "Pre-scheduled on 19 Dec ~23:45 IST because Mukesh's laptop is off on 20 Dec (post goes live 20:15)",
+  "linkedin": "SCHEDULED 20 Dec 20:30 IST (native video as the Page; link https://moneyviel.com/?p=2771)",
+  "reel_fb": "SCHEDULED 20 Dec 20:30 IST via Business Suite (remix: Don't allow; caption added after scheduling)",
+  "reel_ig": "SCHEDULED 20 Dec 20:30 IST via Business Suite (caption added after scheduling)",
+  "threads_video": "SCHEDULED 20 Dec 20:30 IST (Threads composer Schedule)",
+  "quora": "pending: Quora has no scheduler; next run (Mon 21 Dec 10:40) posts it",
+  "pinned_question": "pending: Short CP9RDbUYtTU goes public 20 Dec; next run pins the question"
+ },
+ "story-2026-12-20": {
+  "story": "IG+FB Story 2 frames (social-queue/stories/2026-12-20-*.jpg: trip choice A/B/C, Ronnie chose B; maths 12000-6500=5500, 3% of 5500=165, 6500-6000=500; fresh-eyes PASS with 1 wording fix), SCHEDULED 20 Dec 20:30 IST via Business Suite story composer, link on frame 2 -> https://moneyviel.com/",
+  "date": "2026-12-20"
  }
 }
