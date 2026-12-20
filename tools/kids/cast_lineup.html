@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:F;src:url(Fredoka.ttf)}body{margin:0;width:2400px;height:1350px;background:#fff;font-family:F;color:#2b1d3a;overflow:hidden}</style><script src="cast2027.js"></script></head><body>
+<svg id="s" width="2400" height="1350" viewBox="0 0 2400 1350"></svg><script>
+const S=document.getElementById('s');
+const measure=(g)=>{const t=document.createElementNS('http://www.w3.org/2000/svg','g');t.innerHTML=g;S.appendChild(t);t.querySelectorAll('.sh').forEach(e=>e.remove());const b=t.getBBox();S.removeChild(t);return b;};
+const cast=[['Mr. Hoot',MVK27.hoot('happy'),1.15],['Chia',MVK27.chia('happy'),1.0],['Duggu',MVK27.duggu('happy'),1.0],['Pip',MVK27.pip('happy'),0.7]];
+const KID=720, GROUND=1170; // kid height in px
+const kb=measure(cast[2][1]);
+let x=170, out=`<text x="90" y="110" font-family="F" font-weight="700" font-size="72" fill="#2b1d3a">MoneyViel Kids · the 2027 cast</text><text x="90" y="160" font-family="F" font-size="32" fill="#8a7a9a">line-up to scale · kids = 1.0 · Pip ≈ 0.7 · Mr. Hoot ≈ 1.15</text><line x1="80" x2="2320" y1="${GROUND}" y2="${GROUND}" stroke="#eee" stroke-width="3"/>`;
+const items=cast.map(([n,g,k])=>{const b=measure(g);const sc=KID*k/b.height;return {n,g,b,sc,w:b.width*sc};});
+const tot=items.reduce((a,i)=>a+i.w,0), gap=(2240-tot)/3; x=80;
+// kid height reference excludes the ball: measure Duggu without ball
+const kidH=measure(MVK27.duggu('happy',{ball:false})).height;
+items.forEach(it=>{ if(it.n==='Duggu'){it.sc=KID/kidH; it.w=it.b.width*it.sc;} });
+const tot2=items.reduce((a,i)=>a+i.w,0), gap2=(2240-tot2)/3;
+items.forEach(({n,g,b,sc,w})=>{const tx=x-b.x*sc, ty=GROUND-(b.y+b.height)*sc;
+ out+=`<g transform="translate(${tx} ${ty}) scale(${sc})">${g}</g><text x="${x+w/2}" y="${GROUND+75}" text-anchor="middle" font-family="F" font-weight="600" font-size="48" fill="#6b5a7b">${n}</text>`; x+=w+gap2;});
+S.innerHTML=out;
+</script></body></html>

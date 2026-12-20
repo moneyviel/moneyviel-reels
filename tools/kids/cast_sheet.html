@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:F;src:url(Fredoka.ttf)}
+body{margin:0;width:2400px;height:1350px;background:#fff;font-family:F,sans-serif;color:#2b1d3a;overflow:hidden}
+.hdr{position:absolute;left:70px;top:36px;font-size:74px;font-weight:700}
+.hdr small{font-size:30px;font-weight:500;color:#8a7a9a;margin-left:22px}
+.tag{position:absolute;right:70px;top:56px;font-size:28px;color:#fff;background:#e0408f;border-radius:30px;padding:8px 26px;font-weight:600}
+.box{position:absolute;text-align:center}
+.box .lbl{font-size:30px;font-weight:600;color:#6b5a7b;margin-top:-6px}
+.ground{position:absolute;left:70px;right:70px;height:2px;background:#eee}
+.rowlbl{position:absolute;left:70px;font-size:26px;letter-spacing:3px;color:#b0a0c0;font-weight:600}
+.sw{position:absolute;top:1170px;width:220px;text-align:center;font-size:24px}
+.sw div{height:90px;border-radius:18px;border:2px solid rgba(0,0,0,.1);margin-bottom:8px}
+.sw b{display:block;font-size:22px;font-weight:600}
+.sw span{color:#8a7a9a;font-size:20px}
+.note{position:absolute;right:70px;top:1120px;width:0}
+</style><script src="cast2027.js"></script></head><body><div id="r"></div><script>
+const Q=new URLSearchParams(location.search), who=Q.get('c')||'duggu';
+const NAMES={duggu:'Duggu',chia:'Chia',pip:'Pip',hoot:'Mr. Hoot'};
+const SUB={duggu:'the football-mad boy · age 6–7',chia:'the clever, curious girl · age 6–7',pip:'the robot piggy bank',hoot:'the wise shop owl'};
+const SW={
+ duggu:[['Skin','#dfa577'],['Hair','#1d1a1c'],['Eyes','#6a3a1a'],['Stripe blue','#8fcdf0'],['Shirt white','#ffffff'],['Shorts','#262329'],['Socks','#f4f4f4'],['Boots','#1f1c1e']],
+ chia:[['Skin','#dfa577'],['Hair','#4a2716'],['Eyes','#6a3a1a'],['T-shirt','#f7c53c'],['Dungarees','#8e5cc4'],['Bow','#ffcf2e'],['Freckles','#a8643c'],['Shoes','#5a3424']],
+ pip:[['Pink metal','#f29aa6'],['Shade','#d97486'],['Eye glow','#59d2ff'],['Star','#ffc533'],['Grille','#a86a3a'],['Brass legs','#c99a4a'],['Jar lights','#4fd36b'],['','#3fa3ff|#ff8c2e|#a35cff']],
+ hoot:[['Feathers','#8a5a33'],['Dark feather','#64401f'],['Chest','#ecd4a8'],['Eyes','#f4a51c'],['Glasses','#d9a520'],['Bow tie','#d4362c'],['Apron','#4f9045'],['Beak & feet','#f0a43a']]};
+const svg=(inner,w,h)=>`<svg width="${w}" height="${h}" viewBox="0 0 200 200">${inner}</svg>`;
+const f=MVK27[who];
+let h=`<div class="hdr">${NAMES[who]}<small>${SUB[who]}</small></div><div class="tag">MoneyViel Kids · model sheet 2027</div>`;
+h+=`<div class="rowlbl" style="top:150px">TURNAROUND</div>`;
+const views=[['front','Front'],['q','3/4 view'],['side','Side view']];
+views.forEach(([v,l],i)=>{h+=`<div class="box" style="left:${90+i*620}px;top:170px;width:600px">${svg(f('happy',{view:v}),600,600)}<div class="lbl">${l}</div></div>`;});
+h+=`<div class="rowlbl" style="top:150px;left:1980px">EXPRESSIONS</div>`;
+['happy','wow','think','wink'].forEach((m,i)=>{const x=1960+(i%2)*200, y=190+Math.floor(i/2)*300;
+ h+=`<div class="box" style="left:${x}px;top:${y}px;width:200px">${svg(f(m,{view:'front',ball:false}),200,200).replace('viewBox="0 0 200 200"',(who==='duggu'||who==='chia')?'viewBox="25 0 150 150"':'viewBox="0 0 200 200"')}<div class="lbl" style="font-size:24px;margin-top:4px">${m}</div></div>`;});
+h+=`<div class="rowlbl" style="top:830px">FULL-BODY EXPRESSIONS</div>`;
+['happy','wow','think','wink'].forEach((m,i)=>{h+=`<div class="box" style="left:${90+i*300}px;top:850px;width:280px">${svg(f(m,{view:'front',ball:false}),280,280)}</div>`;});
+h+=`<div class="rowlbl" style="top:830px;left:1320px">COLOUR SWATCHES</div>`;
+SW[who].forEach(([n,c],i)=>{const x=1320+(i%4)*260, y=1170+Math.floor(i/4)*0; });
+// swatches: 8 in two rows of 4 at the right of the body-expressions
+SW[who].forEach(([n,c],i)=>{const x=1320+(i%4)*260, y=880+Math.floor(i/4)*220;
+ const bg=c.includes('|')?`linear-gradient(90deg,${c.split('|').map((k,j,a)=>`${k} ${j/a.length*100}%,${k} ${(j+1)/a.length*100}%`).join(',')})`:c;
+ h+=`<div class="sw" style="left:${x}px;top:${y}px"><div style="background:${bg}"></div><b>${n||'Jar lights'}</b><span>${c.split('|').join(' ')}</span></div>`;});
+document.getElementById('r').innerHTML=h;
+</script></body></html>
