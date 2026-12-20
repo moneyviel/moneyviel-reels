@@ -50,10 +50,10 @@
   {
    "type": "question",
    "open": true,
-   "q": "Sale ends tonight. Borrow ₹799 from savings?",
+   "q": "₹500 off, ends tonight. Borrow ₹799 from savings?",
    "options": [
     {
-     "t": "Yes, save the ₹500",
+     "t": "Yes, grab ₹500 off",
      "e": "🛒"
     },
     {

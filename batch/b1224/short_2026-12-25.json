@@ -3,7 +3,7 @@
  "label": "WEEKEND CHALLENGE",
  "hook": {
   "text": "Be honest: how did YOUR money do in 2026?",
-  "emoji": "📅"
+  "emoji": "🗓️"
  },
  "promise": "Rate yourself in 20 seconds",
  "scenes": [
@@ -18,7 +18,7 @@
    "meaning": [
     "4? Great year 💪",
     "2–3? Pick one fix",
-    "0–1? Start with a look-back"
+    "0–1? Start with a review"
    ]
   },
   {
@@ -40,9 +40,9 @@
   }
  ],
  "end": {
-  "emoji": "📅",
+  "emoji": "🗓️",
   "lines": [
-   "30 minutes. One win, one leak, one rule."
+   "One win, one leak, one rule for 2027."
   ],
   "cta": "Comment A or B 👇"
  }

@@ -2,7 +2,7 @@
  "format": "thisorthat",
  "label": "FAMILY MONEY",
  "hook": {
-  "text": "₹2,499 headphones = how many hours?",
+  "text": "YOUR teen wants ₹2,499 headphones. Now what?",
   "emoji": "⏳"
  },
  "promise": "Two real parent choices",
@@ -11,7 +11,7 @@
   {
    "type": "thisorthat",
    "open": true,
-   "q": "Your teen earns ₹162.50 an hour. The buy is about 15 hours.",
+   "q": "Teen's buy: ₹2,499 ≈ 15 hours of work.",
    "a": {
     "e": "🛒",
     "title": "Let them buy it",
@@ -22,7 +22,7 @@
    },
    "b": {
     "e": "⏳",
-    "title": "Suggest a 7-day wait",
+    "title": "Wait 7 days",
     "lines": [
      "Then decide again"
     ],

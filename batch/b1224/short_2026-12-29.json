@@ -10,10 +10,10 @@
   {
    "type": "spot",
    "title": "Victor's gym year",
-   "q": "Which line made each visit so costly?",
+   "q": "What made visits costly?",
    "lines": [
     {
-     "t": "Yearly plan, 25% off",
+     "t": "Yearly, 25% off",
      "v": "₹18,000"
     },
     {
@@ -21,7 +21,7 @@
      "v": "9"
     },
     {
-     "t": "Auto-renews 2 Jan",
+     "t": "Auto-renew",
      "v": "On"
     },
     {
@@ -30,7 +30,7 @@
     }
    ],
    "answer": 1,
-   "why": "9 visits made it ₹2,000 a visit."
+   "why": "Only 9 visits: ₹18,000 ÷ 9 = ₹2,000 each."
   },
   {
    "type": "question",
@@ -38,11 +38,11 @@
    "q": "YOUR New Year plan: pay how?",
    "options": [
     {
-     "t": "Yearly, stay committed",
-     "e": "📅"
+     "t": "Yearly: stay committed",
+     "e": "💳"
     },
     {
-     "t": "Monthly for 3 months",
+     "t": "Monthly: 3-month test",
      "e": "🗓️"
     }
    ],

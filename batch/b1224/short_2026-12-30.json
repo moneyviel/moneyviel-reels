@@ -2,7 +2,7 @@
  "format": "guess",
  "label": "GUIDE",
  "hook": {
-  "text": "YOUR 2027 goal: ₹60,000 in 12 months?",
+  "text": "Can YOU save ₹60,000 in 2027?",
   "emoji": "🎯"
  },
  "promise": "Guess the monthly number",

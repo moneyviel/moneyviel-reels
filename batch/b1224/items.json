@@ -39,7 +39,7 @@
     "text": "YOUR cab costs ₹160 more a day. Guess the yearly cost?",
     "emoji": "🚕"
    },
-   "promise": "Guess the yearly price",
+   "promise": "Guess the yearly cost",
    "scenes": [
     {
      "type": "guess",
@@ -52,7 +52,7 @@
      "answer": 1,
      "value": 42240,
      "prefix": "₹",
-     "why": "₹160 × 22 × 12. That is the opportunity cost."
+     "why": "₹160 × 22 × 12. Small costs add up."
     },
     {
      "type": "question",
@@ -166,7 +166,7 @@
   "yt_tags": "year end money review, financial review of the year, money habits, how to review your spending, new year money goals, budgeting tips, money leaks",
   "featured": {
    "title": "Your 30-Minute 2026 Money Look-Back",
-   "emoji": "📅",
+   "emoji": "🗓️",
    "badge": "WEEKEND CHALLENGE",
    "lines": "Your 30-Minute|2026 Money Look-Back"
   },
@@ -177,7 +177,7 @@
    "label": "WEEKEND CHALLENGE",
    "hook": {
     "text": "Be honest: how did YOUR money do in 2026?",
-    "emoji": "📅"
+    "emoji": "🗓️"
    },
    "promise": "Rate yourself in 20 seconds",
    "scenes": [
@@ -192,7 +192,7 @@
      "meaning": [
       "4? Great year 💪",
       "2–3? Pick one fix",
-      "0–1? Start with a look-back"
+      "0–1? Start with a review"
      ]
     },
     {
@@ -214,9 +214,9 @@
     }
    ],
    "end": {
-    "emoji": "📅",
+    "emoji": "🗓️",
     "lines": [
-     "30 minutes. One win, one leak, one rule."
+     "One win, one leak, one rule for 2027."
     ],
     "cta": "Comment A or B 👇"
    }
@@ -305,7 +305,7 @@
    "format": "thisorthat",
    "label": "FAMILY MONEY",
    "hook": {
-    "text": "₹2,499 headphones = how many hours?",
+    "text": "YOUR teen wants ₹2,499 headphones. Now what?",
     "emoji": "⏳"
    },
    "promise": "Two real parent choices",
@@ -314,7 +314,7 @@
     {
      "type": "thisorthat",
      "open": true,
-     "q": "Your teen earns ₹162.50 an hour. The buy is about 15 hours.",
+     "q": "Teen's buy: ₹2,499 ≈ 15 hours of work.",
      "a": {
       "e": "🛒",
       "title": "Let them buy it",
@@ -325,7 +325,7 @@
      },
      "b": {
       "e": "⏳",
-      "title": "Suggest a 7-day wait",
+      "title": "Wait 7 days",
       "lines": [
        "Then decide again"
       ],
@@ -507,10 +507,10 @@
     {
      "type": "question",
      "open": true,
-     "q": "Sale ends tonight. Borrow ₹799 from savings?",
+     "q": "₹500 off, ends tonight. Borrow ₹799 from savings?",
      "options": [
       {
-       "t": "Yes, save the ₹500",
+       "t": "Yes, grab ₹500 off",
        "e": "🛒"
       },
       {
@@ -627,7 +627,7 @@
    "format": "thisorthat",
    "label": "MYTH OR FACT",
    "hook": {
-    "text": "YOU owe ₹20,000 on a card. Save nothing first?",
+    "text": "YOU owe ₹20,000 on a card. Save or pay first?",
     "emoji": "💳"
    },
    "promise": "See the order that works",
@@ -637,7 +637,7 @@
      "q": "A ₹8,000 repair hits. Which plan copes?",
      "a": {
       "e": "💳",
-      "title": "All spare cash to card",
+      "title": "All cash to card",
       "lines": [
        "No savings at all"
       ],
@@ -645,9 +645,9 @@
      },
      "b": {
       "e": "🛟",
-      "title": "₹10,000 buffer first",
+      "title": "Buffer first",
       "lines": [
-       "Then attack the card"
+       "₹10,000 aside, then card"
       ],
       "result": "Buffer pays repair"
      },
@@ -668,7 +668,7 @@
      },
      "b": {
       "e": "🛟",
-      "title": "Bigger emergency fund",
+      "title": "Bigger cushion",
       "lines": [
        "Feel safer first"
       ],
@@ -782,10 +782,10 @@
     {
      "type": "spot",
      "title": "Victor's gym year",
-     "q": "Which line made each visit so costly?",
+     "q": "What made visits costly?",
      "lines": [
       {
-       "t": "Yearly plan, 25% off",
+       "t": "Yearly, 25% off",
        "v": "₹18,000"
       },
       {
@@ -793,7 +793,7 @@
        "v": "9"
       },
       {
-       "t": "Auto-renews 2 Jan",
+       "t": "Auto-renew",
        "v": "On"
       },
       {
@@ -802,7 +802,7 @@
       }
      ],
      "answer": 1,
-     "why": "9 visits made it ₹2,000 a visit."
+     "why": "Only 9 visits: ₹18,000 ÷ 9 = ₹2,000 each."
     },
     {
      "type": "question",
@@ -810,11 +810,11 @@
      "q": "YOUR New Year plan: pay how?",
      "options": [
       {
-       "t": "Yearly, stay committed",
-       "e": "📅"
+       "t": "Yearly: stay committed",
+       "e": "💳"
       },
       {
-       "t": "Monthly for 3 months",
+       "t": "Monthly: 3-month test",
        "e": "🗓️"
       }
      ],
@@ -930,7 +930,7 @@
    "format": "guess",
    "label": "GUIDE",
    "hook": {
-    "text": "YOUR 2027 goal: ₹60,000 in 12 months?",
+    "text": "Can YOU save ₹60,000 in 2027?",
     "emoji": "🎯"
    },
    "promise": "Guess the monthly number",

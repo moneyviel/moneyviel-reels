@@ -5,7 +5,7 @@
   "text": "YOUR cab costs ₹160 more a day. Guess the yearly cost?",
   "emoji": "🚕"
  },
- "promise": "Guess the yearly price",
+ "promise": "Guess the yearly cost",
  "scenes": [
   {
    "type": "guess",
@@ -18,7 +18,7 @@
    "answer": 1,
    "value": 42240,
    "prefix": "₹",
-   "why": "₹160 × 22 × 12. That is the opportunity cost."
+   "why": "₹160 × 22 × 12. Small costs add up."
   },
   {
    "type": "question",
