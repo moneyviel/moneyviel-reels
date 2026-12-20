@@ -652,18 +652,21 @@
    "YouTube main comments: none",
    "Kids Ep 37-43 specs (GATE 1 PASS), Ep 37-39 4K60 smooth PASS scheduled 24/25/26 Dec 18:00 + posts 2825/2827/2829 18:05",
    "Main batch b1224 (24-30 Dec) content + Short specs: GATE 1 two reviewers PASS, fresh-eyes frame review fixes applied; featured images upload/2026-12-2x-*.jpg",
-   "Kids 2027 cast sheets + 3 logo options sent to Mukesh for approval (upload/kids/cast/)"
+   "Kids 2027 cast sheets + 3 logo options sent to Mukesh for approval (upload/kids/cast/)",
+   "Kids Ep 40-43 4K60 smooth PASS in upload/kids/ (not yet uploaded); 7 main Shorts b1224 4K60 smooth PASS, loudness ~-15 dB, in upload/2026-12-2x-*.mp4 and social-queue/ (not yet uploaded)"
   ],
   "skipped": [
    "FB group draft: 19 Dec answer still typed in the open Facebook tab, not posted yet",
    "X: paused"
   ],
   "todo_next_runs": [
+   "21 Dec 10:40 (cloud, laptop off): render the December marathon for Sat 26 Dec 17:00 (make_long.js, all Dec episodes in upload/kids, title \"Piggu & Sikka: Every Story of December | MoneyViel Kids\") and push it; no browser steps",
    "Upload kids Ep 40-43 (27-30 Dec 18:00) from upload/kids/mvk-ep04x.mp4 + posts 18:05 (pending/kids-yt-37-43.json, kids-posts-37-43.json)",
    "Upload 7 main Shorts b1224 (24-30 Dec; 27 Dec at 20:15) from upload/2026-12-2x-*.mp4 + 7 posts (batch/b1224/yt.json, posts.json; post 27 Dec 20:15); Related video = Tools Tour; remix audio-only; copy mp4s to social-queue",
    "Then set last_scheduled_date=2026-12-30, kids_last_date/kidsyt_last_date=2026-12-30, kidsyt_last_ep=43",
    "Kids: Sat 26 Dec 17:00 = December marathon (all Dec episodes, make_long.js) ; Wed 30 Dec 17:00 = handover Big Adventure (needs Mukesh OK on cast sheets + logo); Thu 31 Dec goodbye Short",
    "21 Dec 19:40: GATE 4 2787 (Ep 34) + 2773; share 2773 (LinkedIn video, Reel, Threads, Quora Space, pinned question, Story); Nia Ep1 pin check"
-  ]
+  ],
+  "note_browser": "Mukesh turned the laptop off ~00:00 IST 21 Dec (asked); all uploads wait for the next run with the MoneyViel Chrome (21 Dec 19:40). Deadlines: main 24 Dec 19:30, kids Ep 40 27 Dec 18:00."
  }
 }
