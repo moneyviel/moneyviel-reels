@@ -641,5 +641,29 @@
   ],
   "next_run": "21 Dec 10:40 (Monday): select f16014b1 MoneyViel Chrome; do all of the above + kids batch + main batch + weekly numbers/trends.",
   "update": "~22:00 IST Mukesh closed the other Chrome; MoneyViel Chrome f16014b1 selected. GATE 4: 2785 (kids Ep 33, 18:05) + 2771 (Quiz, 20:15) live, HEAD 200, Jetpack FB/IG/Threads success; 0 pending comments. Pinned question on CP9RDbUYtTU. Verified live: LinkedIn video, IG Reel, FB Reel, Threads video, IG Story. Pinterest Ronnie finale went live (gone from queue); Nia Ep1-7 queued 21-27 Dec."
+ },
+ "run_2026-12-21_1040_done_early": {
+  "when": "20 Dec ~22:00-00:30 IST (Mukesh asked; laptop off 21 Dec morning)",
+  "done": [
+   "2771 Quora Space post (image, link, NFR)",
+   "YouTube Mon poll scheduled 21 Dec 10:45",
+   "Weekly numbers (YouTube main 13-19 Dec: 125 views, 0.3 h, 0 subs, 37 total)",
+   "Quora draft saved: How can I save money from a ₹25,000 monthly salary? (double review)",
+   "YouTube main comments: none",
+   "Kids Ep 37-43 specs (GATE 1 PASS), Ep 37-39 4K60 smooth PASS scheduled 24/25/26 Dec 18:00 + posts 2825/2827/2829 18:05",
+   "Main batch b1224 (24-30 Dec) content + Short specs: GATE 1 two reviewers PASS, fresh-eyes frame review fixes applied; featured images upload/2026-12-2x-*.jpg",
+   "Kids 2027 cast sheets + 3 logo options sent to Mukesh for approval (upload/kids/cast/)"
+  ],
+  "skipped": [
+   "FB group draft: 19 Dec answer still typed in the open Facebook tab, not posted yet",
+   "X: paused"
+  ],
+  "todo_next_runs": [
+   "Upload kids Ep 40-43 (27-30 Dec 18:00) from upload/kids/mvk-ep04x.mp4 + posts 18:05 (pending/kids-yt-37-43.json, kids-posts-37-43.json)",
+   "Upload 7 main Shorts b1224 (24-30 Dec; 27 Dec at 20:15) from upload/2026-12-2x-*.mp4 + 7 posts (batch/b1224/yt.json, posts.json; post 27 Dec 20:15); Related video = Tools Tour; remix audio-only; copy mp4s to social-queue",
+   "Then set last_scheduled_date=2026-12-30, kids_last_date/kidsyt_last_date=2026-12-30, kidsyt_last_ep=43",
+   "Kids: Sat 26 Dec 17:00 = December marathon (all Dec episodes, make_long.js) ; Wed 30 Dec 17:00 = handover Big Adventure (needs Mukesh OK on cast sheets + logo); Thu 31 Dec goodbye Short",
+   "21 Dec 19:40: GATE 4 2787 (Ep 34) + 2773; share 2773 (LinkedIn video, Reel, Threads, Quora Space, pinned question, Story); Nia Ep1 pin check"
+  ]
  }
 }

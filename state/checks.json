@@ -9,7 +9,7 @@
  "copies_checked": "2026-12-18",
  "copies_checked_note": "2026-12-18: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video) + YouTube search \"Piggu Sikka MoneyViel Kids\", \"MoneyViel\", \"The Strong Pencil Piggu\": only our own MoneyViel Kids uploads or unrelated videos (Mr. Pig's Money Adventures Short is 8 months old, not ours); no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-19T23:15+05:30",
+ "replies_last": "2026-12-20T22:50+05:30",
  "replies_log": [
   {
    "date": "2026-12-05",
@@ -77,7 +77,7 @@
    "note": "evening run: no unresponded main YouTube comments, no comments on IG reels, LinkedIn 0 notifications, no genuine website comments."
   }
  ],
- "numbers_week": "2026-12-14",
+ "numbers_week": "2026-12-21",
  "numbers_log": [
   {
    "week_to": "2026-11-23",
@@ -190,6 +190,42 @@
    },
    "x": "paused (not opened)",
    "ig_fb": "not read: Business Suite opened on the Knowtopia asset with no metrics shown"
+  },
+  {
+   "week_to": "2026-12-19",
+   "youtube_main": {
+    "views_7d": 125,
+    "watch_hours_7d": 0.3,
+    "subs_gained_7d": 0,
+    "subs_total": 37,
+    "views_28d": 864,
+    "watch_hours_28d": 8.4,
+    "subs_28d": 1,
+    "top_28d": [
+     "Teach Kids About Money: Rate YOUR Family Money Habits 68",
+     "Grocery Price Guessing Game 51",
+     "SIP vs Lump Sum 50"
+    ],
+    "traffic_28d": "Browse 39%, Playlists 24%, External 8%",
+    "new_viewers": "86%"
+   },
+   "threads_30d": {
+    "views": 122,
+    "viewers": 85,
+    "followers": 1
+   },
+   "instagram": {
+    "followers": 9,
+    "posts": 257
+   },
+   "facebook_page": {
+    "followers": 5
+   },
+   "linkedin_page": {
+    "followers": 0
+   },
+   "x": "paused (not opened)",
+   "note": "Read 20 Dec ~22:45 IST (21 Dec morning run done early)"
   }
  ],
  "quora_nfr_last": "2026-12-05 ~07:40 IST: Space post (bank statement check) marked Not for Reproduction.",
@@ -365,6 +401,12 @@
    "tied_to": "Weekend Challenge Short i5WRRod1C_8 / post 2767 (18 Dec 19:30)",
    "review": "reviewer 1 PASS (IST added)",
    "image": "social-queue/ytpost-2026-12-18.jpg"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "Mon text poll (scheduled 21 Dec 10:45 IST): rent or buy, what matters most (total cost / stable home / freedom to move / still working it out)",
+   "tied_to": "Myth or Fact: Renting Is Throwing Money Away (2773, 21 Dec 19:30)",
+   "review": "self-check against GATE 1 (no products, all options defensible, education line)"
   }
  ],
  "site_health_log": [
