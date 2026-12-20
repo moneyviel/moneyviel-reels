@@ -1,0 +1,63 @@
+{
+ "format": "thisorthat",
+ "label": "MYTH OR FACT",
+ "hook": {
+  "text": "YOU owe ₹20,000 on a card. Save nothing first?",
+  "emoji": "💳"
+ },
+ "promise": "See the order that works",
+ "scenes": [
+  {
+   "type": "thisorthat",
+   "q": "A ₹8,000 repair hits. Which plan copes?",
+   "a": {
+    "e": "💳",
+    "title": "All spare cash to card",
+    "lines": [
+     "No savings at all"
+    ],
+    "result": "Repair goes on card"
+   },
+   "b": {
+    "e": "🛟",
+    "title": "₹10,000 buffer first",
+    "lines": [
+     "Then attack the card"
+    ],
+    "result": "Buffer pays repair"
+   },
+   "answer": "b",
+   "why": "The buffer stops new debt. Then clear the card."
+  },
+  {
+   "type": "thisorthat",
+   "open": true,
+   "q": "Buffer is ready. Next spare rupee goes to…",
+   "a": {
+    "e": "💳",
+    "title": "Costly card debt",
+    "lines": [
+     "~3% a month (assumed)"
+    ],
+    "result": "Interest falls fast"
+   },
+   "b": {
+    "e": "🛟",
+    "title": "Bigger emergency fund",
+    "lines": [
+     "Feel safer first"
+    ],
+    "result": "More cushion"
+   },
+   "answer": "a",
+   "why": "Both protect you. Costly debt usually goes first."
+  }
+ ],
+ "end": {
+  "emoji": "💳",
+  "lines": [
+   "Buffer, then debt, then savings."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

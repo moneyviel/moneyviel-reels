@@ -1,0 +1,76 @@
+{
+ "format": "quiz",
+ "label": "QUIZ",
+ "hook": {
+  "text": "Nia earned ₹5,000. Is it really ₹5,000?",
+  "emoji": "🖌️"
+ },
+ "promise": "2 questions + 1 big choice",
+ "scenes": [
+  {
+   "type": "question",
+   "q": "Earned ₹5,000. Bus and paint cost ₹1,000. Real earnings?",
+   "options": [
+    {
+     "t": "₹5,000",
+     "e": "💸"
+    },
+    {
+     "t": "₹4,000",
+     "e": "💸"
+    },
+    {
+     "t": "₹4,600",
+     "e": "💸"
+    }
+   ],
+   "answer": 1,
+   "why": "₹5,000 − ₹1,000 = ₹4,000."
+  },
+  {
+   "type": "question",
+   "q": "Headphones ₹1,999. Fun pot ₹1,200. Short by?",
+   "options": [
+    {
+     "t": "₹500",
+     "e": "🎧"
+    },
+    {
+     "t": "₹799",
+     "e": "🎧"
+    },
+    {
+     "t": "₹1,299",
+     "e": "🎧"
+    }
+   ],
+   "answer": 1,
+   "why": "₹1,999 − ₹1,200 = ₹799."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Sale ends tonight. Borrow ₹799 from savings?",
+   "options": [
+    {
+     "t": "Yes, save the ₹500",
+     "e": "🛒"
+    },
+    {
+     "t": "No, wait for fun pot",
+     "e": "⏳"
+    }
+   ],
+   "answer": 1,
+   "why": "Both can work. Waiting keeps January safe."
+  }
+ ],
+ "end": {
+  "lines": [
+   "2/2? Money-smart 💪",
+   "1/2? Almost there",
+   "0/2? Watch again"
+  ],
+  "cta": "Comment your score 👇"
+ }
+}

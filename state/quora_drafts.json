@@ -269,5 +269,22 @@
   ],
   "note": "All numbers computed in Python (RD quarterly compounding, SIP monthly-equivalent). Pasted as text/html only, no <a>. Drafts waiting: this + 50,000 salary (17 Dec).",
   "status": "gone from Drafts (posted by Mukesh), checked 20 Dec 22:55 IST"
+ },
+ {
+  "date": "2026-12-21",
+  "question": "How can I save money from a ₹25,000 monthly salary?",
+  "link": "https://www.quora.com/unanswered/How-can-I-save-money-from-a-25-000-monthly-salary",
+  "file": "state/quora/2026-12-21-save-from-25000-salary.md",
+  "reviewers": [
+   "1: PASS after 2 required fixes (Riya target wording, minimum-due warning accuracy) + 2 optional (DLA list caveat, unverified loan apps) - all applied",
+   "2: PASS; fixes applied (minimum-balance charges note; 'card issuers' wording)"
+  ],
+  "sources": [
+   "https://dicgc.org.in/FAQs",
+   "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12956",
+   "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=60403"
+  ],
+  "note": "New question (backlog empty). Table pasted as plain lines (Quora flattened <table>). Saved 20 Dec ~23:30 IST for the 21 Dec slot (morning run done early).",
+  "status": "waiting in Drafts"
  }
 ]

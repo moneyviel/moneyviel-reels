@@ -1,0 +1,60 @@
+{
+ "format": "spot",
+ "label": "STORY",
+ "hook": {
+  "text": "Victor paid ₹18,000 for a gym year. Then…",
+  "emoji": "🏋️"
+ },
+ "promise": "Spot the costly line",
+ "scenes": [
+  {
+   "type": "spot",
+   "title": "Victor's gym year",
+   "q": "Which line made each visit so costly?",
+   "lines": [
+    {
+     "t": "Yearly plan, 25% off",
+     "v": "₹18,000"
+    },
+    {
+     "t": "Visits all year",
+     "v": "9"
+    },
+    {
+     "t": "Auto-renews 2 Jan",
+     "v": "On"
+    },
+    {
+     "t": "Monthly price",
+     "v": "₹2,000"
+    }
+   ],
+   "answer": 1,
+   "why": "9 visits made it ₹2,000 a visit."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "YOUR New Year plan: pay how?",
+   "options": [
+    {
+     "t": "Yearly, stay committed",
+     "e": "📅"
+    },
+    {
+     "t": "Monthly for 3 months",
+     "e": "🗓️"
+    }
+   ],
+   "answer": 1,
+   "why": "Both can work. Yearly wins only if you keep going."
+  }
+ ],
+ "end": {
+  "lines": [
+   "A discount counts only if you use it 💡",
+   "Check one auto-renewal today"
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

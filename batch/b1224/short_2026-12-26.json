@@ -1,0 +1,65 @@
+{
+ "format": "thisorthat",
+ "label": "FAMILY MONEY",
+ "hook": {
+  "text": "₹2,499 headphones = how many hours?",
+  "emoji": "⏳"
+ },
+ "promise": "Two real parent choices",
+ "promise_sub": "No wrong answers. Just YOU ✋",
+ "scenes": [
+  {
+   "type": "thisorthat",
+   "open": true,
+   "q": "Your teen earns ₹162.50 an hour. The buy is about 15 hours.",
+   "a": {
+    "e": "🛒",
+    "title": "Let them buy it",
+    "lines": [
+     "Their money, their call"
+    ],
+    "result": "They own it"
+   },
+   "b": {
+    "e": "⏳",
+    "title": "Suggest a 7-day wait",
+    "lines": [
+     "Then decide again"
+    ],
+    "result": "A calmer choice"
+   },
+   "answer": "a",
+   "why": "Both teach. The hours make the choice real."
+  },
+  {
+   "type": "thisorthat",
+   "open": true,
+   "q": "Your 8-year-old wants a toy.",
+   "a": {
+    "e": "⭐",
+    "title": "Price it in chores",
+    "lines": [
+     "\"That's 6 stars\""
+    ],
+    "result": "They feel the cost"
+   },
+   "b": {
+    "e": "🗓️",
+    "title": "Price it in weeks",
+    "lines": [
+     "\"That's 3 weeks\""
+    ],
+    "result": "They learn to wait"
+   },
+   "answer": "a",
+   "why": "Both work. Pick what your child understands."
+  }
+ ],
+ "end": {
+  "emoji": "⏳",
+  "lines": [
+   "Price it in hours. Choose on purpose."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

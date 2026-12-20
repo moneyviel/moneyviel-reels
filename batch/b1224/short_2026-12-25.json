@@ -1,0 +1,49 @@
+{
+ "format": "rate",
+ "label": "WEEKEND CHALLENGE",
+ "hook": {
+  "text": "Be honest: how did YOUR money do in 2026?",
+  "emoji": "📅"
+ },
+ "promise": "Rate yourself in 20 seconds",
+ "scenes": [
+  {
+   "type": "rate",
+   "items": [
+    "I know my top 3 spends",
+    "I saved most months",
+    "I paid cards in full",
+    "I cut one leak this year"
+   ],
+   "meaning": [
+    "4? Great year 💪",
+    "2–3? Pick one fix",
+    "0–1? Start with a look-back"
+   ]
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "YOUR one rule for 2027?",
+   "options": [
+    {
+     "t": "Save on salary day",
+     "e": "💰"
+    },
+    {
+     "t": "Cut one leak",
+     "e": "🔧"
+    }
+   ],
+   "answer": 0,
+   "why": "Both work. One clear rule beats ten resolutions."
+  }
+ ],
+ "end": {
+  "emoji": "📅",
+  "lines": [
+   "30 minutes. One win, one leak, one rule."
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

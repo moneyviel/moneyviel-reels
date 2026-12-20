@@ -1,0 +1,1036 @@
+[
+ {
+  "date": "2026-12-24",
+  "weekday": "Thursday",
+  "category": 38,
+  "kind": "word",
+  "title": "Money Word: Opportunity Cost explained",
+  "slug": "money-word-opportunity-cost",
+  "excerpt": "Opportunity cost is what you give up when you choose one thing over another. Every rupee spent is a rupee that cannot do another job.",
+  "content_html": "<p><strong>Opportunity cost</strong> is the value of the next-best thing you give up when you make a choice. Money can only do one job at a time. When you spend ₹5,000 on a weekend trip, the real cost is the trip <em>and</em> whatever else that ₹5,000 could have done: a month's grocery top-up, part of an emergency fund, or a bill paid early.</p>\n<p>It is not a reason to feel guilty about spending. It is a way to see both sides of a choice before you make it, so the choice is yours on purpose, not by accident.</p>\n<h2>A simple ₹ example</h2>\n<p>Say you take a cab to work for about ₹200 a day. The bus costs about ₹40. The difference looks small: ₹160 a day.</p>\n<ul>\n<li>Over 22 working days: ₹160 × 22 = <strong>₹3,520</strong> a month.</li>\n<li>Over a year: ₹3,520 × 12 = <strong>₹42,240</strong>.</li>\n</ul>\n<p>So the opportunity cost of the cab is not \"₹160 a day\". It is about ₹42,240 a year that could have gone to something else. You may still choose the cab: it saves time, it can feel safer late at night, and your time has value too. That is the point. Opportunity cost does not tell you what to choose. It shows you the full price, so you can choose well.</p>\n<h2>Time and money both have opportunity costs</h2>\n<p>Opportunity cost is not only about money. An hour spent comparing prices to save ₹50 may not be worth it. An hour spent setting up an automatic saving transfer can be worth thousands. When you weigh a choice, ask two questions: \"What else could this money do?\" and \"What else could this time do?\"</p>\n<h2>A common mix-up</h2>\n<p>People often think opportunity cost means \"the money you lost\". It doesn't. It means the best alternative you gave up. If you had two good options, picking one has a cost even if nothing went wrong.</p>\n<p>Another mix-up: small daily amounts feel free. A ₹150 coffee on 5 workdays a week for 52 weeks is ₹39,000 a year. That can be a fine choice. But it is a choice worth seeing in yearly numbers at least once.</p>\n<h2>Where you'll see it</h2>\n<ul>\n<li>Daily habits: cabs, food delivery, coffee, subscriptions.</li>\n<li>Big decisions: renting vs buying, a course vs a job, paying yearly vs monthly.</li>\n<li>Bonuses and gifts of money: a ₹5,000 bonus could be a treat, or 20% of one month of essential costs if those are ₹25,000, set aside for emergencies.</li>\n<li>Borrowing: interest on a loan is money that cannot be saved or spent on anything else.</li>\n</ul>\n<p>Want to look up more money words in plain English? Visit <a href=\"https://moneyviel.com/money-tools/money-words/\">MoneyViel Money Words</a>.</p>",
+  "small_step": "Pick one small regular spend and multiply it by the number of days you spend it in a year. Write the yearly number next to it, then decide if it is still worth it to you.",
+  "jetpack_message": "What is YOUR ₹160 a day really costing? 🚕\n\nCab ₹200 vs bus ₹40: ₹160 a day. Over 22 workdays that's ₹3,520 a month and ₹42,240 a year.\n\nThat's opportunity cost: what else your money could have done. Not guilt, just the full price.\n\nWhich daily spend would YOU check first? 👇\n\n#MoneyViel #PersonalFinance #OpportunityCost #MoneyWords",
+  "x_caption": "Opportunity cost = what else your money could have done. Cab ₹200 vs bus ₹40 is ₹160 a day, or ₹42,240 a year. Not a reason for guilt, just the full price before you choose. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Every money choice has a hidden price tag: the next-best thing you gave up.",
+  "linkedin_bullets": [
+   "Cab ₹200 vs bus ₹40: ₹160 a day becomes ₹42,240 a year.",
+   "Opportunity cost is the best alternative given up, not \"money lost\".",
+   "Time has an opportunity cost too: weigh both before you decide."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #OpportunityCost",
+  "yt_title": "Opportunity Cost Explained: Guess YOUR Yearly Total #MoneyViel #shorts",
+  "yt_desc_hook": "Opportunity cost explained simply: ₹160 a day on a cab instead of the bus. Guess the yearly total, then make one real choice.",
+  "tool_name": "Money Words",
+  "tool_path": "moneyviel.com/money-tools/money-words",
+  "yt_hashtags": "#OpportunityCost #MoneyWords",
+  "yt_tags": "opportunity cost explained, what is opportunity cost, opportunity cost example, opportunity cost in simple words, money words, small daily expenses, how to save money daily",
+  "featured": {
+   "title": "What Is Opportunity Cost?",
+   "emoji": "🚕",
+   "badge": "MONEY WORD",
+   "lines": "What Is|Opportunity Cost?"
+  },
+  "pinned_question": "A ₹5,000 bonus lands. Treat yourself, or emergency fund? What would YOU do? 👇",
+  "theme": "everyday money fixes",
+  "short": {
+   "format": "guess",
+   "label": "MONEY WORD",
+   "hook": {
+    "text": "YOUR cab costs ₹160 more a day. Guess the yearly cost?",
+    "emoji": "🚕"
+   },
+   "promise": "Guess the yearly price",
+   "scenes": [
+    {
+     "type": "guess",
+     "q": "₹160 a day, 22 workdays a month. A year?",
+     "options": [
+      "₹19,200",
+      "₹42,240",
+      "₹58,400"
+     ],
+     "answer": 1,
+     "value": 42240,
+     "prefix": "₹",
+     "why": "₹160 × 22 × 12. That is the opportunity cost."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "A ₹5,000 bonus arrives. YOU choose…",
+     "options": [
+      {
+       "t": "A weekend treat",
+       "e": "🎉"
+      },
+      {
+       "t": "Emergency fund",
+       "e": "🛟"
+      }
+     ],
+     "answer": 0,
+     "why": "Both are fine. Just see what each one gives up."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Every rupee has one job 💡",
+     "Save this for later"
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Opportunity cost = the next-best thing you give up.",
+   "₹160 a day more on a cab = ₹42,240 a year.",
+   "It shows the full price; it does not tell you what to pick.",
+   "Time has an opportunity cost too."
+  ],
+  "mv_try": "Multiply one small spend by the days you spend it in a year, then decide.",
+  "mv_quiz": [
+   {
+    "q": "A cab costs ₹200 and the bus ₹40. Over 22 workdays a month for a year, what is the difference?",
+    "o": [
+     "₹19,200",
+     "₹42,240",
+     "₹58,400"
+    ],
+    "a": 1,
+    "why": "₹160 × 22 × 12 = ₹42,240."
+   },
+   {
+    "q": "What does \"opportunity cost\" mean?",
+    "o": [
+     "Money you lost by mistake",
+     "The best alternative you gave up",
+     "The price on the tag"
+    ],
+    "a": 1,
+    "why": "It is the value of the next-best option you did not choose."
+   }
+  ],
+  "quora_title": "What is opportunity cost, in plain words?",
+  "quora_lines": [
+   "Opportunity cost is the next-best thing you give up when you choose.",
+   "Example: a cab at ₹200 instead of a bus at ₹40 is ₹160 a day, or ₹42,240 a year over 22 workdays a month.",
+   "It does not say the cab is wrong. It shows the full price so you choose on purpose.",
+   "Time has an opportunity cost too, so weigh both."
+  ],
+  "checks": [
+   {
+    "claim": "Cab vs bus difference a day",
+    "computed": "₹200 − ₹40 = ₹160"
+   },
+   {
+    "claim": "A month of workdays",
+    "computed": "₹160 × 22 = ₹3,520"
+   },
+   {
+    "claim": "A year",
+    "computed": "₹3,520 × 12 = ₹42,240"
+   },
+   {
+    "claim": "Bonus as share of a ₹25,000 monthly essentials",
+    "computed": "₹5,000 ÷ ₹25,000 = 20%"
+   },
+   {
+    "claim": "₹150 coffee on 5 workdays for 52 weeks",
+    "computed": "150 × 5 × 52 = ₹39,000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "weekday": "Friday",
+  "category": 66,
+  "kind": "challenge",
+  "title": "Weekend Challenge: Your 30-Minute 2026 Money Look-Back",
+  "slug": "weekend-challenge-2026-money-look-back",
+  "excerpt": "Spend 30 minutes this weekend looking back at 2026: your top spends, one win, one leak and one rule for 2027.",
+  "content_html": "<p>This weekend's challenge takes 30 minutes and a cup of tea: <strong>look back at your money in 2026</strong> before the new year starts. Not to judge yourself, just to see clearly. You will finish with one win to celebrate, one leak to fix and one simple rule for 2027.</p>\n<p>Most of us plan the new year without ever looking at the old one. But your bank statements already know your habits better than any resolution does.</p>\n<h2>Why it helps</h2>\n<p>Small regular spends hide well. ₹2,400 a month on food delivery doesn't feel like much, but it is ₹28,800 a year. Three small subscriptions at ₹199, ₹149 and ₹299 add up to ₹647 a month, or ₹7,764 a year. A look-back turns monthly blur into yearly numbers you can act on.</p>\n<h2>Step by step (about 30 minutes)</h2>\n<ol>\n<li><strong>Gather the year (5 minutes).</strong> Download your bank and card statements for 2026, or open your payment app's yearly summary if it has one.</li>\n<li><strong>Find your top 5 spends (10 minutes).</strong> Group them roughly: rent, food, travel, shopping, bills. You don't need perfect numbers. Round figures are enough.</li>\n<li><strong>Circle one win.</strong> Something you did well: a debt cleared, a bill paid early, a month you saved more than usual.</li>\n<li><strong>Circle one leak.</strong> One regular spend that gave you less than it cost. Multiply its monthly amount by 12.</li>\n<li><strong>Write one rule for 2027.</strong> One line, specific, easy to check. For example: \"Food delivery twice a week, not every day\" or \"Cancel any subscription I haven't used in 30 days.\"</li>\n</ol>\n<h2>A quick example</h2>\n<p>Say your leak is food delivery at ₹2,400 a month. Halving it frees ₹14,400 over a year. That's a real amount for an emergency fund or next year's festival, without giving up delivery completely.</p>\n<h2>How to note the result</h2>\n<p>On one page, write: your top 5 spends, your win, your leak (with its yearly number) and your 2027 rule. Stick it somewhere you will see it on 1 January. Then check yourself at the end of January: did the rule hold?</p>\n<p>Want a quick score for where your money stands now? Try the free <a href=\"https://moneyviel.com/money-tools/money-health-report/\">Money Health Report</a>.</p>",
+  "small_step": "Download one 2026 statement today and circle your single biggest regular spend.",
+  "jetpack_message": "When did YOU last look back at a whole year of spending? 📅\n\nThis weekend: 30 minutes. Your top 5 spends, one win, one leak (×12), one rule for 2027.\n\n₹2,400 a month on delivery = ₹28,800 a year. Half of it = ₹14,400 freed.\n\nWhat's YOUR biggest leak? 👇\n\n#MoneyViel #PersonalFinance #MoneyGoals #Budgeting",
+  "x_caption": "30-minute weekend challenge: look back at 2026. Top 5 spends, one win, one leak (x12), one rule for 2027. ₹2,400/month on delivery = ₹28,800 a year. Save this. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "Before planning 2027, spend 30 minutes looking back at 2026.",
+  "linkedin_bullets": [
+   "List your top 5 spends from the year, roughly.",
+   "Circle one win and one leak, and multiply the leak by 12.",
+   "Write one specific rule for 2027 and check it at the end of January."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #Budgeting",
+  "yt_title": "Year End Money Review: Rate YOUR 2026 Money Habits #MoneyViel #shorts",
+  "yt_desc_hook": "A 30-minute year end money review: top spends, one win, one leak, one rule. Rate your 2026 money habits, then pick your 2027 rule.",
+  "tool_name": "Money Health Report",
+  "tool_path": "moneyviel.com/money-tools/money-health-report",
+  "yt_hashtags": "#MoneyGoals #Budgeting",
+  "yt_tags": "year end money review, financial review of the year, money habits, how to review your spending, new year money goals, budgeting tips, money leaks",
+  "featured": {
+   "title": "Your 30-Minute 2026 Money Look-Back",
+   "emoji": "📅",
+   "badge": "WEEKEND CHALLENGE",
+   "lines": "Your 30-Minute|2026 Money Look-Back"
+  },
+  "pinned_question": "Your 2027 money rule in ONE line. What is it? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "rate",
+   "label": "WEEKEND CHALLENGE",
+   "hook": {
+    "text": "Be honest: how did YOUR money do in 2026?",
+    "emoji": "📅"
+   },
+   "promise": "Rate yourself in 20 seconds",
+   "scenes": [
+    {
+     "type": "rate",
+     "items": [
+      "I know my top 3 spends",
+      "I saved most months",
+      "I paid cards in full",
+      "I cut one leak this year"
+     ],
+     "meaning": [
+      "4? Great year 💪",
+      "2–3? Pick one fix",
+      "0–1? Start with a look-back"
+     ]
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "YOUR one rule for 2027?",
+     "options": [
+      {
+       "t": "Save on salary day",
+       "e": "💰"
+      },
+      {
+       "t": "Cut one leak",
+       "e": "🔧"
+      }
+     ],
+     "answer": 0,
+     "why": "Both work. One clear rule beats ten resolutions."
+    }
+   ],
+   "end": {
+    "emoji": "📅",
+    "lines": [
+     "30 minutes. One win, one leak, one rule."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Spend 30 minutes looking back at 2026 spending.",
+   "List top 5 spends, one win and one leak.",
+   "Multiply the leak by 12: ₹2,400 a month = ₹28,800 a year.",
+   "Write one specific rule for 2027."
+  ],
+  "mv_try": "Download one 2026 statement and circle your biggest regular spend.",
+  "mv_quiz": [
+   {
+    "q": "Food delivery costs ₹2,400 a month. What is that over a year?",
+    "o": [
+     "₹24,000",
+     "₹28,800",
+     "₹124,800"
+    ],
+    "a": 1,
+    "why": "₹2,400 × 12 = ₹28,800."
+   },
+   {
+    "q": "What makes a good 2027 money rule?",
+    "o": [
+     "Vague and big",
+     "One line, specific, easy to check",
+     "Ten rules at once"
+    ],
+    "a": 1,
+    "why": "A specific rule is easy to keep and to check."
+   }
+  ],
+  "quora_title": "How do you review your money at the end of the year?",
+  "quora_lines": [
+   "Take 30 minutes with your 2026 statements.",
+   "List your top 5 spends roughly, then circle one win and one leak.",
+   "Multiply the leak by 12: ₹2,400 a month on delivery is ₹28,800 a year.",
+   "Write one specific rule for 2027 and check it at the end of January."
+  ],
+  "checks": [
+   {
+    "claim": "Food delivery leak a year",
+    "computed": "₹2,400 × 12 = ₹28,800; half = ₹14,400"
+   },
+   {
+    "claim": "Three subscriptions",
+    "computed": "199 + 149 + 299 = ₹647 a month; × 12 = ₹7,764"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "weekday": "Saturday",
+  "category": 66,
+  "kind": "family",
+  "title": "Family Money: The Viels' 'Price It in Hours' Game",
+  "slug": "family-money-price-it-in-hours",
+  "excerpt": "A 10-minute family game: turn any price into hours of work or weeks of pocket money, and watch children think twice about wants.",
+  "content_html": "<p>Ever since Victor, Ronnie and Nia were small, Grandpa Soren had a habit that drove them a little mad. Whenever one of them asked for something new, he would take out his pencil and ask: \"How many hours is that?\"</p>\n<p>It became a family game, and this month Nia played it for real. With her first earnings from tutoring, she worked out that she earns about ₹162.50 an hour after her bus costs. Then a pair of headphones caught her eye at ₹2,499. Soren slid the pencil across the table. Nia did the maths: ₹2,499 ÷ ₹162.50 ≈ <strong>15.4 hours</strong> of tutoring. \"That's almost a whole month of tutoring,\" she said, and went very quiet. (What she decided is in Sunday's quiz.)</p>\n<h2>How the game works</h2>\n<p>Pick any price, from a snack to a gadget. Then turn it into something a child can feel: hours of work, weeks of pocket money or number of chores. The price stops being \"just a number\" and becomes a piece of their own time.</p>\n<p>The aim is not to say no to everything. Some things are worth 15 hours. The aim is to make the choice on purpose.</p>\n<h2>Try it at home (age tips)</h2>\n<ul>\n<li><strong>Ages 5–8:</strong> use stars or stickers for small chores. \"This toy is 6 stars. How many days of helping is that?\" Keep it light and visual.</li>\n<li><strong>Ages 9–12:</strong> use weekly pocket money. With ₹300 a week, a ₹900 toy is 3 weeks of pocket money. Ask: would you still choose it if you had to wait 3 weeks?</li>\n<li><strong>Ages 13+:</strong> use real hours. If a teen earns from tutoring, art or a weekend job, work out their hourly rate after costs (like Nia's bus fare), then price their wish list in hours. A ₹1,950 pair of shoes at ₹162.50 an hour is exactly 12 hours.</li>\n</ul>\n<h2>Tips for grown-ups</h2>\n<ul>\n<li>Play it about your own spending too. Children copy what you do more than what you say.</li>\n<li>Never use it to shame a wish. \"That's a lot of hours\" is fine; \"that's a waste\" is not.</li>\n<li>Let them keep the final say on their own money. The lesson sticks when the choice is theirs.</li>\n<li>Talk about costs of earning, like travel. Nia's real hourly rate was lower than it first looked because of the bus.</li>\n</ul>\n<p>Mr. Hoot likes to say: \"A price tag tells you what something costs. Hours tell you what it costs <em>you</em>.\"</p>\n<p>More family money games are waiting in <a href=\"https://moneyviel.com/money-tools/kids/\">MoneyViel for Kids</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "At dinner tonight, pick one thing someone wants and price it in hours or weeks of pocket money together.",
+  "jetpack_message": "How many HOURS does YOUR next buy cost? ⏳\n\nNia earns about ₹162.50 an hour tutoring, after bus fares. Headphones at ₹2,499? About 15.4 hours. Almost a month of tutoring.\n\nA 10-minute family game: price wants in hours or weeks of pocket money.\n\nWould YOUR kids still want it? 👇\n\n#MoneyViel #PersonalFinance #KidsAndMoney #FamilyMoney",
+  "x_caption": "Family game: turn prices into hours. Nia earns ~₹162.50/hour tutoring; headphones at ₹2,499 = ~15.4 hours, almost a month of tutoring. Try it with your kids using pocket money weeks. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "One question changes how children see prices: \"How many hours is that?\"",
+  "linkedin_bullets": [
+   "Turn prices into hours of work or weeks of pocket money.",
+   "At ₹162.50 an hour, ₹2,499 headphones are about 15.4 hours.",
+   "Count the costs of earning (like travel) to find the real hourly rate."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #KidsAndMoney",
+  "yt_title": "Teach Kids About Money: The 'Price It in Hours' Game #MoneyViel #shorts",
+  "yt_desc_hook": "Teach kids about money with one question: how many hours is that? Nia prices ₹2,499 headphones in hours of tutoring. Two real parent choices.",
+  "tool_name": "family money games for kids",
+  "tool_path": "moneyviel.com/money-tools/kids",
+  "yt_hashtags": "#KidsAndMoney #FamilyMoney",
+  "yt_tags": "teach kids about money, money lessons for kids, value of money for kids, teens and money, pocket money tips, needs vs wants for kids, family money talk",
+  "featured": {
+   "title": "The 'Price It in Hours' Game",
+   "emoji": "⏳",
+   "badge": "FAMILY MONEY",
+   "lines": "The Viels'|'Price It in Hours' Game"
+  },
+  "pinned_question": "Your teen wants something pricey. Do YOU price it in hours, or just say yes/no? 👇",
+  "theme": "family money tools",
+  "short": {
+   "format": "thisorthat",
+   "label": "FAMILY MONEY",
+   "hook": {
+    "text": "₹2,499 headphones = how many hours?",
+    "emoji": "⏳"
+   },
+   "promise": "Two real parent choices",
+   "promise_sub": "No wrong answers. Just YOU ✋",
+   "scenes": [
+    {
+     "type": "thisorthat",
+     "open": true,
+     "q": "Your teen earns ₹162.50 an hour. The buy is about 15 hours.",
+     "a": {
+      "e": "🛒",
+      "title": "Let them buy it",
+      "lines": [
+       "Their money, their call"
+      ],
+      "result": "They own it"
+     },
+     "b": {
+      "e": "⏳",
+      "title": "Suggest a 7-day wait",
+      "lines": [
+       "Then decide again"
+      ],
+      "result": "A calmer choice"
+     },
+     "answer": "a",
+     "why": "Both teach. The hours make the choice real."
+    },
+    {
+     "type": "thisorthat",
+     "open": true,
+     "q": "Your 8-year-old wants a toy.",
+     "a": {
+      "e": "⭐",
+      "title": "Price it in chores",
+      "lines": [
+       "\"That's 6 stars\""
+      ],
+      "result": "They feel the cost"
+     },
+     "b": {
+      "e": "🗓️",
+      "title": "Price it in weeks",
+      "lines": [
+       "\"That's 3 weeks\""
+      ],
+      "result": "They learn to wait"
+     },
+     "answer": "a",
+     "why": "Both work. Pick what your child understands."
+    }
+   ],
+   "end": {
+    "emoji": "⏳",
+    "lines": [
+     "Price it in hours. Choose on purpose."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Turn any price into hours of work or weeks of pocket money.",
+   "At ₹162.50 an hour, ₹2,499 is about 15.4 hours.",
+   "Little ones: stars. Middle: weeks. Teens: real hours.",
+   "Count earning costs like travel for the real rate."
+  ],
+  "mv_try": "Price one family wish in hours or pocket-money weeks at dinner tonight.",
+  "mv_quiz": [
+   {
+    "q": "Nia earns ₹162.50 an hour. About how many hours are ₹2,499 headphones?",
+    "o": [
+     "5 hours",
+     "About 15.4 hours",
+     "25 hours"
+    ],
+    "a": 1,
+    "why": "₹2,499 ÷ 162.50 ≈ 15.4 hours."
+   },
+   {
+    "q": "With ₹300 pocket money a week, how many weeks is a ₹900 toy?",
+    "o": [
+     "2 weeks",
+     "3 weeks",
+     "9 weeks"
+    ],
+    "a": 1,
+    "why": "₹900 ÷ ₹300 = 3 weeks."
+   }
+  ],
+  "quora_title": "How do you teach teenagers the value of money?",
+  "quora_lines": [
+   "In a Mr. Hoot story, Grandpa Soren asks one question: \"How many hours is that?\"",
+   "Nia earns about ₹162.50 an hour tutoring after bus fares, so ₹2,499 headphones are about 15.4 hours.",
+   "Younger children can use stars for chores or weeks of pocket money instead.",
+   "The aim is not to say no, but to make each choice on purpose."
+  ],
+  "checks": [
+   {
+    "claim": "Nia's tutoring per hour after bus costs",
+    "computed": "(₹3,000 − ₹400) ÷ 16 = ₹162.50"
+   },
+   {
+    "claim": "Headphones in hours",
+    "computed": "₹2,499 ÷ 162.5 = 15.38 ≈ 15.4 hours"
+   },
+   {
+    "claim": "Shoes in hours",
+    "computed": "₹1,950 ÷ 162.5 = 12 hours"
+   },
+   {
+    "claim": "Toy in weeks of pocket money",
+    "computed": "₹900 ÷ ₹300 = 3 weeks"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "weekday": "Sunday",
+  "category": 38,
+  "kind": "quiz",
+  "time": "20:15",
+  "title": "Quiz: 3 Questions on Nia's First Earnings",
+  "slug": "quiz-3-questions-first-earnings",
+  "excerpt": "Nia's first ₹5,000: what did she really earn, what was her time worth, and what did a 'today only' sale test? 3 questions.",
+  "content_html": "<p>This week, in Mr. Hoot's money story on Pinterest, Nia Viel earned her first money: ₹5,000 from a month of maths tutoring for two neighbours' children (₹1,500 each) and 40 hand-painted cards at a year-end market (₹50 each). Here is the whole story in three quick questions. Can you get 3 out of 3?</p>\n<h2>Question 1: What did Nia really earn?</h2>\n<p>Bus fares to tutoring cost ₹400. Paint and card paper cost ₹600. Both came out of her pocket money first. What were her real earnings?</p>\n<p>A. ₹5,000<br>B. ₹4,000<br>C. ₹4,600</p>\n<h2>Question 2: What was an hour of tutoring worth?</h2>\n<p>Tutoring paid ₹3,000 for 16 hours, and the bus cost ₹400. What did she earn per hour, after the bus?</p>\n<p>A. ₹187.50<br>B. ₹162.50<br>C. ₹140</p>\n<h2>Question 3: The \"today only\" sale</h2>\n<p>Nia split her ₹4,000 into four pots before spending: ₹1,200 for slower months (one tutoring family moves away in January, so tutoring drops to ₹1,500 a month), ₹1,200 towards her college laptop, ₹400 for gifts and ₹1,200 for fun. Then her headphones dropped from ₹2,499 to ₹1,999, \"today only\". How much short was her fun pot?</p>\n<p>A. ₹500<br>B. ₹799<br>C. ₹1,299</p>\n<h2>Answers</h2>\n<ol>\n<li><strong>B, ₹4,000.</strong> ₹5,000 − ₹400 − ₹600 = ₹4,000. Earnings are what is left after the costs of earning.</li>\n<li><strong>B, ₹162.50.</strong> (₹3,000 − ₹400) ÷ 16 = ₹162.50. Her cards worked out to ₹140 an hour: (₹2,000 − ₹600) ÷ 10.</li>\n<li><strong>B, ₹799.</strong> ₹1,999 − ₹1,200 = ₹799. She could have borrowed it from her own slow-months pot to save ₹500 (about 20% off). She chose to wait until her fun pot could pay, so the cushion stayed full for January.</li>\n</ol>\n<h2>What Nia learned</h2>\n<p>Mr. Hoot's three lessons from the story: count earnings after costs; plan on your smaller months, not your best one; split before you spend. And Nia added her own: \"Never trust a countdown clock.\"</p>\n<p>Check your full money health in two minutes with the free <a href=\"https://moneyviel.com/money-tools/money-health-report/\">Money Health Report</a>.</p>\n<p><strong>Quote of the week:</strong> \"The first money you earn teaches you the most, if you count it twice.\"</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "If you earn anything on the side, write down what it cost you to earn it this month, and work out your real hourly rate.",
+  "jetpack_message": "Your first ₹5,000… is it really ₹5,000? 🖌️\n\nNia's bus and paint cost ₹1,000. Real earnings: ₹4,000. Tutoring: ₹162.50 an hour. Then a 'today only' sale tested her four pots.\n\n3 questions from Nia's story. Can YOU get 3/3? 👇\n\n#MoneyViel #PersonalFinance #MoneyQuiz #FirstSalary",
+  "x_caption": "Nia earned ₹5,000. After bus + paint (₹1,000), the real number was ₹4,000. Tutoring alone: ₹162.50 an hour. Then a 'today only' sale. 3 quick questions from her story. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "A first ₹5,000 is rarely ₹5,000. Nia's story in three questions.",
+  "linkedin_bullets": [
+   "Count earnings after costs: ₹5,000 − ₹1,000 = ₹4,000.",
+   "Plan on your smaller months when income is new and uneven.",
+   "Split before you spend: slow months, goals, gifts and fun."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #FirstSalary",
+  "yt_title": "First Earnings Money Quiz: Can YOU Get 2/2? #MoneyViel #shorts",
+  "yt_desc_hook": "A first earnings money quiz from Nia's story: ₹5,000 earned, ₹1,000 in costs, then a \"today only\" sale. Two questions and one big choice.",
+  "tool_name": "Money Health Report",
+  "tool_path": "moneyviel.com/money-tools/money-health-report",
+  "yt_hashtags": "#FirstSalary #MoneyQuiz",
+  "yt_tags": "first earnings money plan, money quiz, teen money tips, side income after costs, how to split your first salary, money tips for students, save or spend",
+  "featured": {
+   "title": "3 Questions on Nia's First Earnings",
+   "emoji": "🖌️",
+   "badge": "QUIZ",
+   "lines": "3 Questions on|Nia's First Earnings"
+  },
+  "pinned_question": "First earnings: split it, save it all, or spend some and learn? What would YOU do? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "quiz",
+   "label": "QUIZ",
+   "hook": {
+    "text": "Nia earned ₹5,000. Is it really ₹5,000?",
+    "emoji": "🖌️"
+   },
+   "promise": "2 questions + 1 big choice",
+   "scenes": [
+    {
+     "type": "question",
+     "q": "Earned ₹5,000. Bus and paint cost ₹1,000. Real earnings?",
+     "options": [
+      {
+       "t": "₹5,000",
+       "e": "💸"
+      },
+      {
+       "t": "₹4,000",
+       "e": "💸"
+      },
+      {
+       "t": "₹4,600",
+       "e": "💸"
+      }
+     ],
+     "answer": 1,
+     "why": "₹5,000 − ₹1,000 = ₹4,000."
+    },
+    {
+     "type": "question",
+     "q": "Headphones ₹1,999. Fun pot ₹1,200. Short by?",
+     "options": [
+      {
+       "t": "₹500",
+       "e": "🎧"
+      },
+      {
+       "t": "₹799",
+       "e": "🎧"
+      },
+      {
+       "t": "₹1,299",
+       "e": "🎧"
+      }
+     ],
+     "answer": 1,
+     "why": "₹1,999 − ₹1,200 = ₹799."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Sale ends tonight. Borrow ₹799 from savings?",
+     "options": [
+      {
+       "t": "Yes, save the ₹500",
+       "e": "🛒"
+      },
+      {
+       "t": "No, wait for fun pot",
+       "e": "⏳"
+      }
+     ],
+     "answer": 1,
+     "why": "Both can work. Waiting keeps January safe."
+    }
+   ],
+   "end": {
+    "lines": [
+     "2/2? Money-smart 💪",
+     "1/2? Almost there",
+     "0/2? Watch again"
+    ],
+    "cta": "Comment your score 👇"
+   }
+  },
+  "mv_tldr": [
+   "Count earnings after costs: ₹5,000 − ₹1,000 = ₹4,000.",
+   "Work out your real hourly rate: tutoring ₹162.50, cards ₹140.",
+   "New income is uneven: plan on your smaller months.",
+   "Split before you spend; a \"today only\" sale can wait."
+  ],
+  "mv_try": "Write what it cost you to earn your last income, and find your real hourly rate.",
+  "mv_quiz": [
+   {
+    "q": "Nia earned ₹5,000; bus and paint cost ₹1,000. What were her real earnings?",
+    "o": [
+     "₹5,000",
+     "₹4,000",
+     "₹4,600"
+    ],
+    "a": 1,
+    "why": "₹5,000 − ₹1,000 = ₹4,000."
+   },
+   {
+    "q": "Headphones cost ₹1,999 and her fun pot holds ₹1,200. How much short is she?",
+    "o": [
+     "₹500",
+     "₹799",
+     "₹1,299"
+    ],
+    "a": 1,
+    "why": "₹1,999 − ₹1,200 = ₹799."
+   }
+  ],
+  "quora_title": "What should a teenager do with their first earnings?",
+  "quora_lines": [
+   "In this Mr. Hoot story, Nia earns ₹5,000 from tutoring and painted cards.",
+   "After bus fares and paint (₹1,000), her real earnings are ₹4,000; tutoring alone works out to about ₹162.50 an hour.",
+   "She splits it into four pots: ₹1,200 for slow months, ₹1,200 for her laptop, ₹400 for gifts, ₹1,200 for fun.",
+   "A \"today only\" sale tested the plan; she waited, and January stayed safe."
+  ],
+  "checks": [
+   {
+    "claim": "Earned",
+    "computed": "2 × ₹1,500 + 40 × ₹50 = ₹5,000"
+   },
+   {
+    "claim": "Real earnings after costs",
+    "computed": "₹5,000 − (₹400 + ₹600) = ₹4,000"
+   },
+   {
+    "claim": "Hourly",
+    "computed": "tutoring (₹3,000 − ₹400) ÷ 16 = ₹162.50; cards (₹2,000 − ₹600) ÷ 10 = ₹140"
+   },
+   {
+    "claim": "Four pots",
+    "computed": "1,200 + 1,200 + 400 + 1,200 = ₹4,000 (30/30/10/30%)"
+   },
+   {
+    "claim": "Sale",
+    "computed": "₹2,499 − ₹1,999 = ₹500 (≈20%); short ₹1,999 − ₹1,200 = ₹799"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "weekday": "Monday",
+  "category": 66,
+  "kind": "myth",
+  "title": "Myth or Fact: Clear All Debt Before You Save Anything",
+  "slug": "myth-or-fact-clear-debt-before-saving",
+  "excerpt": "Partly true. Costly debt should be cleared fast, but a small emergency buffer first stops the next surprise from going straight back on the card.",
+  "content_html": "<p><strong>Verdict: Partly true.</strong> Clearing costly debt, like a credit card balance, is usually the best \"return\" you can get. But saving <em>nothing</em> until every rupee of debt is gone often backfires: the next surprise bill goes straight back on the card. Most people do better with a small emergency buffer first, then an all-out attack on costly debt.</p>\n<p>The order matters more than the rule. Here is why, with numbers.</p>\n<h2>Why the myth sounds right</h2>\n<p>Costly debt grows fast. Say you carry ₹20,000 on a credit card that charges about 3% a month. This rate is an assumption for learning; check your own statement. That is ₹600 of interest in one month. Over a year, 3% a month compounds to about <strong>42.6%</strong>. Very few savings options come close, so paying this off first makes sense.</p>\n<h2>Where it goes wrong</h2>\n<p>Imagine you put every spare rupee into the card and keep no savings at all. Then the scooter needs a ₹8,000 repair. With no buffer, the repair goes on the card, and you are back where you started, sometimes worse.</p>\n<p>Now imagine you first kept a small buffer of ₹10,000 aside, while paying more than the minimum on the card and putting no new spending on it. The ₹8,000 repair comes out of the buffer. The card balance keeps shrinking. You refill the buffer, and carry on.</p>\n<h2>What to do instead</h2>\n<ul>\n<li><strong>Step 1: a starter buffer.</strong> Set aside a small fixed amount, such as ₹10,000 or about one month of essential costs, while paying at least the minimum due on all debts. Never miss a payment.</li>\n<li><strong>Step 2: attack costly debt.</strong> Put every spare rupee on the highest-interest debt first (credit cards, personal loans from apps), until it is gone. Stop using the card for new spends while you clear it.</li>\n<li><strong>Step 3: build the full emergency fund.</strong> Grow the buffer to 3–6 months of essential costs, then start saving for goals. Cheaper, longer loans (like a home loan) can run alongside.</li>\n</ul>\n<h2>Two common questions</h2>\n<p><strong>What about a home loan or an education loan?</strong> These are usually much cheaper and longer than card debt. Most people keep paying them as scheduled while they build savings; they don't need to be cleared before you save.</p>\n<p><strong>How big should the starter buffer be?</strong> Big enough to cover a typical surprise in your life, like a repair or a doctor's visit, but small enough that it doesn't slow down the debt plan for months. Once the costly debt is gone, grow it into a full emergency fund.</p>\n<p>If debt feels heavy, or lenders are calling, speak to your bank about a repayment plan, or to a qualified financial counsellor. For a decision this size, a qualified financial adviser can look at your whole picture.</p>\n<p>See which debt to clear first with the free <a href=\"https://moneyviel.com/money-tools/debt-payoff-planner/\">Debt Payoff Planner</a>.</p>",
+  "small_step": "Write down every debt you have with its interest rate, and circle the costliest one.",
+  "jetpack_message": "Should YOU save nothing until every debt is gone? 💳\n\nPartly true. A ₹20,000 card at an assumed 3% a month costs ₹600 in interest a month (~42.6% a year), so clear it fast.\n\nBut keep a small buffer first, or the next ₹8,000 surprise goes straight back on the card.\n\nBuffer first or debt first: what's YOUR plan? 👇\n\n#MoneyViel #PersonalFinance #DebtFree #EmergencyFund",
+  "x_caption": "Myth: clear all debt before saving anything. Partly true. A card at an assumed 3%/month ≈ 42.6%/yr: clear it fast. But keep a small buffer first, or the next surprise goes back on the card. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "\"Save nothing until every debt is gone\" sounds disciplined. It often backfires.",
+  "linkedin_bullets": [
+   "A card at an assumed 3% a month compounds to about 42.6% a year: clear it fast.",
+   "With zero savings, the next surprise bill goes straight back on the card.",
+   "Order: small buffer, then costly debt, then the full emergency fund."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #DebtFree",
+  "yt_title": "Pay Off Debt or Save First? The Order That Works #MoneyViel #shorts",
+  "yt_desc_hook": "Pay off debt or save first? A ₹20,000 card at an assumed 3% a month vs a small emergency buffer. Two real choices.",
+  "tool_name": "Debt Payoff Planner",
+  "tool_path": "moneyviel.com/money-tools/debt-payoff-planner",
+  "yt_hashtags": "#DebtFree #EmergencyFund",
+  "yt_tags": "pay off debt or save first, debt vs emergency fund, credit card debt, how to get out of debt, emergency fund first, debt payoff plan, saving while in debt",
+  "featured": {
+   "title": "Clear All Debt Before You Save?",
+   "emoji": "💳",
+   "badge": "MYTH OR FACT",
+   "lines": "Clear All Debt|Before You Save Anything?"
+  },
+  "pinned_question": "A ₹8,000 repair tomorrow: would YOUR plan cover it without a card? 👇",
+  "theme": "everyday money fixes",
+  "short": {
+   "format": "thisorthat",
+   "label": "MYTH OR FACT",
+   "hook": {
+    "text": "YOU owe ₹20,000 on a card. Save nothing first?",
+    "emoji": "💳"
+   },
+   "promise": "See the order that works",
+   "scenes": [
+    {
+     "type": "thisorthat",
+     "q": "A ₹8,000 repair hits. Which plan copes?",
+     "a": {
+      "e": "💳",
+      "title": "All spare cash to card",
+      "lines": [
+       "No savings at all"
+      ],
+      "result": "Repair goes on card"
+     },
+     "b": {
+      "e": "🛟",
+      "title": "₹10,000 buffer first",
+      "lines": [
+       "Then attack the card"
+      ],
+      "result": "Buffer pays repair"
+     },
+     "answer": "b",
+     "why": "The buffer stops new debt. Then clear the card."
+    },
+    {
+     "type": "thisorthat",
+     "open": true,
+     "q": "Buffer is ready. Next spare rupee goes to…",
+     "a": {
+      "e": "💳",
+      "title": "Costly card debt",
+      "lines": [
+       "~3% a month (assumed)"
+      ],
+      "result": "Interest falls fast"
+     },
+     "b": {
+      "e": "🛟",
+      "title": "Bigger emergency fund",
+      "lines": [
+       "Feel safer first"
+      ],
+      "result": "More cushion"
+     },
+     "answer": "a",
+     "why": "Both protect you. Costly debt usually goes first."
+    }
+   ],
+   "end": {
+    "emoji": "💳",
+    "lines": [
+     "Buffer, then debt, then savings."
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Partly true: clear costly debt fast, but not with zero savings.",
+   "A card at an assumed 3% a month ≈ 42.6% a year.",
+   "A small buffer stops the next surprise going on the card.",
+   "Order: buffer, costly debt, full emergency fund."
+  ],
+  "mv_try": "List your debts with their interest rates and circle the costliest.",
+  "mv_quiz": [
+   {
+    "q": "A ₹20,000 card balance at an assumed 3% a month. Interest in one month?",
+    "o": [
+     "₹60",
+     "₹600",
+     "₹6,000"
+    ],
+    "a": 1,
+    "why": "₹20,000 × 3% = ₹600."
+   },
+   {
+    "q": "Why keep a small buffer while paying off a card?",
+    "o": [
+     "It earns more than the card costs",
+     "So the next surprise does not go back on the card",
+     "Banks require it"
+    ],
+    "a": 1,
+    "why": "Without a buffer, surprises turn into new debt."
+   }
+  ],
+  "quora_title": "Should I pay off all my debt before saving anything?",
+  "quora_lines": [
+   "Partly. Costly debt like a credit card should go fast, but not with zero savings.",
+   "A card at an assumed 3% a month costs about 42.6% a year, so it is expensive to keep.",
+   "Yet without a small buffer (say ₹10,000), the next ₹8,000 repair goes straight back on the card.",
+   "Order: small buffer, then costly debt, then the full emergency fund."
+  ],
+  "checks": [
+   {
+    "claim": "Card interest per month at assumed 3%",
+    "computed": "₹20,000 × 3% = ₹600"
+   },
+   {
+    "claim": "3% a month compounded over a year",
+    "computed": "1.03^12 − 1 = 42.6%"
+   },
+   {
+    "claim": "Starter buffer vs surprise",
+    "computed": "₹8,000 surprise covered by a ₹10,000 buffer"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "weekday": "Tuesday",
+  "category": 66,
+  "kind": "story",
+  "title": "Story: Victor's ₹18,000 Gym Membership",
+  "slug": "story-victor-gym-membership",
+  "excerpt": "Victor paid for a year of gym upfront to save 25%. He went 9 times. A New Year story about discounts that only count if you use them.",
+  "content_html": "<p><em>From Mr. Hoot's Money Stories.</em></p>\n<p>Last January, Victor Viel walked into a gym full of New Year energy. The monthly plan was ₹2,000. The yearly plan was ₹18,000, paid upfront. \"That's 25% off,\" said the person at the desk. Victor did the maths: ₹2,000 × 12 = ₹24,000. A ₹6,000 saving. He paid on the spot.</p>\n<p>He went 6 times in January and 3 times in February. Then work got busy, the wedding planning began, and the gym card lived in his wallet for the rest of the year.</p>\n<h2>The turning point</h2>\n<p>This December, Mira found the renewal email. \"It auto-renews on 2 January,\" she said. \"How many times did you go?\"</p>\n<p>Victor counted. Nine. \"So each visit cost you ₹18,000 ÷ 9 = ₹2,000,\" said Mira, gently. \"If you'd paid monthly for the two months you actually went, it would have cost ₹4,000.\"</p>\n<p>That was ₹14,000 more than he needed to spend. The 25% discount only counted if he kept going. Mr. Hoot has seen this one many times: \"The yearly plan rewards the person you plan to be. The monthly plan charges the person you are.\"</p>\n<h2>The lesson</h2>\n<p>A yearly plan is cheaper only if you use it. Here, it only breaks even at 9 months of use and wins after that (₹18,000 ÷ ₹2,000). Before he knew his real habit, monthly was the safer bet.</p>\n<p>So this year Victor turned off the auto-renewal and made a new rule with Mira: <strong>pay monthly for the first 3 months</strong> (₹6,000). If he is still going regularly in April, then the yearly plan makes sense. Mira added a second rule: one shared calendar reminder before every renewal date in the house.</p>\n<p>Ronnie, listening from the sofa, checked his own phone and found two app subscriptions he had forgotten about. \"I'm not saying anything,\" he said, cancelling both. Nia just laughed.</p>\n<h2>Mr. Hoot's 3 lessons</h2>\n<ul><li><strong>A discount only counts if you use what you paid for.</strong> Divide the price by real uses, not planned ones.</li><li><strong>Test the habit before you prepay.</strong> A few months at the monthly price is cheap insurance.</li><li><strong>Decide before the renewal date, not after.</strong> Put every auto-renewal in a shared calendar.</li></ul>\n<h2>Try this today</h2>\n<p>Look at your phone, email and statements for anything you paid for yearly or set to auto-renew: apps, memberships, plans. For each one, ask: how many times did I actually use it this year? Then decide before the renewal date, not after. Three quick questions help: Did I use it at least as often as I planned? Would I buy it again today at this price? Is there a monthly option I can try first?</p>\n<p>Want to test money choices like this before you make them? Try the free <a href=\"https://moneyviel.com/money-tools/life-simulator/\">Money Life Simulator</a>.</p>\n<p><em>Amounts in ₹. The same maths works in any currency.</em></p>",
+  "small_step": "Find one auto-renewal in your email or statements and set a reminder a week before its date.",
+  "jetpack_message": "Did YOUR New Year plan last past February? 🏋️\n\nVictor paid ₹18,000 upfront for a year of gym (25% off). He went 9 times: ₹2,000 a visit. Monthly for the 2 months he went: ₹4,000.\n\nThe discount only counts if you use it.\n\nYearly or monthly: what do YOU pick? 👇\n\n#MoneyViel #PersonalFinance #NewYearGoals #MoneyTips",
+  "x_caption": "Victor paid ₹18,000 upfront for a gym year (25% off). Went 9 times: ₹2,000 a visit. Monthly would have cost ₹4,000. Pay monthly for 3 months first, then decide. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "A 25% discount is worth nothing if you stop using what you paid for.",
+  "linkedin_bullets": [
+   "₹18,000 upfront vs ₹2,000 a month: yearly wins only after 9 months of use.",
+   "Victor went 9 times: ₹2,000 a visit.",
+   "Rule: pay monthly for 3 months, then switch to yearly if the habit sticks."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #NewYearGoals",
+  "yt_title": "Gym Membership Yearly or Monthly? Victor Found Out #MoneyViel #shorts",
+  "yt_desc_hook": "Gym membership yearly or monthly? Victor paid ₹18,000 upfront for 25% off, then went 9 times. Spot the costly line, then make your choice.",
+  "tool_name": "Money Life Simulator",
+  "tool_path": "moneyviel.com/money-tools/life-simulator",
+  "yt_hashtags": "#NewYearGoals #MoneyTips",
+  "yt_tags": "gym membership yearly or monthly, new year resolution money, annual vs monthly plan, auto renewal subscriptions, is yearly plan worth it, money mistakes, saving money tips",
+  "featured": {
+   "title": "Victor's ₹18,000 Gym Membership",
+   "emoji": "🏋️",
+   "badge": "STORY",
+   "lines": "Victor's ₹18,000|Gym Membership"
+  },
+  "pinned_question": "New Year plan: pay yearly to stay committed, or monthly to stay flexible? What do YOU do? 👇",
+  "theme": "everyday money fixes",
+  "short": {
+   "format": "spot",
+   "label": "STORY",
+   "hook": {
+    "text": "Victor paid ₹18,000 for a gym year. Then…",
+    "emoji": "🏋️"
+   },
+   "promise": "Spot the costly line",
+   "scenes": [
+    {
+     "type": "spot",
+     "title": "Victor's gym year",
+     "q": "Which line made each visit so costly?",
+     "lines": [
+      {
+       "t": "Yearly plan, 25% off",
+       "v": "₹18,000"
+      },
+      {
+       "t": "Visits all year",
+       "v": "9"
+      },
+      {
+       "t": "Auto-renews 2 Jan",
+       "v": "On"
+      },
+      {
+       "t": "Monthly price",
+       "v": "₹2,000"
+      }
+     ],
+     "answer": 1,
+     "why": "9 visits made it ₹2,000 a visit."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "YOUR New Year plan: pay how?",
+     "options": [
+      {
+       "t": "Yearly, stay committed",
+       "e": "📅"
+      },
+      {
+       "t": "Monthly for 3 months",
+       "e": "🗓️"
+      }
+     ],
+     "answer": 1,
+     "why": "Both can work. Yearly wins only if you keep going."
+    }
+   ],
+   "end": {
+    "lines": [
+     "A discount counts only if you use it 💡",
+     "Check one auto-renewal today"
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "Victor paid ₹18,000 upfront for 25% off, then went 9 times.",
+   "That is ₹2,000 a visit; monthly would have cost ₹4,000.",
+   "Yearly only pays off if you keep going 9+ months.",
+   "Pay monthly for 3 months first, then decide."
+  ],
+  "mv_try": "Find one auto-renewal and set a reminder a week before it.",
+  "mv_quiz": [
+   {
+    "q": "₹18,000 for a year, used 9 times. Cost per visit?",
+    "o": [
+     "₹1,500",
+     "₹2,000",
+     "₹900"
+    ],
+    "a": 1,
+    "why": "₹18,000 ÷ 9 = ₹2,000."
+   },
+   {
+    "q": "Yearly ₹18,000 vs ₹2,000 a month. At how many months of use do both cost the same?",
+    "o": [
+     "3",
+     "9",
+     "12"
+    ],
+    "a": 1,
+    "why": "₹18,000 ÷ ₹2,000 = 9 months."
+   }
+  ],
+  "quora_title": "Is a yearly gym membership worth it compared to monthly?",
+  "quora_lines": [
+   "In a Mr. Hoot story, Victor pays ₹18,000 upfront for a gym year, 25% off the ₹24,000 monthly total.",
+   "He goes 9 times all year: ₹2,000 a visit. Paying monthly for the 2 months he went would have cost ₹4,000.",
+   "Yearly only pays off if you keep going 9 months or more.",
+   "His new rule: pay monthly for 3 months, then switch if the habit sticks."
+  ],
+  "checks": [
+   {
+    "claim": "Monthly for a year",
+    "computed": "₹2,000 × 12 = ₹24,000"
+   },
+   {
+    "claim": "Yearly discount",
+    "computed": "(₹24,000 − ₹18,000) ÷ ₹24,000 = 25%"
+   },
+   {
+    "claim": "Cost per visit",
+    "computed": "₹18,000 ÷ 9 = ₹2,000"
+   },
+   {
+    "claim": "If he had paid monthly for the 2 months he went",
+    "computed": "₹2,000 × 2 = ₹4,000; difference ₹14,000"
+   },
+   {
+    "claim": "Break-even months",
+    "computed": "₹18,000 ÷ ₹2,000 = 9 months"
+   },
+   {
+    "claim": "3-month trial",
+    "computed": "₹2,000 × 3 = ₹6,000"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "weekday": "Wednesday",
+  "category": 38,
+  "kind": "guide",
+  "title": "How to Set Money Goals for 2027 (With Examples)",
+  "slug": "set-money-goals-2027",
+  "excerpt": "Give each goal an amount and a date, divide to get a monthly number, then rank goals so the total fits your pay. Emergency fund first.",
+  "content_html": "<p><strong>To set money goals that actually happen, give each goal three things: an amount, a deadline and a monthly number</strong> (amount ÷ months). Then add up the monthly numbers. If the total doesn't fit your pay, rank the goals and move the deadlines of the less urgent ones, rather than giving up on all of them.</p>\n<p>\"Save more in 2027\" is a wish. \"₹60,000 emergency fund by December 2027, ₹5,000 a month\" is a goal. Here's how to turn wishes into goals in about 30 minutes.</p>\n<h2>Step 1: List your goals by time</h2>\n<ul>\n<li><strong>Short-term (within a year):</strong> emergency fund, a trip, a festival, a course fee.</li>\n<li><strong>Medium-term (1–5 years):</strong> a laptop or two-wheeler in cash, a wedding, a home down payment.</li>\n<li><strong>Long-term (5+ years):</strong> children's education, retirement.</li>\n</ul>\n<p>Write a rough price next to each one. If you don't know the price, look it up today; guesses are usually too low.</p>\n<h2>Step 2: Turn each goal into a monthly number</h2>\n<p>Here is a worked example for someone who takes home ₹40,000 a month:</p>\n<ul>\n<li>Emergency fund (first target; grow it to 3–6 months of essentials later): ₹60,000 in 12 months = <strong>₹5,000</strong> a month.</li>\n<li>A family trip: ₹24,000 in 10 months = <strong>₹2,400</strong> a month.</li>\n<li>A new laptop in cash: ₹45,000 in 15 months = <strong>₹3,000</strong> a month.</li>\n</ul>\n<p>Total: ₹5,000 + ₹2,400 + ₹3,000 = <strong>₹10,400</strong> a month, about 26% of take-home pay.</p>\n<h2>Step 3: Make the total fit</h2>\n<p>Suppose, after needs and a little fun, only ₹7,000 a month is realistic. Don't drop everything. Rank instead:</p>\n<ol>\n<li><strong>Emergency fund first</strong> (₹5,000): it protects every other goal from the next surprise.</li>\n<li><strong>Then the most time-sensitive goal.</strong> The remaining ₹2,000 goes to the trip, which now takes ₹24,000 ÷ ₹2,000 = 12 months instead of 10.</li>\n<li><strong>Park the laptop goal</strong> until the emergency fund is full; then its ₹5,000 a month moves across.</li>\n</ol>\n<p>Moving a date is not failing. It is planning.</p>\n<h2>Step 4: Automate and give each goal a home</h2>\n<p>Set an automatic transfer on salary day for each goal, ideally into a separate account or a recurring deposit, so goal money doesn't mix with spending money. Name each one (\"Trip 2027\") so you can see progress.</p>\n<p>For long-term goals (5+ years), people often learn about market-linked options such as mutual funds. Any growth you plan with is only an assumption, not a promise, and values can fall as well as rise. For personal investment decisions, speak to a SEBI-registered investment adviser.</p>\n<h2>Step 5: Check monthly, review in June</h2>\n<p>Once a month, take two minutes to tick each goal. In June, review the plan: pay changes, prices change and goals change. Adjust the monthly numbers rather than abandoning the plan.</p>\n<h2>Common mistakes to avoid</h2>\n<ul>\n<li><strong>Too many goals at once.</strong> Ten goals funded with ₹500 each rarely finish. Two or three funded properly do.</li>\n<li><strong>No price research.</strong> A guessed price is usually too low, so the goal \"fails\" even when you saved as planned.</li>\n<li><strong>Forgetting yearly costs.</strong> Insurance renewals, school fees and festivals arrive every year. Treat them as goals too, with their own monthly numbers.</li>\n<li><strong>Using the emergency fund for wants.</strong> If it pays for a sale, it isn't there for the real emergency.</li>\n<li><strong>Quitting after one bad month.</strong> Skip a month if you must, then restart. A late goal is still a goal.</li>\n</ul>\n<h2>Your money goals checklist</h2>\n<ol>\n<li>List goals as short, medium and long term.</li>\n<li>Write a real price and a deadline for each.</li>\n<li>Divide to get a monthly number.</li>\n<li>Add them up and compare with what you can really save.</li>\n<li>Rank: emergency fund first, then the most time-sensitive goal.</li>\n<li>Automate transfers on salary day into separate homes.</li>\n<li>Tick monthly; review in June.</li>\n</ol>\n<h2>Quick answers</h2>\n<p><strong>How many money goals should I have?</strong> Two or three at a time is easier to fund and track than ten.</p>\n<p><strong>Should I save for goals if I have credit card debt?</strong> Usually keep a small buffer, clear costly debt next, then fund goals.</p>\n<p><strong>What if my income is irregular?</strong> Plan the monthly numbers on a smaller month, and add extra in good months.</p>\n<p>Plan any goal in seconds with the free <a href=\"https://moneyviel.com/money-tools/goal-planner/\">Goal Planner</a>. You may also like <a href=\"https://moneyviel.com/learn/articles/save-for-festivals-without-debt/\">How to Save for Festivals Without Debt</a> and <a href=\"https://moneyviel.com/learn/articles/monthly-budget-25000-salary/\">How to Make a Monthly Budget on a ₹25,000 Salary</a>.</p>",
+  "small_step": "Write your top 3 money goals for 2027, each with a price and a month. Divide to get the monthly number.",
+  "jetpack_message": "Is YOUR 2027 goal a wish or a plan? 🎯\n\nWish: \"save more\". Plan: ₹60,000 emergency fund in 12 months = ₹5,000 a month.\n\nAdd up every goal's monthly number. Too high? Rank them and move dates, don't quit.\n\nWhat's YOUR #1 goal for 2027? 👇\n\n#MoneyViel #PersonalFinance #MoneyGoals #NewYear2027",
+  "x_caption": "How to set money goals for 2027: amount + deadline + monthly number. ₹60,000 in 12 months = ₹5,000/month. Add them up; if too high, rank and move dates. Emergency fund first. #MoneyViel #PersonalFinance",
+  "linkedin_hook": "\"Save more in 2027\" is a wish. A goal has an amount, a date and a monthly number.",
+  "linkedin_bullets": [
+   "₹60,000 in 12 months = ₹5,000 a month: divide every goal like this.",
+   "Add up the monthly numbers; if they don't fit, rank and move dates.",
+   "Emergency fund first, then automate each goal on salary day."
+  ],
+  "linkedin_tags": "#MoneyViel #PersonalFinance #MoneyTips #FinancialLiteracy #MoneyGoals",
+  "yt_title": "How to Set Money Goals for 2027: Guess the Monthly Number #MoneyViel #shorts",
+  "yt_desc_hook": "How to set money goals for 2027: amount, deadline, monthly number. ₹60,000 in 12 months: guess the monthly amount, then make one real choice.",
+  "tool_name": "Goal Planner",
+  "tool_path": "moneyviel.com/money-tools/goal-planner",
+  "yt_hashtags": "#MoneyGoals #NewYear2027",
+  "yt_tags": "how to set money goals, financial goals for 2027, new year money goals, how to save for a goal, emergency fund goal, smart financial goals, goal based saving",
+  "featured": {
+   "title": "How to Set Money Goals for 2027",
+   "emoji": "🎯",
+   "badge": "GUIDE",
+   "lines": "How to Set|Money Goals for 2027"
+  },
+  "pinned_question": "Your #1 money goal for 2027, with a price and a month. What is it? 👇",
+  "theme": "salary and budgeting",
+  "short": {
+   "format": "guess",
+   "label": "GUIDE",
+   "hook": {
+    "text": "YOUR 2027 goal: ₹60,000 in 12 months?",
+    "emoji": "🎯"
+   },
+   "promise": "Guess the monthly number",
+   "scenes": [
+    {
+     "type": "guess",
+     "q": "₹60,000 emergency fund in 12 months. Per month?",
+     "options": [
+      "₹2,500",
+      "₹5,000",
+      "₹6,000"
+     ],
+     "answer": 1,
+     "value": 5000,
+     "prefix": "₹",
+     "why": "Amount ÷ months. Every goal gets one number."
+    },
+    {
+     "type": "question",
+     "open": true,
+     "q": "Goals need more than YOU can save. You…",
+     "options": [
+      {
+       "t": "Move some deadlines",
+       "e": "🗓️"
+      },
+      {
+       "t": "Drop a goal for now",
+       "e": "✂️"
+      }
+     ],
+     "answer": 0,
+     "why": "Both work. Emergency fund stays first."
+    }
+   ],
+   "end": {
+    "lines": [
+     "Amount + date = monthly number 🎯",
+     "Save this for 1 January"
+    ],
+    "cta": "Comment A or B 👇"
+   }
+  },
+  "mv_tldr": [
+   "A goal = amount + deadline + monthly number.",
+   "₹60,000 in 12 months = ₹5,000 a month.",
+   "If the total is too high, rank goals and move dates.",
+   "Emergency fund first; automate on salary day."
+  ],
+  "mv_try": "Write 3 money goals for 2027 with a price and a month, and divide.",
+  "mv_quiz": [
+   {
+    "q": "A ₹24,000 trip in 10 months. How much a month?",
+    "o": [
+     "₹2,000",
+     "₹2,400",
+     "₹3,000"
+    ],
+    "a": 1,
+    "why": "₹24,000 ÷ 10 = ₹2,400."
+   },
+   {
+    "q": "Your goals need more each month than you can save. What is a good first step?",
+    "o": [
+     "Give up on all goals",
+     "Rank them and move some deadlines",
+     "Borrow on a card"
+    ],
+    "a": 1,
+    "why": "Ranking and moving dates keeps the plan alive."
+   }
+  ],
+  "quora_title": "How do I set realistic money goals for the new year?",
+  "quora_lines": [
+   "Give each goal an amount, a deadline and a monthly number (amount ÷ months).",
+   "Example: ₹60,000 emergency fund in 12 months = ₹5,000 a month.",
+   "Add up all monthly numbers; if the total is too high, rank goals and move deadlines.",
+   "Emergency fund first, then automate each goal on salary day."
+  ],
+  "checks": [
+   {
+    "claim": "Emergency fund monthly",
+    "computed": "₹60,000 ÷ 12 = ₹5,000"
+   },
+   {
+    "claim": "Trip monthly",
+    "computed": "₹24,000 ÷ 10 = ₹2,400"
+   },
+   {
+    "claim": "Laptop monthly",
+    "computed": "₹45,000 ÷ 15 = ₹3,000"
+   },
+   {
+    "claim": "Total and share of ₹40,000 take-home",
+    "computed": "₹5,000 + ₹2,400 + ₹3,000 = ₹10,400 ≈ 26%"
+   },
+   {
+    "claim": "If only ₹7,000 is available",
+    "computed": "₹7,000 − ₹5,000 = ₹2,000; trip at ₹2,000/month takes ₹24,000 ÷ ₹2,000 = 12 months"
+   }
+  ]
+ }
+]

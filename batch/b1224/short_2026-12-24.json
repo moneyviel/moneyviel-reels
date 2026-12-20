@@ -1,0 +1,48 @@
+{
+ "format": "guess",
+ "label": "MONEY WORD",
+ "hook": {
+  "text": "YOUR cab costs ₹160 more a day. Guess the yearly cost?",
+  "emoji": "🚕"
+ },
+ "promise": "Guess the yearly price",
+ "scenes": [
+  {
+   "type": "guess",
+   "q": "₹160 a day, 22 workdays a month. A year?",
+   "options": [
+    "₹19,200",
+    "₹42,240",
+    "₹58,400"
+   ],
+   "answer": 1,
+   "value": 42240,
+   "prefix": "₹",
+   "why": "₹160 × 22 × 12. That is the opportunity cost."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "A ₹5,000 bonus arrives. YOU choose…",
+   "options": [
+    {
+     "t": "A weekend treat",
+     "e": "🎉"
+    },
+    {
+     "t": "Emergency fund",
+     "e": "🛟"
+    }
+   ],
+   "answer": 0,
+   "why": "Both are fine. Just see what each one gives up."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Every rupee has one job 💡",
+   "Save this for later"
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}

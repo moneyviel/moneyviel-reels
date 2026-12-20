@@ -1,0 +1,48 @@
+{
+ "format": "guess",
+ "label": "GUIDE",
+ "hook": {
+  "text": "YOUR 2027 goal: ₹60,000 in 12 months?",
+  "emoji": "🎯"
+ },
+ "promise": "Guess the monthly number",
+ "scenes": [
+  {
+   "type": "guess",
+   "q": "₹60,000 emergency fund in 12 months. Per month?",
+   "options": [
+    "₹2,500",
+    "₹5,000",
+    "₹6,000"
+   ],
+   "answer": 1,
+   "value": 5000,
+   "prefix": "₹",
+   "why": "Amount ÷ months. Every goal gets one number."
+  },
+  {
+   "type": "question",
+   "open": true,
+   "q": "Goals need more than YOU can save. You…",
+   "options": [
+    {
+     "t": "Move some deadlines",
+     "e": "🗓️"
+    },
+    {
+     "t": "Drop a goal for now",
+     "e": "✂️"
+    }
+   ],
+   "answer": 0,
+   "why": "Both work. Emergency fund stays first."
+  }
+ ],
+ "end": {
+  "lines": [
+   "Amount + date = monthly number 🎯",
+   "Save this for 1 January"
+  ],
+  "cta": "Comment A or B 👇"
+ }
+}
