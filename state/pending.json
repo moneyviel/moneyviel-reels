@@ -709,18 +709,20 @@
    "December marathon (Ep 16-39) scheduled Sat 26 Dec 17:00: https://youtu.be/JJ3OmlviPVU",
    "Related video = Tools Tour on all 7 b1224 Shorts",
    "2773 Quora Space post (image, link, NFR)",
-   "Quora draft saved: 'Does paying minimum due on a credit card improve CIBIL?' (double review; backlog empty)"
+   "Quora draft saved: 'Does paying minimum due on a credit card improve CIBIL?' (double review; backlog empty)",
+   "After Mukesh logged in (~05:40 IST): posts 2842 (28 Dec), 2844 (29 Dec), 2846 (30 Dec); kids posts 2848/2850/2852/2854 (27-30 Dec 18:05, cat 67, comments closed); marathon post 2856 (26 Dec 17:05)"
   ],
   "skipped": [
    "FB group draft: 19 Dec answer may still be typed in the open Facebook tab; no new one",
    "Story frames 22 Dec: evening run",
    "X: paused"
   ],
-  "blocked": "WordPress still logged out at ~05:30 IST 22 Dec.",
+  "blocked": "resolved: WordPress logged in again 22 Dec ~05:40 IST",
   "todo_22_dec_1940": [
    "If WP logged in: posts for 28/29/30 Dec (batch/b1224/posts.json + uploaded.json), kids posts Ep 40-43 18:05 (/home/claude/js/kpost_N.js pattern from pending/kids-posts-37-43.json + pending/kids-uploaded-40-43.json, categories [67], comments closed), marathon post 26 Dec 17:05 (cat 67)",
    "GATE 4 for 2789 (Ep 35) + 2775 (Story 22 Dec) once WP is back; share 2775 (pinned question, LinkedIn video, Reel, Threads, Quora Space)",
    "Pinned questions on b1224 Shorts after each goes public"
-  ]
+  ],
+  "quora_rule": "Founder 22 Dec: Quora answers SHORT (80-150 words) + check quora.com/stats views every Quora run (RUNBOOK 0v item 7)."
  }
 }

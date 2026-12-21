@@ -1,7 +1,7 @@
 {
  "timezone": "Asia/Kolkata",
  "publish_time": "19:30",
- "last_scheduled_date": "2026-12-27",
+ "last_scheduled_date": "2026-12-30",
  "log": [
   {
    "date": "2026-11-04",
@@ -693,7 +693,7 @@
   },
   {
    "date": "2026-12-21",
-   "note": "main batch b1224 (partial: all 7 Shorts scheduled; posts 24-27 Dec scheduled; posts 28-30 Dec waiting for WordPress login)",
+   "note": "main batch b1224 (all 7 Shorts + 7 posts scheduled)",
    "items": [
     {
      "date": "2026-12-24",
@@ -728,27 +728,27 @@
      "kind": "myth",
      "title": "Myth or Fact: Clear All Debt Before You Save Anything",
      "short_url": "https://youtube.com/shorts/rW_k4f4Evgk",
-     "post_id": null
+     "post_id": 2842
     },
     {
      "date": "2026-12-29",
      "kind": "story",
      "title": "Story: Victor's ₹18,000 Gym Membership",
      "short_url": "https://youtube.com/shorts/ZokxCfNurC8",
-     "post_id": null
+     "post_id": 2844
     },
     {
      "date": "2026-12-30",
      "kind": "guide",
      "title": "How to Set Money Goals for 2027 (With Examples)",
      "short_url": "https://youtube.com/shorts/G9Ec1OEaR-A",
-     "post_id": null
+     "post_id": 2846
     }
    ]
   }
  ],
  "force_next_batch": false,
- "kids_last_date": "2026-12-23",
+ "kids_last_date": "2026-12-30",
  "kidsyt_last_date": "2026-12-30",
  "kidsyt_last_ep": 43,
  "kidsyt_last_long": "2026-12-26",
