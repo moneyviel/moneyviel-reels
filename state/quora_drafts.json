@@ -286,5 +286,21 @@
   ],
   "note": "New question (backlog empty). Table pasted as plain lines (Quora flattened <table>). Saved 20 Dec ~23:30 IST for the 21 Dec slot (morning run done early).",
   "status": "waiting in Drafts"
+ },
+ {
+  "date": "2026-12-22",
+  "question": "Does paying minimum due on a credit card improve CIBIL?",
+  "link": "https://www.quora.com/Does-paying-minimum-due-on-a-credit-card-improve-CIBIL",
+  "file": "state/quora/2026-12-22-minimum-due-cibil.md",
+  "status": "Draft saved on Quora (made 22 Dec ~02:00 IST in place of the 10:40 run), waiting for Mukesh to tap Post",
+  "reviewers": [
+   "1: 2 fixes applied (past-due vs 3-day reporting wording; new-purchase interest-free = issuer practice)",
+   "2: PASS with 3 small fixes applied (MAD basis wording, source line, 'rules behind these points'); table replaced by bullets (Quora paste drops tables)"
+  ],
+  "sources": [
+   "RBI Master Direction Credit Card and Debit Card Issuance and Conduct Directions, 28 Nov 2025 (paras 23(2), 23(5), 23(6)) https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12956",
+   "Example computed in Python: 50,000 at assumed 3.5%/month"
+  ],
+  "note": "Quora backlog empty (all 14 done); drafts page was empty before this (all earlier drafts posted)."
  }
 ]
