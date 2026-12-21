@@ -701,5 +701,26 @@
    "Quora Space post for 2773 (Rent myth) retry; Story frames skipped 21 Dec",
    "Copy b1224 mp4s to social-queue already done; set kids_last_date/kidsyt_last_date/kidsyt_last_ep after kids uploads"
   ]
+ },
+ "run_2026-12-22_1040_done_early": {
+  "when": "22 Dec ~01:00-05:30 IST (Mukesh asked: laptop off at 10:40)",
+  "done": [
+   "Kids Ep 40-43 scheduled on MoneyViel Kids 27-30 Dec 18:00 (made for kids, playlist): qzpiB2Nzcdw, YI8YJInvBdo, L5-eJI7T-9A, YN6_BU_0hOk",
+   "December marathon (Ep 16-39) scheduled Sat 26 Dec 17:00: https://youtu.be/JJ3OmlviPVU",
+   "Related video = Tools Tour on all 7 b1224 Shorts",
+   "2773 Quora Space post (image, link, NFR)",
+   "Quora draft saved: 'Does paying minimum due on a credit card improve CIBIL?' (double review; backlog empty)"
+  ],
+  "skipped": [
+   "FB group draft: 19 Dec answer may still be typed in the open Facebook tab; no new one",
+   "Story frames 22 Dec: evening run",
+   "X: paused"
+  ],
+  "blocked": "WordPress still logged out at ~05:30 IST 22 Dec.",
+  "todo_22_dec_1940": [
+   "If WP logged in: posts for 28/29/30 Dec (batch/b1224/posts.json + uploaded.json), kids posts Ep 40-43 18:05 (/home/claude/js/kpost_N.js pattern from pending/kids-posts-37-43.json + pending/kids-uploaded-40-43.json, categories [67], comments closed), marathon post 26 Dec 17:05 (cat 67)",
+   "GATE 4 for 2789 (Ep 35) + 2775 (Story 22 Dec) once WP is back; share 2775 (pinned question, LinkedIn video, Reel, Threads, Quora Space)",
+   "Pinned questions on b1224 Shorts after each goes public"
+  ]
  }
 }
