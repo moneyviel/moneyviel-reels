@@ -768,5 +768,23 @@
   "story": "IG+FB Story 2 frames (social-queue/stories/2026-12-20-*.jpg: trip choice A/B/C, Ronnie chose B; maths 12000-6500=5500, 3% of 5500=165, 6500-6000=500; fresh-eyes PASS with 1 wording fix), SCHEDULED 20 Dec 20:30 IST via Business Suite story composer, link on frame 2 -> https://moneyviel.com/",
   "date": "2026-12-20",
   "verified": "IG story ring live 20 Dec ~22:10 IST"
+ },
+ "2773": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "date": "2026-12-21",
+  "linkedin": "done (video, live 21 Dec ~22:30 IST)",
+  "reel_ig": "https://www.instagram.com/moneyvielcom/reel/DhN8X9Qhd4D/",
+  "reel_fb": "https://www.facebook.com/reel/2064941037758173/",
+  "threads_video": "https://www.threads.com/@moneyvielcom/post/DhN8i04j1y8",
+  "pinned_question": "posted + pinned on dmmcgZh_wUk (21 Dec ~22:15 IST)",
+  "quora": "pending: Space post did not appear after Post click (21 Dec ~22:45 IST); retry next run",
+  "jetpack": "FB/IG/Threads success"
+ },
+ "2787": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "linkedin": "skipped (kids post)",
+  "quora": "skipped (kids post)",
+  "jetpack": "FB/IG/Threads success",
+  "date": "2026-12-21"
  }
 }

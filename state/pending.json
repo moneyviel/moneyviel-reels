@@ -672,5 +672,23 @@
  "kids_cast_2027": {
   "2026-12-21": "Mukesh REJECTED the vector redraws (upload/kids/cast/, tools/kids/cast2027.js): 'Not at all ok. I need exactly same as in Amazon KDP books.' Plan: use the ORIGINAL book illustration art (Duggu, Chia, Pip, Mr. Hoot from 'Pip's Money Adventures' Books 1-2) as image cut-outs in the kids videos, not redraws. Waiting for Mukesh to share the original character images (high-res, several poses/expressions per character) from his laptop folder 02-MoneyViel Money Series. Do NOT make any Duggu & Chia video or logo until he approves. The 30 Dec handover Big Adventure waits for this; if the art is not in by ~27 Dec, ask Mukesh whether 30 Dec should be a normal Piggu & Sikka Big Adventure instead.",
   "2026-12-21b": "Mukesh sent the original book art (one pose each, transparent 4x HD). Saved as tools/kids/cast_art/{duggu,chia,pip,hoot}.png (2000 px tall). Sample frames (Short + Big Adventure, tools/kids/cast_sample.html) sent for his OK. Characters are used exactly as drawn (no redraw); motion = gentle bob/sway/zoom only; one pose each unless he sends more poses. Kids logo stays as is until he chooses a new one. Waiting for his OK before any Duggu & Chia video."
+ },
+ "run_2026-12-21_evening_manual": {
+  "when": "21 Dec ~22:08 IST (manual run; 10:40 run did not happen, so the December marathon was not rendered)",
+  "done": [
+   "Selected MoneyViel Chrome f16014b1 (two browsers connected)",
+   "GATE 4: 2787 (kids Ep 34) + 2773 (Rent myth) live, 200, Jetpack FB/IG/Threads success; spam 4600-4602 marked spam",
+   "2773: pinned question on dmmcgZh_wUk; LinkedIn Page video; IG Reel DhN8X9Qhd4D + FB Reel 2064941037758173 (Don't allow remix); Threads video DhN8i04j1y8",
+   "b1224 uploads in progress: see batch/b1224/uploaded.json"
+  ],
+  "skipped": [
+   "X: paused",
+   "Quora Space post for 2773: Post click did not publish; retry",
+   "Story frames for 21 Dec: not made (time)"
+  ],
+  "notes": [
+   "Studio upload: date via JS insertText into date input + Enter works; time via insertText '7:30 PM' into the time input + Enter works (verified on 8xl368xk2pA). 'Still checking' dialog only has 'Got it' now and the video stays Scheduled.",
+   "Reel composer: type caption BEFORE attaching the video; execCommand insertText scrambles multi-line text there (use computer type)."
+  ]
  }
 }
