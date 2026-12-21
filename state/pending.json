@@ -679,7 +679,9 @@
    "Selected MoneyViel Chrome f16014b1 (two browsers connected)",
    "GATE 4: 2787 (kids Ep 34) + 2773 (Rent myth) live, 200, Jetpack FB/IG/Threads success; spam 4600-4602 marked spam",
    "2773: pinned question on dmmcgZh_wUk; LinkedIn Page video; IG Reel DhN8X9Qhd4D + FB Reel 2064941037758173 (Don't allow remix); Threads video DhN8i04j1y8",
-   "b1224 uploads in progress: see batch/b1224/uploaded.json"
+   "b1224 uploads in progress: see batch/b1224/uploaded.json",
+   "b1224: all 7 main Shorts scheduled (24-30 Dec 19:30, 27 Dec 20:15), not made for kids, 8 tags, audio-only remix, playlist Smart Money Habits - English: 2026-12-24 https://youtube.com/shorts/nTNklyyr7d0, 2026-12-25 https://youtube.com/shorts/8xl368xk2pA, 2026-12-26 https://youtube.com/shorts/OSOkO_eiN1Q, 2026-12-27 https://youtube.com/shorts/VvApaUIRdP4, 2026-12-28 https://youtube.com/shorts/rW_k4f4Evgk, 2026-12-29 https://youtube.com/shorts/ZokxCfNurC8, 2026-12-30 https://youtube.com/shorts/G9Ec1OEaR-A",
+   "b1224 posts scheduled: 2834 (24 Dec), 2836 (25 Dec), 2838 (26 Dec), 2840 (27 Dec 20:15)"
   ],
   "skipped": [
    "X: paused",
@@ -689,6 +691,15 @@
   "notes": [
    "Studio upload: date via JS insertText into date input + Enter works; time via insertText '7:30 PM' into the time input + Enter works (verified on 8xl368xk2pA). 'Still checking' dialog only has 'Got it' now and the video stays Scheduled.",
    "Reel composer: type caption BEFORE attaching the video; execCommand insertText scrambles multi-line text there (use computer type)."
+  ],
+  "blocked": "WordPress login expired ~00:30 IST 22 Dec (wp-admin shows wp-login.php?reauth=1). Mukesh notified. Not logged in (rule).",
+  "todo_next_runs": [
+   "After Mukesh logs in to WordPress: create posts for 28/29/30 Dec from batch/b1224/posts.json with short URLs in batch/b1224/uploaded.json (scripts pattern: /wp-json/wp/v2/posts, slug check first; nothing was created for 28 Dec, the attempt failed on the login check)",
+   "Related video = Tools Tour (ritFEzIrZJ4) on the 7 new Shorts (Studio video edit page has the field)",
+   "Kids Ep 40-43 uploads (27-30 Dec 18:00, MoneyViel Kids channel) + posts 18:05 (pending/kids-yt-37-43.json, kids-posts-37-43.json); deadline Ep 40 = 27 Dec 18:00",
+   "December marathon for Sat 26 Dec 17:00 (make_long.js) not rendered yet",
+   "Quora Space post for 2773 (Rent myth) retry; Story frames skipped 21 Dec",
+   "Copy b1224 mp4s to social-queue already done; set kids_last_date/kidsyt_last_date/kidsyt_last_ep after kids uploads"
   ]
  }
 }

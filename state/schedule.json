@@ -1,7 +1,7 @@
 {
  "timezone": "Asia/Kolkata",
  "publish_time": "19:30",
- "last_scheduled_date": "2026-12-23",
+ "last_scheduled_date": "2026-12-27",
  "log": [
   {
    "date": "2026-11-04",
@@ -688,6 +688,61 @@
      "title": "The Big Swap Market",
      "url": "https://youtu.be/omJt0rQyGfY",
      "post_id": 2808
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "note": "main batch b1224 (partial: all 7 Shorts scheduled; posts 24-27 Dec scheduled; posts 28-30 Dec waiting for WordPress login)",
+   "items": [
+    {
+     "date": "2026-12-24",
+     "kind": "word",
+     "title": "Money Word: Opportunity Cost explained",
+     "short_url": "https://youtube.com/shorts/nTNklyyr7d0",
+     "post_id": 2834
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "challenge",
+     "title": "Weekend Challenge: Your 30-Minute 2026 Money Look-Back",
+     "short_url": "https://youtube.com/shorts/8xl368xk2pA",
+     "post_id": 2836
+    },
+    {
+     "date": "2026-12-26",
+     "kind": "family",
+     "title": "Family Money: The Viels' 'Price It in Hours' Game",
+     "short_url": "https://youtube.com/shorts/OSOkO_eiN1Q",
+     "post_id": 2838
+    },
+    {
+     "date": "2026-12-27",
+     "kind": "quiz",
+     "title": "Quiz: 3 Questions on Nia's First Earnings",
+     "short_url": "https://youtube.com/shorts/VvApaUIRdP4",
+     "post_id": 2840
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "myth",
+     "title": "Myth or Fact: Clear All Debt Before You Save Anything",
+     "short_url": "https://youtube.com/shorts/rW_k4f4Evgk",
+     "post_id": null
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "story",
+     "title": "Story: Victor's ₹18,000 Gym Membership",
+     "short_url": "https://youtube.com/shorts/ZokxCfNurC8",
+     "post_id": null
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "guide",
+     "title": "How to Set Money Goals for 2027 (With Examples)",
+     "short_url": "https://youtube.com/shorts/G9Ec1OEaR-A",
+     "post_id": null
     }
    ]
   }
