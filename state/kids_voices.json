@@ -1,0 +1,12 @@
+{
+  "Duggu": {
+    "approved": "2026-12-23",
+    "library_voice": "Bhola - Innocent, Young and Cute",
+    "voice_id": "d7G4zsIoYxHBAwkKbqs5",
+    "model_id": "eleven_v4",
+    "generations_count": 1,
+    "accent": "light, near-neutral Indian English",
+    "post_process": "ffmpeg -af \"asetrate=44100*0.917,aresample=44100,atempo=1.0905\" (pitch down 1.5 semitones, same speed) - free, apply to every Duggu line",
+    "note": "Founder chose version A (slightly deeper). Raw Bhola sounded slightly girlish."
+  }
+}
