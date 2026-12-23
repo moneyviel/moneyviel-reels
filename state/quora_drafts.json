@@ -302,5 +302,21 @@
    "Example computed in Python: 50,000 at assumed 3.5%/month"
   ],
   "note": "Quora backlog empty (all 14 done); drafts page was empty before this (all earlier drafts posted)."
+ },
+ {
+  "date": "2026-12-23",
+  "question": "What return assumption do you use in a compound interest calculator for long-term index fund investing?",
+  "link": "https://www.quora.com/What-return-assumption-do-you-use-in-a-compound-interest-calculator-for-long-term-index-fund-investing",
+  "file": "state/quora/2026-12-23-return-assumption.md",
+  "words_body": "~145",
+  "status": "waiting in Drafts",
+  "reviewers": [
+   "1: PASS (optional 'and expected tax' added)",
+   "2: PASS (optional 'Before tax and inflation' added)"
+  ],
+  "sources": [
+   "Example computed in Python: 5,000/month start-of-month, 240 months, assumed 6% and 10%/yr (effective monthly)"
+  ],
+  "note": "Question last followed 23h ago, 1 answer. Short-answer rule (22 Dec)."
  }
 ]

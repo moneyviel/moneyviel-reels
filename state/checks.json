@@ -1,6 +1,6 @@
 {
  "kids_ads_note": "2026-12-15: snippet 5 active; /kids/, /wonder-trail/, /kids-money-corner/, newest kids post (Ep 27): no AdSense, no gtag; normal post (2714) has both.",
- "gate4_last": "2026-12-19 19:40 run (started ~22:45 IST): 2763 + 2783 + 2769 live, HEAD 200, Jetpack FB/IG/Threads success",
+ "gate4_last": "2026-12-23 10:40 run: 2789 + 2775 live, HEAD 200, Jetpack FB/IG/Threads success",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
  "comments_swept": "2026-12-15",
@@ -9,7 +9,7 @@
  "copies_checked": "2026-12-18",
  "copies_checked_note": "2026-12-18: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video) + YouTube search \"Piggu Sikka MoneyViel Kids\", \"MoneyViel\", \"The Strong Pencil Piggu\": only our own MoneyViel Kids uploads or unrelated videos (Mr. Pig's Money Adventures Short is 8 months old, not ours); no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-20T22:50+05:30",
+ "replies_last": "2026-12-23T11:30+05:30",
  "replies_log": [
   {
    "date": "2026-12-05",
@@ -229,7 +229,7 @@
   }
  ],
  "quora_nfr_last": "2026-12-05 ~07:40 IST: Space post (bank statement check) marked Not for Reproduction.",
- "comments_hold_checked": "2026-12-19 (evening): 2 spam (4597 off-topic foreign promo, 4598 link spam) marked spam",
+ "comments_hold_checked": "2026-12-23 (morning): 8 spam (4603-4610) marked spam",
  "x_replies_log": [
   {
    "date": "2026-12-04",
@@ -407,6 +407,14 @@
    "type": "Mon text poll (scheduled 21 Dec 10:45 IST): rent or buy, what matters most (total cost / stable home / freedom to move / still working it out)",
    "tied_to": "Myth or Fact: Renting Is Throwing Money Away (2773, 21 Dec 19:30)",
    "review": "self-check against GATE 1 (no products, all options defensible, education line)"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "Wed quiz (text poll): minimum EMI in a 50/30/20 budget - Needs / Wants / Savings & debt; answer A to post as a comment on 24 Dec",
+   "url": "https://www.youtube.com/post/Ugkx53MWJhDe9xyWsgGpCfXSv8XimvZmwzcu",
+   "tied_to": "50/30/20 guide 2777 (23 Dec 19:30)",
+   "answer_comment": "Answer: Needs (the 50%). The minimum payment on a loan or card is a need: you must pay it. Anything you pay ABOVE the minimum counts in the 20% savings & debt part. Education only, not financial advice.",
+   "review": "self-check against GATE 1 and the post's own definitions"
   }
  ],
  "site_health_log": [

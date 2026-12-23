@@ -726,5 +726,28 @@
    "Pinned questions on b1224 Shorts after each goes public"
   ],
   "quora_rule": "Founder 22 Dec: Quora answers SHORT (80-150 words) + check quora.com/stats views every Quora run (RUNBOOK 0v item 7)."
+ },
+ "run_2026-12-23_1040": {
+  "done": [
+   "Selected MoneyViel Chrome f16014b1 (two browsers connected)",
+   "GATE 4: 2789 (kids Ep 35, 18:05) + 2775 (Story: Grandpa Soren's 'Account Freeze' Call, 19:30) live, HEAD 200, Jetpack FB/IG/Threads success",
+   "Website: 8 pending spam comments (4603-4610: casino/betting/link spam) marked spam",
+   "2775: pinned question on AcbgnzakVLc; LinkedIn Page video; FB+IG Reel (IG DhR2NiKn2GE, Don't allow remix, FB story on); Threads video DhR2VqXkTze; Quora Space post (image, link, Not for Reproduction)",
+   "IG+FB Story 2 frames (50/30/20 trade-off, fresh-eyes FIX applied) - 'Your story has been published'",
+   "YouTube Wed quiz poll: https://www.youtube.com/post/Ugkx53MWJhDe9xyWsgGpCfXSv8XimvZmwzcu (answer to post as a comment 24 Dec: A Needs; minimum payments are needs, anything above the minimum counts in the 20% savings & debt part)",
+   "Quora stats read (318 views/30 days; recent items 1-2 views); Quora draft saved: return assumption for index fund calculator (double PASS, ~145 words)",
+   "Kids handover scripts BA7 / Ep 44 / Duggu & Chia Ep 1 written + GATE 1 (all fixes applied): tools/kids/handover/SCRIPTS.md, checks.py",
+   "YouTube main comments: none unresponded"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "FB group draft: earlier typed answer still waiting in the open Facebook tab; no new one (no pile-up)",
+   "Pinterest: Nia Ep3 goes out 20:00, check in the evening run"
+  ],
+  "notes": [
+   "Quora Space post: first Post click did nothing (same as 21 Dec); reopening 'Post in...' restored the draft and the second Post click worked. NFR: menu item -> in-page 'Mark as not for reproduction' dialog -> OK; marked state shows 'Allow reproduction' in the menu.",
+   "Business Suite reels/story composers: Add video/photo opens a native picker; patch HTMLInputElement.prototype.click to append the file input to the DOM, then use file_upload."
+  ],
+  "next_run": "23 Dec 19:40: GATE 4 for BA6 2808 (17:05) + Ep 36 2791 (18:05) + 50/30/20 guide 2777 (19:30); share 2777 (pinned question, LinkedIn video, Reel, Threads, Quora Space); Nia Ep3 pin check. 24 Dec 10:40: post the YouTube quiz answer comment. Before 26 Dec: build the Piggu & Sikka parts of BA7 / Ep 44 from tools/kids/handover/SCRIPTS.md."
  }
 }
