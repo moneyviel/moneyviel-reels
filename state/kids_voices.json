@@ -8,5 +8,15 @@
     "accent": "light, near-neutral Indian English",
     "post_process": "ffmpeg -af \"asetrate=44100*0.917,aresample=44100,atempo=1.0905\" (pitch down 1.5 semitones, same speed) - free, apply to every Duggu line",
     "note": "Founder chose version A (slightly deeper). Raw Bhola sounded slightly girlish."
+  },
+  "Chia": {
+    "approved": "2026-12-23",
+    "library_voice": "Geet - talkative girl next door",
+    "voice_id": "2lLgWMtK52t50e2eLKAk",
+    "model_id": "eleven_v4",
+    "generations_count": 1,
+    "accent": "light Indian English",
+    "post_process": "ffmpeg -af \"asetrate=44100*1.1225,aresample=44100,atempo=0.8909\" (pitch up 2 semitones, same speed) - free, apply to every Chia line",
+    "note": "Founder chose version A (little girl)."
   }
 }
