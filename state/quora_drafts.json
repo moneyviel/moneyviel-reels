@@ -285,7 +285,7 @@
    "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=60403"
   ],
   "note": "New question (backlog empty). Table pasted as plain lines (Quora flattened <table>). Saved 20 Dec ~23:30 IST for the 21 Dec slot (morning run done early).",
-  "status": "waiting in Drafts"
+  "status": "POSTED by Mukesh (gone from Drafts, checked 23 Dec 22:00 IST)"
  },
  {
   "date": "2026-12-22",
@@ -309,7 +309,7 @@
   "link": "https://www.quora.com/What-return-assumption-do-you-use-in-a-compound-interest-calculator-for-long-term-index-fund-investing",
   "file": "state/quora/2026-12-23-return-assumption.md",
   "words_body": "~145",
-  "status": "waiting in Drafts",
+  "status": "POSTED by Mukesh (\"You've written an answer\", checked 23 Dec 22:00 IST)",
   "reviewers": [
    "1: PASS (optional 'and expected tax' added)",
    "2: PASS (optional 'Before tax and inflation' added)"
@@ -318,5 +318,22 @@
    "Example computed in Python: 5,000/month start-of-month, 240 months, assumed 6% and 10%/yr (effective monthly)"
   ],
   "note": "Question last followed 23h ago, 1 answer. Short-answer rule (22 Dec)."
+ },
+ {
+  "date": "2026-12-24 (made 23 Dec ~22:05 IST, early run)",
+  "question": "How can I build a small emergency fund while rent takes half my income?",
+  "link": "https://www.quora.com/How-can-I-build-a-small-emergency-fund-while-rent-takes-half-my-income",
+  "file": "state/quora/2026-12-24-ef-rent-half.md",
+  "words_body": "~140",
+  "status": "waiting in Drafts",
+  "reviewers": [
+   "1: PASS with fixes applied (take-home wording, 'often', windfall 'for example, half')",
+   "2: PASS; fixes 2-3 applied; its 'delete Not for reproduction' kept as founder rule"
+  ],
+  "sources": [
+   "CFPB: An essential guide to building an emergency fund (consumerfinance.gov)",
+   "Python: 2,000/40,000=5%; 2,000x12=24,000"
+  ],
+  "note": "Question asked Sun 20 Dec, 2 visible answers. Global (no currency). Ties to 23 Dec 50/30/20 rent post."
  }
 ]
