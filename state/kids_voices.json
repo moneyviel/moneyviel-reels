@@ -28,5 +28,16 @@
     "accent": "light Indian English",
     "post_process": "ffmpeg -af \"asetrate=44100*1.1892,aresample=44100,atempo=0.8409,aecho=0.8:0.85:6|11:0.45|0.3,highpass=f=180,lowpass=f=7000,loudnorm=I=-16:TP=-1.5\" (pitch up 3 semitones + light metallic robot echo) - free, apply to every Pip line",
     "note": "Founder chose version A (friendly robot)."
-  }
+  },
+  "Mr. Hoot": {
+    "approved": "2026-12-23",
+    "library_voice": "Pavan M - Calm Devotional Storyteller",
+    "voice_id": "KjgIzPu1qtSxbFTYXC90",
+    "model_id": "eleven_v4",
+    "generations_count": 1,
+    "accent": "light Indian English",
+    "post_process": "ffmpeg -af \"loudnorm=I=-16:TP=-1.5\" (volume level only, voice unchanged)",
+    "note": "Founder chose option C (gentle). Also narrator for main MoneyViel channel."
+  },
+  "_rules": "One take per line (generations_count 1), model eleven_v4. Apply each character's post_process locally (free). Never use the player's voice switcher (charges a new take)."
 }
