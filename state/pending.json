@@ -749,5 +749,28 @@
    "Business Suite reels/story composers: Add video/photo opens a native picker; patch HTMLInputElement.prototype.click to append the file input to the DOM, then use file_upload."
   ],
   "next_run": "23 Dec 19:40: GATE 4 for BA6 2808 (17:05) + Ep 36 2791 (18:05) + 50/30/20 guide 2777 (19:30); share 2777 (pinned question, LinkedIn video, Reel, Threads, Quora Space); Nia Ep3 pin check. 24 Dec 10:40: post the YouTube quiz answer comment. Before 26 Dec: build the Piggu & Sikka parts of BA7 / Ep 44 from tools/kids/handover/SCRIPTS.md."
+ },
+ "run_2026-12-23_evening": {
+  "done": [
+   "Selected MoneyViel Chrome f16014b1 (two browsers connected; it dropped twice mid-run and came back, re-selected each time)",
+   "Step 0: queues healthy (main/kids/kids-channel to 30 Dec; marathon 26 Dec). BA queue: next is Wed 30 Dec handover BA7 - waits for the 26 Dec cast decision with Mukesh",
+   "GATE 4: BA6 2808 (17:05), kids Ep 36 2791 (18:05), 50/30/20 guide 2777 (19:30) all live, HEAD 200, Jetpack FB/IG/Threads success",
+   "Website: spam 4611, 4612 marked spam",
+   "2777: pinned question on BwNa2oTlmdQ; LinkedIn Page video; FB+IG Reel (IG DhS80bkKcDu, Don't allow remix, FB story on); Threads video DhS87cupC62; Quora Space post (image, link, Not for Reproduction)",
+   "Pinterest: Nia Ep3 live on the board",
+   "Comments: none unresponded on YouTube main or LinkedIn Page"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "Story: already posted in the 10:40 run today",
+   "Quora draft / FB group draft: done or waiting from morning (no pile-up)"
+  ],
+  "notes": [
+   "Social video uploads: the 4K mp4 is >10 MB (file_upload limit); made a 1080x1920 30fps copy at ~9.7 MB with 2-pass x264 into /mnt/user-data/outputs. LinkedIn upload of 10 MB took ~10 min on the home connection.",
+   "LinkedIn composer: execCommand insertText works for one line; for more lines use computer type + Enter key per line.",
+   "Quora: uploading the image while text is selected REPLACES the selection; insert the image first (ctrl+Home then file_upload) after adding the link. First Post click stalled; Back -> Next -> Post worked.",
+   "Threads composer: first Post click did nothing; second worked (one post only, verified)."
+  ],
+  "next_run": "24 Dec 10:40: post the YouTube quiz answer comment (A Needs) on the 23 Dec poll; Story frames; Quora draft (if <2 waiting); comment replies. 24 Dec 19:40: GATE 4 for kids Christmas Ep 37 2825 (18:05) + Money Word 2834 (19:30); share 2834 (pinned question, LinkedIn video, Reel, Threads, Quora Space); Nia Ep4 check. By Sat 26 Dec: plan + schedule next Pinterest saga (28 Dec-3 Jan); build Piggu & Sikka parts of BA7/Ep44."
  }
 }
