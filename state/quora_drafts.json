@@ -325,7 +325,7 @@
   "link": "https://www.quora.com/How-can-I-build-a-small-emergency-fund-while-rent-takes-half-my-income",
   "file": "state/quora/2026-12-24-ef-rent-half.md",
   "words_body": "~140",
-  "status": "waiting in Drafts",
+  "status": "POSTED by Mukesh (seen on stats 24 Dec ~20:20 IST)",
   "reviewers": [
    "1: PASS with fixes applied (take-home wording, 'often', windfall 'for example, half')",
    "2: PASS; fixes 2-3 applied; its 'delete Not for reproduction' kept as founder rule"
@@ -335,5 +335,22 @@
    "Python: 2,000/40,000=5%; 2,000x12=24,000"
   ],
   "note": "Question asked Sun 20 Dec, 2 visible answers. Global (no currency). Ties to 23 Dec 50/30/20 rent post."
+ },
+ {
+  "date": "2026-12-25 (made 24 Dec ~20:30 IST, early run)",
+  "question": "Should I pay extra on a credit card or keep cash for unexpected bills first?",
+  "link": "https://www.quora.com/Should-I-pay-extra-on-a-credit-card-or-keep-cash-for-unexpected-bills-first",
+  "file": "state/quora/2026-12-25-card-or-cash.md",
+  "words_body": "~146",
+  "status": "waiting in Drafts",
+  "reviewers": [
+   "1: FIX applied (missed payment = fee + credit record, not 'cost the most')",
+   "2: FIX applied (route for readers who can't pay the minimum: lender / free non-profit debt adviser)"
+  ],
+  "sources": [
+   "CFPB blog: Experiment suggests people pay down debt but keep savings cushion (consumerfinance.gov)",
+   "Python: 50,000x3%=1,500/month; 50,000x3%/12=125/month"
+  ],
+  "note": "Asked Sun 20 Dec, a few short answers. Global question, no currency symbol."
  }
 ]

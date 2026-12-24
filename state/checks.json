@@ -6,8 +6,8 @@
  "comments_swept": "2026-12-24",
  "comments_swept_count": 1,
  "kids_ads_checked": "2026-12-24",
- "copies_checked": "2026-12-18",
- "copies_checked_note": "2026-12-18: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video) + YouTube search \"Piggu Sikka MoneyViel Kids\", \"MoneyViel\", \"The Strong Pencil Piggu\": only our own MoneyViel Kids uploads or unrelated videos (Mr. Pig's Money Adventures Short is 8 months old, not ours); no copies found.",
+ "copies_checked": "2026-12-24",
+ "copies_checked_note": "2026-12-24 (early run for 25 Dec): WebSearch \"Piggu\" \"Sikka\", \"MoneyViel\" video; YouTube search Piggu Sikka, MoneyViel, MoneyViel Kids, \"Opportunity Cost Explained Guess YOUR Yearly Total\", \"Christmas Star Gifts 12 Stars by Tonight\": no copies. Look-alikes checked and unrelated: @monevikids (nursery rhymes), dailymotion x8gpskk (4-year-old generic Short).",
  "profiles_tidied": null,
  "replies_last": "2026-12-24T19:58+05:30",
  "replies_log": [
@@ -415,6 +415,14 @@
    "tied_to": "50/30/20 guide 2777 (23 Dec 19:30)",
    "answer_comment": "Answer: Needs (the 50%). The minimum payment on a loan or card is a need: you must pay it. Anything you pay ABOVE the minimum counts in the 20% savings & debt part. Education only, not financial advice.",
    "review": "self-check against GATE 1 and the post's own definitions"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "Fri which-would-you-choose (image): ONE money rule for 2027 (save first / wait 24h / no new EMIs in 2027)",
+   "status": "SCHEDULED 25 Dec 10:45 AM IST (Studio Posts list: Scheduled, Dec 25, 2026)",
+   "tied_to": "Year End Money Review Short + post (25 Dec 19:30); Money Health Report tool",
+   "image": "social-queue/ytpost-2026-12-25.jpg",
+   "review": "same content as the 25 Dec Story frames (fresh-eyes FIX applied: 'in 2027', 'x 12 months')"
   }
  ],
  "site_health_log": [
