@@ -3,13 +3,13 @@
  "gate4_last": "2026-12-23 10:40 run: 2789 + 2775 live, HEAD 200, Jetpack FB/IG/Threads success",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
- "comments_swept": "2026-12-15",
+ "comments_swept": "2026-12-24",
  "comments_swept_count": 1,
- "kids_ads_checked": "2026-12-15",
+ "kids_ads_checked": "2026-12-24",
  "copies_checked": "2026-12-18",
  "copies_checked_note": "2026-12-18: WebSearch (\"Piggu\" \"Sikka\", \"MoneyViel\" video) + YouTube search \"Piggu Sikka MoneyViel Kids\", \"MoneyViel\", \"The Strong Pencil Piggu\": only our own MoneyViel Kids uploads or unrelated videos (Mr. Pig's Money Adventures Short is 8 months old, not ours); no copies found.",
  "profiles_tidied": null,
- "replies_last": "2026-12-23T11:30+05:30",
+ "replies_last": "2026-12-24T19:58+05:30",
  "replies_log": [
   {
    "date": "2026-12-05",
@@ -440,5 +440,14 @@
    "after_checks": "home, /shop/, /kids/, /my-downloads/, newest main+kids post 200, no fatal errors; snippets 5-20 active; kids post no AdSense"
   }
  ],
- "site_health_last": "2026-12-15"
+ "site_health_last": "2026-12-15",
+ "comments_swept_log": [
+  {
+   "date": "2026-12-24",
+   "spam": 1,
+   "ids": [
+    4614
+   ]
+  }
+ ]
 }
