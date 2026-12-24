@@ -790,5 +790,17 @@
    "X: paused"
   ],
   "next_run": "24 Dec 19:40 (if laptop on): GATE 4 for 2825 + 2834; share 2834 (social-queue/2026-12-24-word.mp4); Nia Ep4 pin check. Otherwise 25 Dec 10:40 catches up. No Story/Quora needed on 24 Dec (done early)."
+ },
+ "run_2026-12-24_1040": {
+  "browser": "MoneyViel Chrome f16014b1 NOT connected (only another Chrome 1a62544e listed). Per runbook: no page opened, browser work stopped.",
+  "done": [
+   "Step 0: queues healthy (main/kids/kids-channel scheduled to 30 Dec); no batch needed. Morning work (YouTube quiz answer, Story, Quora draft) was already done in the 23 Dec 21:44 run."
+  ],
+  "not_done": [
+   "Weekly comment spam sweep + kids no-ads check (both last 15 Dec, due)",
+   "LinkedIn Page + YouTube comment check",
+   "Kids handover BA7/Ep44 Piggu & Sikka parts: not built (founder now plans the week with scripts on Sat 26 Dec)"
+  ],
+  "next_run": "24 Dec 19:40: GATE 4 for 2825 (18:05) + 2834 (19:30); share 2834 (pinned question, LinkedIn video, FB+IG Reel, Threads, Quora Space); Nia Ep4 pin check; weekly spam sweep + kids no-ads check; LinkedIn comments."
  }
 }
