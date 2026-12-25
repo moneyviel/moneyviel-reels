@@ -847,5 +847,23 @@
    "FB group draft: 19 Dec typed answer still the open item (no pile-up)"
   ],
   "next_run": "25 Dec 19:40: GATE 4 + share 2836 (Weekend Challenge, 19:30): pinned question, LinkedIn video, FB+IG Reel, Threads, Quora Space; Nia Ep5 pin check (20:00). Sat 26 Dec: week plan + next Pinterest saga with the founder."
+ },
+ "run_2026-12-25_evening": {
+  "when": "fired late: 26 Dec ~00:37-01:30 IST",
+  "done": [
+   "Selected MoneyViel Chrome f16014b1 (three browsers connected)",
+   "GATE 4: kids Ep 38 2827 (18:05) + Weekend Challenge 2836 (19:30) live, HEAD 200, Jetpack FB/IG/Threads success; no pending website comments",
+   "2836: pinned question on 8xl368xk2pA; LinkedIn Page video; FB+IG Reel (IG DhYgf2QBWZp, Don't allow remix, FB story on; caption dropped by composer, re-added on IG and FB); Threads video DhYgm44jy1F; Quora Space post (image, link, Not for Reproduction)",
+   "Pinterest: Nia Ep5 live (https://in.pinterest.com/pin/237142736627492745/)",
+   "Comments: none on the new Short or LinkedIn Page posts"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "Story/Quora draft for 26 Dec: next 10:40 run"
+  ],
+  "notes": [
+   "Quora Space link: select the words with a Range, then dispatch mouseup/keyup + selectionchange, then mousedown/mouseup/click on the toolbar 'Add link' icon -> Text box pre-fills; insertText the URL into 'Enter URL'; then a REAL click on 'Add Link'. Editor shows it as span.link (not <a>)."
+  ],
+  "next_run": "26 Dec 10:40: Story frames; Quora draft if <2 waiting; Nia Ep6 pin check (26 Dec 20:00) in the evening. 26 Dec 19:40: GATE 4 for marathon (17:00), kids Ep 39 2829 (18:05), Family Money 2838 (19:30) + share 2838. Sat 26 Dec: week plan + next Pinterest saga with the founder."
  }
 }
