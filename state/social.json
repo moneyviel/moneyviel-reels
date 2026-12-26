@@ -861,5 +861,17 @@
   "quora": "skipped (kids post)",
   "jetpack": "FB/IG/Threads success",
   "date": "2026-12-25"
+ },
+ "2838": {
+  "x": "skipped: X paused (founder, 11 Dec)",
+  "date": "2026-12-26",
+  "jetpack": "not checked: WordPress login expired (Threads shows the Jetpack share)",
+  "pinned_question": "posted + pinned on OSOkO_eiN1Q (27 Dec ~00:45 IST)",
+  "linkedin": "done (video, 27 Dec ~00:55 IST)",
+  "reel_ig": "https://www.instagram.com/moneyvielcom/reel/DhbFMLEBlcn/",
+  "reel_fb": "shared with the IG reel via Business Suite (Don't allow remix, FB story on); caption verified on IG",
+  "threads_video": "https://www.threads.com/@moneyvielcom/post/DhbFSg1FZpn",
+  "quora": "https://moneyviel.quora.com/Do-YOU-price-your-wants-in-hours-A-simple-family-money-game-turn-any-price-into-the-hours-it-takes-to-earn-it-Exa",
+  "quora_note": "image (uploaded file), link verified, Not for Reproduction confirmed (isNotForReproduction true)"
  }
 }

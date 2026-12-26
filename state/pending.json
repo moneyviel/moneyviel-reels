@@ -865,5 +865,31 @@
    "Quora Space link: select the words with a Range, then dispatch mouseup/keyup + selectionchange, then mousedown/mouseup/click on the toolbar 'Add link' icon -> Text box pre-fills; insertText the URL into 'Enter URL'; then a REAL click on 'Add Link'. Editor shows it as span.link (not <a>)."
   ],
   "next_run": "26 Dec 10:40: Story frames; Quora draft if <2 waiting; Nia Ep6 pin check (26 Dec 20:00) in the evening. 26 Dec 19:40: GATE 4 for marathon (17:00), kids Ep 39 2829 (18:05), Family Money 2838 (19:30) + share 2838. Sat 26 Dec: week plan + next Pinterest saga with the founder."
+ },
+ "run_2026-12-26_evening": {
+  "when": "fired late: 27 Dec ~00:35-01:30 IST (no 26 Dec 10:40 run happened)",
+  "done": [
+   "Selected MoneyViel Chrome f16014b1 (three browsers connected)",
+   "GATE 4 (public check only): marathon 2856 (17:05), kids Ep 39 2829 (18:05), Family Money 2838 (19:30) all status publish, HEAD 200",
+   "2838: pinned question on OSOkO_eiN1Q; LinkedIn Page video; FB+IG Reel (IG DhbFMLEBlcn, Don't allow remix, FB story on, caption OK); Threads video DhbFSg1FZpn; Quora Space post (image, link, Not for Reproduction)",
+   "Pinterest: Nia Ep6 live (https://in.pinterest.com/pin/237142736627521473/); finale Ep7 scheduled 27 Dec 20:00",
+   "YouTube main comments: none unresponded"
+  ],
+  "blocked": "WordPress login EXPIRED (wp-admin shows the login page, reauth=1): Jetpack share-status, pending-comment/spam check and mv_tldr backfill not done; Mukesh must log in once with Remember Me",
+  "skipped": [
+   "X: paused by founder",
+   "Story + Quora draft: left for the 27 Dec 10:40 run (the 26 Dec morning run did not happen)",
+   "FB group draft: 19 Dec typed answer still the open item"
+  ],
+  "waiting_on_founder": [
+   "Week plan for 28 Dec-3 Jan (was due Sat 26 Dec): next Pinterest saga not planned/scheduled; Pinterest queue empty after 27 Dec finale",
+   "BA7 handover Big Adventure for Wed 30 Dec 17:00 not made (waits for the new-cast decision); kids Shorts after Ep 43 (30 Dec) not planned"
+  ],
+  "notes": [
+   "Business Suite reel composer: 'Add video' opens a native picker; patch HTMLInputElement.prototype.click to capture the file input, then file_upload to it.",
+   "Quora NFR: menu item click opens an OK modal ('Mark as not for reproduction'); confirm with OK; verify via page HTML isNotForReproduction true.",
+   "Quora image: put caret at start with ctrl+End then ctrl+Home before the image upload, otherwise it replaces the selected link text."
+  ],
+  "next_run": "27 Dec 10:40: Story frames; Quora draft if <2 waiting; WP steps only if Mukesh has logged in (GATE 4 Jetpack for 2856/2829/2838, spam). 27 Dec 19:40: GATE 4 kids Ep 40 2848 (18:05) + Quiz 2840 (20:15); share 2840 (pinned question, LinkedIn video, Reel, Threads, Quora Space); Nia finale pin check."
  }
 }
