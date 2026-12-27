@@ -342,7 +342,7 @@
   "link": "https://www.quora.com/Should-I-pay-extra-on-a-credit-card-or-keep-cash-for-unexpected-bills-first",
   "file": "state/quora/2026-12-25-card-or-cash.md",
   "words_body": "~146",
-  "status": "waiting in Drafts",
+  "status": "POSTED by Mukesh (seen 27 Dec 12:05 IST)",
   "reviewers": [
    "1: FIX applied (missed payment = fee + credit record, not 'cost the most')",
    "2: FIX applied (route for readers who can't pay the minimum: lender / free non-profit debt adviser)"
@@ -352,5 +352,23 @@
    "Python: 50,000x3%=1,500/month; 50,000x3%/12=125/month"
   ],
   "note": "Asked Sun 20 Dec, a few short answers. Global question, no currency symbol."
+ },
+ {
+  "date": "2026-12-27",
+  "question": "Should an emergency fund cover only essential expenses?",
+  "link": "https://www.quora.com/unanswered/Should-an-emergency-fund-cover-only-essential-expenses",
+  "file": "state/quora/2026-12-27-ef-essentials-only.md",
+  "words_body": "~141",
+  "status": "waiting in Drafts (saved 27 Dec ~12:20 IST; Quora turned the tool URL into a link titled 'Emergency Fund Calculator')",
+  "reviewers": [
+   "1: PASS with 2 clarity fixes applied ('than six months of essentials'; 'Multiply the monthly total')",
+   "2: PASS; optional fixes applied (groceries, medicines, 'aim for one month first')"
+  ],
+  "sources": [
+   "St. Louis Fed Page One Economics, Sep 2025: emergency funds",
+   "Washington DFI: importance of emergency savings",
+   "Purdue Extension: emergency funds (3-6 months of essential expenses)",
+   "Example computed in Python: 30,000x3=90,000, x6=1,80,000; 45,000x6=2,70,000; difference 90,000"
+  ]
  }
 ]
