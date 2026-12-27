@@ -9,7 +9,7 @@
  "copies_checked": "2026-12-24",
  "copies_checked_note": "2026-12-24 (early run for 25 Dec): WebSearch \"Piggu\" \"Sikka\", \"MoneyViel\" video; YouTube search Piggu Sikka, MoneyViel, MoneyViel Kids, \"Opportunity Cost Explained Guess YOUR Yearly Total\", \"Christmas Star Gifts 12 Stars by Tonight\": no copies. Look-alikes checked and unrelated: @monevikids (nursery rhymes), dailymotion x8gpskk (4-year-old generic Short).",
  "profiles_tidied": null,
- "replies_last": "2026-12-24T19:58+05:30",
+ "replies_last": "2026-12-28T04:50+05:30",
  "replies_log": [
   {
    "date": "2026-12-05",
@@ -77,7 +77,7 @@
    "note": "evening run: no unresponded main YouTube comments, no comments on IG reels, LinkedIn 0 notifications, no genuine website comments."
   }
  ],
- "numbers_week": "2026-12-21",
+ "numbers_week": "2026-12-28",
  "numbers_log": [
   {
    "week_to": "2026-11-23",
@@ -226,6 +226,26 @@
    },
    "x": "paused (not opened)",
    "note": "Read 20 Dec ~22:45 IST (21 Dec morning run done early)"
+  },
+  {
+   "week_to": "2026-12-26",
+   "youtube_main": {
+    "views_7d": 91,
+    "watch_hours_7d": 0.2,
+    "subs_gained_7d": 0,
+    "subs_total": 38,
+    "views_28d": 603,
+    "watch_hours_28d": 5.5,
+    "subs_28d": 1,
+    "top_28d": [
+     "Teach Kids About Money: Rate YOUR Family Money Habits 68",
+     "SIP vs Lump Sum 56",
+     "ONE money rule for 2027 (Post) 39"
+    ],
+    "traffic_28d": "Playlists 45%, Channel pages 13%, Browse 9%",
+    "prev_week_views": 125
+   },
+   "others": "X paused; LinkedIn/IG/FB not read this run"
   }
  ],
  "quora_nfr_last": "2026-12-05 ~07:40 IST: Space post (bank statement check) marked Not for Reproduction.",
@@ -423,6 +443,12 @@
    "tied_to": "Year End Money Review Short + post (25 Dec 19:30); Money Health Report tool",
    "image": "social-queue/ytpost-2026-12-25.jpg",
    "review": "same content as the 25 Dec Story frames (fresh-eyes FIX applied: 'in 2027', 'x 12 months')"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "Mon text poll (scheduled 28 Dec 10:45 IST): debt first? pay all debt / small buffer / both / 3-6 months",
+   "tied_to": "Myth or Fact: Clear All Debt Before You Save Anything (2842, 28 Dec 19:30)",
+   "review": "reviewer 1 PASS"
   }
  ],
  "site_health_log": [
