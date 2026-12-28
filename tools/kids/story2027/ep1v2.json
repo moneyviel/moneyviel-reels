@@ -112,28 +112,23 @@
    "text": "Beep beep! Day 10! Goal reached!",
    "sfx": "sparkle",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book04-Counting Coins/Images/MVK-B4-07-s6-all-counted.jpg",
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-08-s7-park-football.jpg",
     "chars": {
-     "pip": "/home/claude/ep/mask_B4-07_pip.png",
-     "hoot": "/home/claude/ep/mask_B4-07_hoot.png"
+     "pip": "/home/claude/ep/mask_B2-08_pip.png",
+     "duggu": "/home/claude/ep/mask_B2-08_duggu.png"
     }
    },
-   "card": [
-    "Day 10: 50 coins!"
-   ],
-   "card_at": 1.2
+   "coins": [
+    10,
+    5,
+    "10 days × 5 coins = 50 coins!"
+   ]
   },
   {
    "type": "line",
    "id": "E10",
    "who": "duggu",
-   "text": "Yaaay! My new football!",
-   "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-08-s7-park-football.jpg",
-    "chars": {
-     "duggu": "/home/claude/ep/mask_B2-08_duggu.png"
-    }
-   }
+   "text": "Yaaay! My new football!"
   },
   {
    "type": "line",

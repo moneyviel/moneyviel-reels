@@ -21,6 +21,7 @@
     "Cards never cover the logo or any character: cards above the picture under the logo, subtitles below",
     "Pictures must match the words (no 5-star chart for 'Day 10')",
     "Ending: 0.7 s calm after last word, then 1.6 s logo end card, music fades over 1.5 s and ends in silence",
-    "Logo wordmark stays lowercase 'moneyviel' (matches main logo); in text always 'MoneyViel'"
+    "Logo wordmark stays lowercase 'moneyviel' (matches main logo); in text always 'MoneyViel'",
+    "NUMBERS MUST MATCH EXACTLY: every count shown on screen (coins, stars, days) is counted and verified on a zoomed still before sending; never rely on a book picture for an exact count - draw our own exact graphic (e.g. 10 columns x 5 coins)"
   ]
 }

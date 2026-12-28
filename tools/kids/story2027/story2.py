@@ -74,6 +74,23 @@ def hoot_sprite():
     g[:, :, 3] = cv2.GaussianBlur(g[:, :, 3], (0, 0), 10)
     return a, g
 
+
+def coin_card(cols, per, shown, w, label):
+    im = Image.new('RGBA', (w + 24, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((12, 18, w + 12, 318), 44, fill=(30, 20, 50, 90))
+    d.rounded_rectangle((0, 0, w, 300), 44, fill=(255, 252, 244, 250), outline=(255, 111, 165, 255), width=10)
+    f = font(46, 700); tw = d.textlength(label, font=f); d.text(((w - tw) / 2, 22), label, font=f, fill=(59, 31, 143))
+    cw = (w - 60) / cols; cx0 = 30; base = 262; ch = 22
+    fs = font(28, 700)
+    for c in range(shown):
+        x = cx0 + c * cw + cw / 2
+        for k in range(per):
+            y = base - k * ch
+            d.ellipse((x - cw * 0.38, y - 10, x + cw * 0.38, y + 10), fill=(214, 150, 20), outline=(150, 95, 10), width=2)
+            d.ellipse((x - cw * 0.38, y - 14, x + cw * 0.38, y + 6), fill=(255, 205, 60), outline=(170, 110, 15), width=2)
+        tl = str(c + 1); ttw = d.textlength(tl, font=fs); d.text((x - ttw / 2, base + 4 - per * ch - 40), tl, font=fs, fill=(224, 64, 143))
+    return rgba(im)
+
 def build(spec_path, out_mp4):
     spec = json.load(open(spec_path)); gap = spec.get('gap', 0.12)
     events, t = [], spec.get('lead', 0.6)
@@ -119,6 +136,7 @@ def build(spec_path, out_mp4):
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-i', wav, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', out_mp4], stdin=subprocess.PIPE)
     scene_t0, prev_sc = {}, None
+    coin_cache = {}
     for fi in range(int(total * FPS)):
         t = fi / FPS
         e = next((x for x in events if x['t0'] <= t < x['t1'] + gap), events[-1] if t >= events[-1]['t0'] else events[0])
@@ -163,6 +181,12 @@ def build(spec_path, out_mp4):
         over(frame, logo_s, 36, 36)
         if e['type'] == 'line' and e['t0'] <= t < e['t1'] + gap:
             s_ = subs[e['id']]; over(frame, s_, (W - s_.shape[1]) // 2, SY + SQ + 30, min(1, lt / 0.15))
+        if e.get('coins') and t < end_t0:
+            cols, per, lab = e['coins']; lt2 = t - e['t0']
+            shown = max(1, min(cols, int(lt2 / 0.18) + 1))
+            key2 = (id(e), shown)
+            if key2 not in coin_cache: coin_cache[key2] = coin_card(cols, per, shown, HX - SX - 40, lab if shown == cols else f"Day {shown}: {shown * per} coins")
+            cc = coin_cache[key2]; over(frame, cc, SX + 10, max(175, SY - cc.shape[0] - 6), min(1, lt2 / 0.2))
         if e.get('card') and t >= e['t0'] + e.get('card_at', 0) and t < end_t0:
             c = cards[id(e)]; a = min(1, (t - e['t0'] - e.get('card_at', 0)) / 0.25)
             if e.get('card2') and t >= e['t0'] + e['card2_at']:
