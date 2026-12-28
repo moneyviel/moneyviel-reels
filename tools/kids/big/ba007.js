@@ -20,7 +20,7 @@ beats:[
 {k:'move',world:'fair',times:[3,5.5,8,10.5,13],dur:18},
 {k:'say',world:'home',who:'sikka',cast:['piggu','sikka'],moods:{sikka:'think'},prop:'🫙',px:900,py:420,text:'Our Club jars: Save, Spend, Share.<br><b>10 coins in each = 30</b>.',dur:8,w:880},
 {k:'door',world:'home',q:'Take the Club jars\' coins on the trip,<br>or leave them for the new Club?',left:'🧳 Take<br>them all',right:'🏠 Leave them<br>for the Club',correct:1,explain:'The Club jars belong to the Club! 💛'},
-{k:'say',world:'park',who:'granny',cast:['piggu','sikka','granny'],moods:{piggu:'wow'},text:'Someone special is coming<br>to the park… 🦉',dur:6,w:820},
+{k:'say',world:'park',who:'granny',cast:['piggu','sikka','granny'],moods:{piggu:'wow'},text:'Someone special is coming<br>to meet you… 🦉',dur:6,w:820},
 {k:'hold',world:'park',dur:42.93},
 {k:'say',world:'park',who:'granny',cast:['piggu','sikka','granny'],text:'Mr. Hoot will look after you now.<br>Bye-bye, little friends! 🦉',dur:7,w:860},
 {k:'say',world:'shop',who:'hop',cast:['sikka','hop'],text:'Bye-bye! Visit my shop<br>with your new friends! 🐰',dur:6,w:820},
