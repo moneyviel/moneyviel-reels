@@ -29,9 +29,12 @@ def load_scene(sc):
     """sc: {path, chars:{name: mask_png}} -> base RGB (S x S) + per-char cutout data"""
     im = Image.open(sc['path']).convert('RGB'); s = min(im.size)
     im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2)).resize((1264, 1264), Image.LANCZOS)
+    cr = sc.get('crop')  # optional [x, y, size] in 1264-px book coordinates, to show only part of a picture
+    if cr: im = im.crop((cr[0], cr[1], cr[0] + cr[2], cr[1] + cr[2])).resize((1264, 1264), Image.LANCZOS)
     base = np.array(im); chars = {}
     for name, mp in sc.get('chars', {}).items():
         m = cv2.imread(mp, 0); m = cv2.resize(m, (1264, 1264))
+        if cr: m = cv2.resize(m[cr[1]:cr[1] + cr[2], cr[0]:cr[0] + cr[2]], (1264, 1264))
         _, m = cv2.threshold(m, 127, 255, cv2.THRESH_BINARY)
         raw_area = int((m > 0).sum())
         m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
@@ -201,10 +204,10 @@ def build(spec_path, out_mp4):
         if e['type'] == 'line' and e['t0'] <= t < e['t1'] + gap:
             s_ = subs[e['id']]; over(frame, s_, (W - s_.shape[1]) // 2, SY + SQ + 30, min(1, lt / 0.15))
         if e.get('coins') and t < end_t0:
-            cols, per, lab = e['coins']; lt2 = t - e['t0']
+            cols, per, lab = e['coins'][:3]; lt2 = t - e['t0']
             shown = max(1, min(cols, int(lt2 / 0.18) + 1))
             key2 = (id(e), shown)
-            if key2 not in coin_cache: coin_cache[key2] = coin_card(cols, per, shown, HX - SX - 40, lab if shown == cols else f"Day {shown}: {shown * per} coins")
+            if key2 not in coin_cache: coin_cache[key2] = coin_card(cols, per, shown, HX - SX - 40, lab if shown == cols else (e["coins"][3].format(n=shown, total=shown * per) if len(e["coins"]) > 3 else f"Day {shown}: {shown * per} coins"))
             cc = coin_cache[key2]; over(frame, cc, SX + 10, max(175, SY - cc.shape[0] - 6), min(1, lt2 / 0.2))
         if e.get('card') and t >= e['t0'] + e.get('card_at', 0) and t < end_t0:
             c = cards[id(e)]; a = min(1, (t - e['t0'] - e.get('card_at', 0)) / 0.25)

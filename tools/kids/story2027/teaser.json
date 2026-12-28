@@ -10,17 +10,23 @@
    "who": "hoot",
    "text": "Chia found 20 coins… what will she do with them?",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-05-s4-spend-at-shop.jpg",
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book01-What Is Money/Images/MVK-B1-06-story5.jpg",
     "chars": {
-     "chia": "/home/claude/ep/mask_B3-05_chia.png",
-     "duggu": "/home/claude/ep/mask_B3-05_duggu.png",
-     "hoot": "/home/claude/ep/mask_B3-05_hoot.png",
-     "pip": "/home/claude/ep/mask_B3-05_pip.png"
-    }
+     "chia": "/home/claude/ep/mask_B1-06_chia.png",
+     "duggu": "/home/claude/ep/mask_B1-06_duggu.png",
+     "pip": "/home/claude/ep/mask_B1-06_pip.png"
+    },
+    "crop": [
+     150,
+     0,
+     860
+    ]
    },
-   "card": [
-    "Chia opened her old piggy bank:",
-    "20 coins!"
+   "coins": [
+    4,
+    5,
+    "Chia's own coins: 20!",
+    "{total} coins…"
    ]
   },
   {

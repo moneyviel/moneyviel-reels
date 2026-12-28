@@ -32,9 +32,12 @@ def load_scene(sc):
     """sc: {path, chars:{name: mask_png}} -> base RGB (S x S) + per-char cutout data"""
     im = Image.open(sc['path']).convert('RGB'); s = min(im.size)
     im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2)).resize((1264, 1264), Image.LANCZOS)
+    cr = sc.get('crop')  # optional [x, y, size] in 1264-px book coordinates, to show only part of a picture
+    if cr: im = im.crop((cr[0], cr[1], cr[0] + cr[2], cr[1] + cr[2])).resize((1264, 1264), Image.LANCZOS)
     base = np.array(im); chars = {}
     for name, mp in sc.get('chars', {}).items():
         m = cv2.imread(mp, 0); m = cv2.resize(m, (1264, 1264))
+        if cr: m = cv2.resize(m[cr[1]:cr[1] + cr[2], cr[0]:cr[0] + cr[2]], (1264, 1264))
         _, m = cv2.threshold(m, 127, 255, cv2.THRESH_BINARY)
         raw_area = int((m > 0).sum())
         m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
