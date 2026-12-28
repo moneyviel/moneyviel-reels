@@ -1,5 +1,7 @@
 {
   "approved_cast_voices": "2026-12-23 (see kids_voices.json)",
   "character_balance": "Neither kid is always careless or always smart. Duggu is the one who helps/teaches good money habits about 55% of the time, Chia about 45%. Each kid also makes mistakes sometimes. Track the running count per story so the split stays close to 55-45.",
-  "set_by": "founder, 23 Dec 2026"
+  "set_by": "founder, 23 Dec 2026",
+  "video_style": "Storybook style (founder 28 Dec 2026): NO lip movement. The speaking character gently bounces and glows so it is always clear who speaks; others stay still/dimmed slightly; clear subtitles. Real mouth animation only later if Phase 3 mouth pictures exist and founder asks.",
+  "voice_direction": "eleven_v4 audio tags per line ([excited], [warmly], [short pause]...), one take per line, founder hears the full voice track before any video build."
 }
