@@ -972,14 +972,14 @@
  "2026-12-28": "Founder (28 Dec): transition finalized today. Handover special 'The Money Club Passes On' = Thu 31 Dec 17:00 (NOT Wed 30; Wed 30 only Ep 43). Goodbye Short Ep 44 Thu 31 Dec 18:00. Duggu & Chia Ep 1 Fri 1 Jan 18:00 (voiced). Sun 3 Jan Short 'Pip's Secret Jars' teaser (Duggu guides Chia). From 1 Jan: kids Shorts Mon/Wed/Fri/Sun + 2 long/month; daily Piggu Shorts and Big Adventures stop after 31 Dec. Voiced scripts + 3 book-art logo options (tools/kids/logo2027_bookart) sent for approval 28 Dec evening. Guest appearances: founder decides later.",
  "2026-12-28b": "Founder picked logo OPTION 3 (Mr. Hoot + Pip standing beside KIDS, Duggu & Chia peeking) and APPROVED all 4 scripts (handover special 31 Dec 17:00, Ep 44 goodbye 31 Dec 18:00, Ep 1 1 Jan, Pip's Secret Jars 3 Jan). Founder rule: voice quality must be perfect (pauses, emotions, pitch), lipsync must match exactly; do not waste ElevenLabs credits. Logo masters in upload/kids/logo2027/. Lipsync method: awaiting founder choice (AI lipsync ~8,600 credits per 6 s clip - too costly for every line).",
  "run_2026-12-28_evening": {
-  "when": "28 Dec 19:40-20:10 IST",
+  "when": "28 Dec 19:40-20:15 IST",
   "done": [
    "Selected MoneyViel Chrome f16014b1 (three browsers connected)",
    "Step 0: queues to 30 Dec; no batch (week 31 Dec-3 Jan is planned with the founder, 0w)",
    "GATE 4: kids Ep 41 2850 (18:05) + Myth 2842 (19:30) live, HEAD 200, Jetpack FB/IG/Threads success; 0 pending comments",
    "2842: pinned question on rW_k4f4Evgk; FB+IG Reel (IG DhfsqboKR7d, Don't allow remix, FB story on, caption OK); Threads video DhfsvmuH6Uk; LinkedIn Page video; Quora Space post (image, link, Not for Reproduction)",
    "Comments: none waiting on YouTube main; none seen on LinkedIn Page",
-   "Pinterest: Victor & Mira Ep1 was still in the scheduled list at 19:58 for 20:00"
+   "Pinterest: Victor & Mira Ep1 live ~20:10 IST (https://in.pinterest.com/pin/237142736627583913/); Ep2-7 still scheduled"
   ],
   "skipped": [
    "X: paused by founder",
@@ -989,6 +989,6 @@
   "notes": [
    "Quora image: upload into the empty editor, then press ctrl+End (real key) before the HTML paste so text lands under the image; link via shift+ArrowLeft x N, ctrl+k, type URL, Add Link."
   ],
-  "next_run": "29 Dec 10:40: confirm Victor & Mira Ep1 pin is live; Story; Quora draft if <2 waiting; comments. 29 Dec 19:40: GATE 4 kids Ep 42 (18:05) + Story 2844 (19:30), share 2844 (pinned Q, LinkedIn video, Reel, Threads, Quora Space); Ep2 pin."
+  "next_run": "29 Dec 10:40: Story; Quora draft if <2 waiting; comments. 29 Dec 19:40: GATE 4 kids Ep 42 (18:05) + Story 2844 (19:30), share 2844 (pinned Q, LinkedIn video, Reel, Threads, Quora Space); Ep2 pin."
  }
 }
