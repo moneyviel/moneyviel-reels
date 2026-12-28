@@ -53,6 +53,7 @@ def stretch(rgba_img, sx, sy, anchor):
 
 def over_rgba_on(dst, src, x, y, alpha=1.0):
     h, w = src.shape[:2]; d = dst[y:y + h, x:x + w].astype(np.float32)
+    alpha = min(1.0, max(0.0, float(alpha)))
     a = src[:, :, 3:4].astype(np.float32) / 255 * alpha
     dst[y:y + h, x:x + w] = (d * (1 - a) + src[:, :, :3].astype(np.float32) * a).astype(np.uint8)
 
@@ -118,7 +119,7 @@ def build(spec_path, out_mp4):
         if key not in scene_t0: scene_t0[key] = t
         (base, chars), bgimg = scenes[key]
         img = base.copy()
-        speaking = e['type'] == 'line' and t < e['t1'] and t < end_t0
+        speaking = e['type'] == 'line' and e['t0'] <= t < e['t1'] and t < end_t0
         who = e.get('who') if speaking else None
         lt = t - e['t0']
         if who in chars:
@@ -151,7 +152,7 @@ def build(spec_path, out_mp4):
             dy = int(abs(math.sin(t * 20)) * 10) if flapping else 0
             over(frame, hoot, HX, HY - dy)
         over(frame, logo_s, 36, 36)
-        if speaking or (e['type'] == 'line' and t < e['t1'] + gap):
+        if e['type'] == 'line' and e['t0'] <= t < e['t1'] + gap:
             s_ = subs[e['id']]; over(frame, s_, (W - s_.shape[1]) // 2, SY + SQ + 30, min(1, lt / 0.15))
         if e.get('card') and t >= e['t0'] + e.get('card_at', 0) and t < end_t0:
             c = cards[id(e)]; a = min(1, (t - e['t0'] - e.get('card_at', 0)) / 0.25)

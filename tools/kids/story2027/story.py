@@ -44,6 +44,8 @@ def over(dst, src, x, y, alpha=1.0):
     x0, y0, x1, y1 = max(x, 0), max(y, 0), min(x + w, W), min(y + h, H)
     if x1 <= x0 or y1 <= y0: return
     s = src[y0 - y:y1 - y, x0 - x:x1 - x]
+    alpha = min(1.0, max(0.0, float(alpha)))
+    if alpha <= 0: return
     a = (s[:, :, 3:4].astype(np.float32) / 255.0) * alpha
     d = dst[y0:y1, x0:x1].astype(np.float32)
     dst[y0:y1, x0:x1] = (d * (1 - a) + s[:, :, :3].astype(np.float32) * a).astype(np.uint8)
