@@ -1,0 +1,116 @@
+{
+ "hook": "Can Duggu get a new football?",
+ "gap": 0.12,
+ "endcard": 1.3,
+ "end_text": "Next time: Chia's big idea!",
+ "end_sub": "Subscribe to MoneyViel Kids",
+ "beats": [
+  {
+   "type": "line",
+   "id": "E1",
+   "who": "hoot",
+   "text": "Can Duggu get a new football… all by himself?",
+   "scene": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-02-s1-football-window.jpg"
+  },
+  {
+   "type": "line",
+   "id": "E2",
+   "who": "duggu",
+   "text": "Oh no… my football is torn! A new one costs 50 coins.",
+   "card": [
+    "New football = 50 coins"
+   ],
+   "card_at": 4.2
+  },
+  {
+   "type": "line",
+   "id": "E3",
+   "who": "chia",
+   "text": "Don't worry, Duggu! Let's ask Pip!",
+   "scene": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-04-s3-pip-bubbles.jpg"
+  },
+  {
+   "type": "line",
+   "id": "E4",
+   "who": "pip",
+   "text": "Beep! Save 5 coins every day!",
+   "scene": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book05-Wait and Win/Images/MVK-B5-02-s1-counting-save-jar.jpg"
+  },
+  {
+   "type": "line",
+   "id": "E5",
+   "who": "hoot",
+   "text": "5 coins a day… how many days to reach 50? Pause… and guess!"
+  },
+  {
+   "type": "pause",
+   "dur": 2.7,
+   "tick": true,
+   "count": true,
+   "card": [
+    "5 coins a day",
+    "50 coins = ? days"
+   ],
+   "card_sub": "Pause and guess!"
+  },
+  {
+   "type": "line",
+   "id": "E6",
+   "who": "hoot",
+   "text": "50 divided by 5… is 10 days! Well done if you guessed it!",
+   "sfx": "sparkle",
+   "card": [
+    "50 ÷ 5 = 10 days!"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "E7",
+   "who": "chia",
+   "text": "Ooh, Duggu… that yummy sweet costs only 5 coins!",
+   "scene": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book05-Wait and Win/Images/MVK-B5-04-s3-ice-cream-choice.jpg"
+  },
+  {
+   "type": "line",
+   "id": "E8",
+   "who": "duggu",
+   "text": "Hmm… No! If I buy it, I'll wait 11 days. I'll wait for my football!",
+   "card": [
+    "Buy the sweet now?",
+    "10 days becomes 11 days"
+   ],
+   "card_at": 1.0
+  },
+  {
+   "type": "line",
+   "id": "E9",
+   "who": "pip",
+   "text": "Beep beep! Day 10! Goal reached!",
+   "sfx": "sparkle",
+   "scene": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book05-Wait and Win/Images/MVK-B5-03b-s2-star-chart-final.jpg",
+   "card": [
+    "Day 10: 50 coins!"
+   ],
+   "card_at": 1.2
+  },
+  {
+   "type": "line",
+   "id": "E10",
+   "who": "duggu",
+   "text": "Yaaay! My new football!",
+   "scene": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-08-s7-park-football.jpg"
+  },
+  {
+   "type": "line",
+   "id": "E11",
+   "who": "hoot",
+   "text": "Small coins… plus patience… make BIG goals!",
+   "card": [
+    "A little every day adds up!"
+   ],
+   "card_sub": "Postcard from Piggu & Sikka: Well done, new Club!",
+   "card_at": 2.4
+  }
+ ],
+ "lead": 0.05
+}
