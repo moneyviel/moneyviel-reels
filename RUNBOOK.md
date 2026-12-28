@@ -525,3 +525,5 @@ Scheduled long-form videos (11:00 AM IST), files + metadata in `longform/` of th
 - One plan covers EVERYTHING for both channels for that Mon-Sun: MoneyViel Kids (Shorts, long video, scripts, voices) and main MoneyViel (videos, Pinterest saga, website, other social).
 - Founder approves scripts at that session; voice credits are spent only after approval.
 - Kids Shorts days: Mon, Wed, Fri, Sun. Kids story rules: state/kids_story_rules.json. Voices: state/kids_voices.json.
+- **Kids video archive (founder, 28 Dec 2026):** every finished MoneyViel Kids video is saved on the founder's laptop in `P0-MoneyViel\MoneyViel Kids\YouTube Videos\<YYYY-MM-DD> - <Ep/Short name>\` (publish date): the FINAL mp4, `script, title and description.txt`, `build spec.json`, `voice-lines\`, `music-and-sounds\`, `scenes\`.
+
