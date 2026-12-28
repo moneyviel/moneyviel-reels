@@ -85,20 +85,20 @@ def subtitle_card(ch, text, w=700):
     return rgba(im)
 
 def big_card(lines, sub=None, accent=(255, 176, 32), w=960):
-    f1, f2 = font(66, 700), font(48, 600)
+    f1, f2 = font(60, 700), font(44, 600)
     tmp = ImageDraw.Draw(Image.new('RGB', (1, 1)))
     L = []
     for t in lines: L += wrap(tmp, t, f1, w - 80)
     S = wrap(tmp, sub, f2, w - 80) if sub else []
-    h = 60 + 80 * len(L) + 66 * len(S) + 50
+    h = 50 + 72 * len(L) + 60 * len(S) + 44
     im = Image.new('RGBA', (w + 24, h + 24), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle((12, 18, w + 12, h + 18), 48, fill=(30, 20, 50, 90))
     d.rounded_rectangle((0, 0, w, h), 48, fill=(255, 252, 244, 250), outline=accent + (255,), width=10)
-    y = 50
+    y = 42
     for t in L:
-        tw = d.textlength(t, font=f1); d.text(((w - tw) / 2, y), t, font=f1, fill=(59, 31, 143)); y += 80
+        tw = d.textlength(t, font=f1); d.text(((w - tw) / 2, y), t, font=f1, fill=(59, 31, 143)); y += 72
     for t in S:
-        tw = d.textlength(t, font=f2); d.text(((w - tw) / 2, y + 6), t, font=f2, fill=(224, 64, 143)); y += 66
+        tw = d.textlength(t, font=f2); d.text(((w - tw) / 2, y + 6), t, font=f2, fill=(224, 64, 143)); y += 60
     return rgba(im)
 
 def scene_img(path, size=1000):

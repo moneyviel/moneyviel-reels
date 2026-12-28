@@ -8,11 +8,19 @@
     "done": "All 22 voice lines re-cut from raw takes with 60 ms lead / 150 ms tail + fades, levelled to -16 LUFS (\u00b10.6), peaks <= -1.3 dBTP. Anthem pack file replaced (-15 LUFS, -3.2 dBTP). Jingle to -2.2 dBTP. bgloop_seamless.mp3 (crossfaded 25.8 s cycle) replaces bgloop.mp3 for all videos.",
     "build_rules": [
       "Shorts: hook first at 0 s, NO jingle at the start; <=1 s sting under the hook or the jingle on the end card; anthem only in long videos / special, not in Shorts",
-      "Shorts <= 59 s: gaps 0.35 s, guess pause 4 s, 1 s end card",
+      "Shorts <= 60 s (founder OK 28 Dec): gaps 0.35 s, guess pause 4 s, 1 s end card",
       "Ep 1: show the torn football at 0 s; on-screen card '10 days -> 11 days' at E8; E7 shown as Chia noticing the sweet, not pushing; subtitles word for word",
       "3 Jan teaser: show the 20 coins come from Chia's OWN old piggy bank (not found money); on screen name the day of Pip's story",
       "Next 2 stories (Ep 2 'Chia's big idea' and Pip's Four Jars long story): CHIA leads the good habit, Duggu makes the slip, to keep 55/45 and avoid a stereotype",
       "Wording going forward: 'sweets' (not candy). GROW jar = keep adding and it grows; no investing/interest talk (RUNBOOK 2a)"
     ]
-  }
+  },
+  "video_rules_28dec": [
+    "Voice starts 0.6 s after the video starts",
+    "Every character cut-out checked head-to-toe before render (glow must cover the whole character)",
+    "Cards never cover the logo or any character: cards above the picture under the logo, subtitles below",
+    "Pictures must match the words (no 5-star chart for 'Day 10')",
+    "Ending: 0.7 s calm after last word, then 1.6 s logo end card, music fades over 1.5 s and ends in silence",
+    "Logo wordmark stays lowercase 'moneyviel' (matches main logo); in text always 'MoneyViel'"
+  ]
 }

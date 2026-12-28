@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, os.path.dirname(__file__))
 from story import font, load_audio, db, wrap, rgba, over, rounded_mask, bg_from, big_card, _num, COL, NAME, VOX, SND, CAST, LOGO, W, H, FPS, SR
 
-SQ = 960; SX = (W - SQ) // 2; SY = 470          # picture frame
+SQ = 960; SX = (W - SQ) // 2; SY = 530          # picture frame
 HOOT_H = 250
 
 def subtitle_bar(ch, text, w=980):
@@ -37,11 +37,12 @@ def load_scene(sc):
         n, lab, st, _ = cv2.connectedComponentsWithStats(m)
         if n > 1: k = 1 + np.argmax(st[1:, 4]); m = np.where(lab == k, 255, 0).astype(np.uint8)
         m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))
+        cs_, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); m = np.zeros_like(m); cv2.drawContours(m, cs_, -1, 255, -1)
         m = cv2.GaussianBlur(m, (3, 3), 0)
         x, y, w, h = cv2.boundingRect((m > 20).astype(np.uint8)); pad = 40
         x0, y0, x1, y1 = max(0, x - pad), max(0, y - pad), min(1264, x + w + pad), min(1264, y + h + pad)
         cut = np.dstack([base[y0:y1, x0:x1], m[y0:y1, x0:x1]])
-        gm = cv2.dilate(m[y0:y1, x0:x1], np.ones((15, 15), np.uint8)); gm = cv2.GaussianBlur(gm, (0, 0), 14)
+        gm = cv2.dilate(m[y0:y1, x0:x1], np.ones((23, 23), np.uint8)); gm = cv2.GaussianBlur(gm, (0, 0), 15); gm = np.clip(gm.astype(np.float32) * 1.6, 0, 255).astype(np.uint8)
         glow = np.dstack([np.full(gm.shape + (3,), COL[name], np.uint8), gm])
         chars[name] = dict(cut=cut, glow=glow, x0=x0, y0=y0, foot=(x + w / 2 - x0, y + h - y0))
     return base, chars
@@ -69,14 +70,14 @@ def hoot_sprite():
 
 def build(spec_path, out_mp4):
     spec = json.load(open(spec_path)); gap = spec.get('gap', 0.12)
-    events, t = [], spec.get('lead', 0.05)
+    events, t = [], spec.get('lead', 0.6)
     for b in spec['beats']:
         if b['type'] == 'line':
             a = load_audio(VOX + b['id'] + '.wav'); dur = len(a) / SR
             events.append(dict(b, t0=t, t1=t + dur, audio=a)); t += dur + gap
         elif b['type'] == 'pause':
             events.append(dict(b, t0=t, t1=t + b['dur'])); t += b['dur'] + gap
-    end_t0 = t; total = t + spec.get('endcard', 1.3); N = int(total * SR)
+    end_t0 = t - gap + spec.get('hold', 0.7); total = end_t0 + spec.get('endcard', 1.6); N = int(total * SR)
     voice = np.zeros(N, np.float32); fx = np.zeros(N, np.float32)
     tick, sp, flap = load_audio(SND + 'tick.mp3'), load_audio(SND + 'sparkle.mp3'), None
     def put(buf, a, t0, g=1.0):
@@ -91,10 +92,10 @@ def build(spec_path, out_mp4):
     bg = load_audio(SND + 'bgloop_seamless.mp3'); bg = np.tile(bg, int(N / len(bg)) + 1)[:N]
     env = np.convolve(np.abs(voice), np.ones(int(.15 * SR)) / (.15 * SR), 'same')
     duck = np.convolve(np.where(env > 0.01, db(-23), db(-15)), np.ones(int(.3 * SR)) / (.3 * SR), 'same').astype(np.float32)
-    fade = np.ones(N, np.float32); fade[:int(.3 * SR)] = np.linspace(0, 1, int(.3 * SR)); fade[-int(.6 * SR):] = np.linspace(1, 0, int(.6 * SR))
+    fade = np.ones(N, np.float32); fade[:int(.3 * SR)] = np.linspace(0, 1, int(.3 * SR)); fade[-int(1.8 * SR):-int(.3 * SR)] = np.linspace(1, 0, int(1.5 * SR)); fade[-int(.3 * SR):] = 0
     mix = voice + fx + bg * duck * fade
-    if spec.get('endcard', 0) > 0.5:
-        jing = load_audio(SND + 'jingle.mp3')[:int(spec['endcard'] * SR)]; jing[-int(.25 * SR):] *= np.linspace(1, 0, int(.25 * SR)); put(mix, jing, end_t0, db(-4))
+    if spec.get('endcard', 1.6) > 0.5:
+        jing = load_audio(SND + 'jingle.mp3')[:int((spec['endcard'] - 0.3) * SR)]; jing[-int(.8 * SR):] *= np.linspace(1, 0, int(.8 * SR)); put(mix, jing, end_t0, db(-5))
     mix /= max(1, np.abs(mix).max() / 0.95)
     wav = out_mp4 + '.wav'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '48000', wav], input=mix.tobytes(), check=True)
@@ -103,9 +104,10 @@ def build(spec_path, out_mp4):
     nums = {n: rgba(_num(n)) for n in range(1, 10)}
     hoot, hglow = hoot_sprite(); HX = SX + SQ - hoot.shape[1] - 30; HY = SY - HOOT_H + 18
     cards = {id(e): big_card(e['card'], e.get('card_sub'), COL.get(e.get('who', 'hoot'), (255, 176, 32)), HX - SX - 40) for e in events if e.get('card')}
+    cards2 = {id(e): big_card(e['card2'], e.get('card2_sub'), (255, 92, 138), HX - SX - 40) for e in events if e.get('card2')}
     logo = Image.open(LOGO).convert('RGBA'); logo.thumbnail((240, 240)); logo_s = rgba(logo)
     logo2 = Image.open(LOGO).convert('RGBA'); logo2.thumbnail((860, 860)); logo_b = rgba(logo2)
-    endc = big_card([spec.get('end_text', 'See you next time!')], spec.get('end_sub'), (122, 92, 255), 900) if spec.get('endcard', 0) > 0.5 else None
+    endc = big_card([spec.get('end_text', 'See you next time!')], spec.get('end_sub'), (122, 92, 255), 900) if spec.get('endcard', 1.6) > 0.5 else None
     mask = np.array(rounded_mask(SQ, SQ, 50)).astype(np.float32)[:, :, None] / 255
     frame_border = rgba(_frame())
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
@@ -126,7 +128,8 @@ def build(spec_path, out_mp4):
             c = chars[who]; amp = abs(math.sin(lt * 6.5))
             g = c['glow'].copy(); g[:, :, 3] = (g[:, :, 3].astype(np.float32) * (0.65 + 0.35 * amp)).astype(np.uint8)
             over_rgba_on(img, g, c['x0'], c['y0'])
-            cut = stretch(c['cut'], 1 + 0.012 * amp, 1 + 0.03 * amp, c['foot'])
+            cut = c['cut'].copy(); cut[:, :, :3] = np.clip(cut[:, :, :3].astype(np.int16) + 14, 0, 255).astype(np.uint8)
+            cut = stretch(cut, 1 + 0.012 * amp, 1 + 0.03 * amp, c['foot'])
             over_rgba_on(img, cut, c['x0'], c['y0'])
         # Ken Burns
         k = min(1, (t - scene_t0[key]) / 10.0); cs = int(1264 / (1.0 + 0.07 * k))
@@ -156,8 +159,10 @@ def build(spec_path, out_mp4):
             s_ = subs[e['id']]; over(frame, s_, (W - s_.shape[1]) // 2, SY + SQ + 30, min(1, lt / 0.15))
         if e.get('card') and t >= e['t0'] + e.get('card_at', 0) and t < end_t0:
             c = cards[id(e)]; a = min(1, (t - e['t0'] - e.get('card_at', 0)) / 0.25)
+            if e.get('card2') and t >= e['t0'] + e['card2_at']:
+                c = cards2[id(e)]; a = min(1, (t - e['t0'] - e['card2_at']) / 0.25)
             cx = SX + 10; cy = SY - c.shape[0] - 10
-            over(frame, c, cx, max(130, cy), a)
+            over(frame, c, cx, max(175, cy), a)
             if e['type'] == 'pause' and e.get('count'):
                 n = max(1, min(9, int(math.ceil(e['t1'] - t)))); over(frame, nums[n], (W - 170) // 2, SY + SQ + 40)
         if spec.get('hook') and t < 2.4 and not e.get('card'):
