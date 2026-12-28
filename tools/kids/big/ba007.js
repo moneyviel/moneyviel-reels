@@ -1,0 +1,40 @@
+// Big Adventure 7: The Money Club Passes On (handover special, Thu 31 Dec 2026 17:00 IST). The 'hold' beat is replaced in post by the new-cast reveal clip (book art + voices, tools/kids/story2027/story3.py).
+BIG({no:7,title:"The Money Club Passes On",
+checks:[['20+15+10+15',60],['25-20',5],['2+2',4],['60>20',true],['60-20',40],['5*2',10],['10*3',30],['40>60',false]],
+beats:[
+{k:'coldopen',world:'home',cast:['piggu','sikka'],text:'Oh no! Piggu\'s suitcase won\'t close… 🧳<br>We leave <b>tomorrow</b>!',dur:7},
+{k:'theme',no:7,title:"The Money Club Passes On"},
+{k:'say',world:'home',who:'sikka',cast:['piggu','sikka'],moods:{sikka:'wow'},prop:'🌍',px:900,py:420,text:'We\'re off on our<br><b>round-the-world coin trip</b>! 🌍',dur:7,w:820},
+{k:'say',world:'home',who:'piggu',cast:['piggu','sikka'],moods:{piggu:'think'},text:'But who will look after<br>the <b>Money Club</b> while we\'re away? 🤔',dur:7,w:820},
+{k:'card',world:'home',text:'Trip Money Plan 🧳',sub:'We have <b>60 coins</b> for the trip.<br>Let\'s plan before we pack!',dur:8,cast:['piggu','sikka']},
+{k:'say',world:'home',who:'granny',cast:['piggu','granny'],text:'A plan first, then pack.<br>That\'s the Money Club way! 🦉',dur:7,w:820},
+{k:'say',world:'shop',who:'hop',cast:['sikka','hop'],text:'Welcome to my<br><b>Travel Stall</b>! 🐰',dur:6},
+{k:'shop',label:"Mr Hop's Travel Stall",q:'Budget: 60 coins. Pick the 4 things that fit!',budget:60,items:[['🗺️','Map',20],['🥪','Snacks',15],['📮','Postcard stamps',10],['👒','Sun hat',15],['🎈','Giant float',40]],answer:[0,1,2,3],explain:'These 4 fit exactly: 60 coins! 🎉'},
+{k:'spot',world:'shop',q:'The SAME map at two places. Which costs less?',sides:[['🗺️',"Mr Hop's Stall",20],['🗺️','Big Store',25]],ans:0,explain:"Mr Hop's map costs 5 coins less!"},
+{k:'door',world:'fair',q:'Piggu sees a GIANT float for 40 coins.<br>Buy it too?',left:'🎈 Yes,<br>it\'s fun!',right:'🙅 No, it\'s not<br>on our plan',correct:1,explain:'Stick to the plan! 👍'},
+{k:'quiz',qs:[
+ {level:'little',q:'Piggu has 2 postcards. Sikka has 2 postcards.<br>How many postcards?',show:'📮📮 📮📮',opts:['4','3'],ans:0,explain:'2 + 2 = 4',hold:6},
+ {level:'little',q:'Which is MORE?',show:'🪙 60 &nbsp; 🪙 20',opts:['60','20'],ans:0,explain:'60 is more than 20!',hold:6},
+ {level:'big',q:'60 coins, the map costs 20.<br>How many coins are left?',opts:['40','50'],ans:0,explain:'60 − 20 = 40',hold:6},
+ {level:'big',q:'5 stamps, 2 coins each.<br>How many coins?',opts:['10','7'],ans:0,explain:'5 × 2 = 10',hold:6}]},
+{k:'move',world:'fair',times:[3,5.5,8,10.5,13],dur:18},
+{k:'say',world:'home',who:'sikka',cast:['piggu','sikka'],moods:{sikka:'think'},prop:'🫙',px:900,py:420,text:'Our Club jars: Save, Spend, Share.<br><b>10 coins in each = 30</b>.',dur:8,w:880},
+{k:'door',world:'home',q:'Take the Club jars\' coins on the trip,<br>or leave them for the new Club?',left:'🧳 Take<br>them all',right:'🏠 Leave them<br>for the Club',correct:1,explain:'The Club jars belong to the Club! 💛'},
+{k:'say',world:'park',who:'granny',cast:['piggu','sikka','granny'],moods:{piggu:'wow'},text:'Someone special is coming<br>to the park… 🦉',dur:6,w:820},
+{k:'hold',world:'park',dur:42.93},
+{k:'say',world:'park',who:'granny',cast:['piggu','sikka','granny'],text:'Mr. Hoot will look after you now.<br>Bye-bye, little friends! 🦉',dur:7,w:860},
+{k:'say',world:'shop',who:'hop',cast:['sikka','hop'],text:'Bye-bye! Visit my shop<br>with your new friends! 🐰',dur:6,w:820},
+{k:'win',world:'park',who:'piggu',cast:['piggu','sikka'],text:'Plan your trip money,<br>and pass good habits on! 🌍',dur:7,w:860},
+{k:'memory',qs:[
+ {level:'little',q:'What did Piggu pack?',opts:['🗺️ A map','🎈 A giant float'],ans:0,explain:'Piggu packed a map!',hold:6},
+ {level:'little',q:'Who got the Club badge?',opts:['🤖 Pip','🐰 Mr Hop'],ans:0,explain:'Pip got the Club badge! ⭐',hold:6},
+ {level:'big',q:'Why didn\'t they buy the float?',opts:['It wasn\'t on the plan','It was too small'],ans:0,explain:'It wasn\'t on the plan!',hold:6}]},
+{k:'stars',total:11},
+{k:'lesson',text:'Plan first,<br>then pack! 🧳',nextLabel:'Coming next:',next:'New Money Club stories from 1 Jan! ⚽'},
+],
+thumbs:[
+ {world:'park',words:'Who gets<br>the badge?',moods:{piggu:'wow',sikka:'think'},prop:'⭐',px:1250,py:470,ps:380},
+ {world:'home',words:'Where is<br>Piggu going? 🌍',col:'#3b1f8f',moods:{piggu:'wow'},prop:'🧳',px:1250,py:470,ps:380}],
+post:{yt:"The Money Club Passes On 🌍 Meet the New Money Club! | Big Adventure 7 | MoneyViel Kids",
+ desc:"Oh no! Piggu's suitcase won't close 🧳 Piggu and Sikka are off on a round-the-world coin trip! First they plan their 60-coin trip budget at Mr Hop's Travel Stall. But who will look after the Money Club while they're away? Meet Mr. Hoot, Duggu, Chia and Pip the robot piggy bank, the new Money Club, and sing Pip's Four Jars song!\nPlay along: shop game, spot the cheaper map, two doors, quiz, move break and memory game. Count your stars!"}
+});

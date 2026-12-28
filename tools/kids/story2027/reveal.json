@@ -1,0 +1,87 @@
+{
+ "gap": 0.25,
+ "lead": 0.6,
+ "hold": 0.6,
+ "endcard": 0,
+ "beats": [
+  {
+   "type": "line",
+   "id": "H1",
+   "who": "hoot",
+   "text": "Hoo-hoo! Hello, Money Club! I'm Mr. Hoot.",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/ep/mask_B3-02_duggu.png",
+     "chia": "/home/claude/ep/mask_B3-02_chia.png",
+     "pip": "/home/claude/ep/mask_B3-02_pip.png",
+     "hoot": "/home/claude/ep/mask_B3-02_hoot.png"
+    }
+   },
+   "card": [
+    "Meet the new Money Club!"
+   ],
+   "card_sub": "Duggu, Chia, Pip and Mr. Hoot"
+  },
+  {
+   "type": "pause",
+   "dur": 3.6,
+   "card": [
+    "Piggu asks:",
+    "Duggu, Chia, Pip, will you look after the Money Club?"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "H2",
+   "who": "duggu",
+   "text": "Yes! We will!"
+  },
+  {
+   "type": "line",
+   "id": "H3",
+   "who": "chia",
+   "text": "Yes! We'll take good care of it!"
+  },
+  {
+   "type": "pause",
+   "dur": 2.6,
+   "sfx": "sparkle",
+   "card": [
+    "Sikka pins the Money Club badge on Pip!"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "H4",
+   "who": "pip",
+   "text": "Beep boop! Club badge… saved!"
+  },
+  {
+   "type": "line",
+   "id": "H5",
+   "who": "hoot",
+   "text": "Save a little. Spend a little. Share with friends… and now, a fourth jar: GROW!",
+   "card": [
+    "Green = SAVE",
+    "Blue = SPEND",
+    "Orange = SHARE",
+    "Purple = GROW"
+   ],
+   "card_at": 0.3
+  },
+  {
+   "type": "song",
+   "file": "anthem.mp3",
+   "card": [
+    "Save a little, spend a little,",
+    "share with friends,",
+    "and watch it grow!",
+    "Green, blue,",
+    "orange, purple,",
+    "Pip's four jars, here we go!"
+   ],
+   "card_sub": "Sing along!"
+  }
+ ]
+}

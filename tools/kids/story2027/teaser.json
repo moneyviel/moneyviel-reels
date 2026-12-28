@@ -1,0 +1,70 @@
+{
+ "gap": 0.15,
+ "endcard": 1.8,
+ "end_text": "Pip's 4 Jars: the big story!",
+ "end_sub": "Sunday 10 January on MoneyViel Kids",
+ "beats": [
+  {
+   "type": "line",
+   "id": "S1",
+   "who": "hoot",
+   "text": "Chia found 20 coins… what will she do with them?",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-05-s4-spend-at-shop.jpg",
+    "chars": {
+     "chia": "/home/claude/ep/mask_B3-05_chia.png",
+     "duggu": "/home/claude/ep/mask_B3-05_duggu.png",
+     "hoot": "/home/claude/ep/mask_B3-05_hoot.png",
+     "pip": "/home/claude/ep/mask_B3-05_pip.png"
+    }
+   },
+   "card": [
+    "Chia opened her old piggy bank:",
+    "20 coins!"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "S2",
+   "who": "chia",
+   "text": "Look! 20 coins! I'm buying stickers, a balloon… AND candy!"
+  },
+  {
+   "type": "line",
+   "id": "S3",
+   "who": "duggu",
+   "text": "Wait, Chia! Pip has a secret…"
+  },
+  {
+   "type": "line",
+   "id": "S4",
+   "who": "pip",
+   "text": "Beep… boop… Ta-da! FOUR jars!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
+    "chars": {
+     "chia": "/home/claude/ep/mask_B3-02_chia.png",
+     "duggu": "/home/claude/ep/mask_B3-02_duggu.png",
+     "hoot": "/home/claude/ep/mask_B3-02_hoot.png",
+     "pip": "/home/claude/ep/mask_B3-02_pip.png"
+    }
+   },
+   "sfx": "sparkle"
+  },
+  {
+   "type": "line",
+   "id": "S5",
+   "who": "chia",
+   "text": "Four jars? But… why four?",
+   "card": [
+    "Why FOUR jars?"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "S6",
+   "who": "hoot",
+   "text": "Hoo-hoo! Find out in Pip's big story… coming soon!"
+  }
+ ]
+}

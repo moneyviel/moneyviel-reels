@@ -37,7 +37,7 @@ def load_scene(sc):
         m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
         n, lab, st, _ = cv2.connectedComponentsWithStats(m)
         if n > 1:
-            big = st[1:, 4].max(); keep = [i for i in range(1, n) if st[i, 4] >= max(400, 0.02 * big)]
+            big = st[1:, 4].max(); keep = [i for i in range(1, n) if st[i, 4] >= 120]
             m = np.where(np.isin(lab, keep), 255, 0).astype(np.uint8)
         kept = int((m > 0).sum())
         assert kept >= 0.95 * raw_area, f"mask {mp}: only {kept/raw_area:.0%} of the character kept"
@@ -51,6 +51,25 @@ def load_scene(sc):
         mt = m[y0:y1, x0:x1]; rim = cv2.dilate(mt, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15))); haze = cv2.GaussianBlur(cv2.dilate(mt, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (31, 31))), (0, 0), 12); gm = np.maximum(cv2.GaussianBlur(rim, (0, 0), 2), (haze.astype(np.float32) * 0.8).astype(np.uint8))
         glow = np.dstack([np.full(gm.shape + (3,), COL[name], np.uint8), gm])
         chars[name] = dict(cut=cut, glow=glow, x0=x0, y0=y0, foot=(x + w / 2 - x0, y + h - y0))
+    # glows never paint over other characters standing in front/behind (occlusion)
+    full = {}
+    for name, c in chars.items():
+        m_ = np.zeros((1264, 1264), np.uint8); h_, w_ = c['cut'].shape[:2]; m_[c['y0']:c['y0'] + h_, c['x0']:c['x0'] + w_] = c['cut'][:, :, 3]; full[name] = m_
+    # (a) a character's cut-out never includes pixels of another character in front of it
+    for name, c in chars.items():
+        h_, w_ = c['cut'].shape[:2]
+        for o, m_ in full.items():
+            if o == name: continue
+            ov = cv2.dilate(m_, np.ones((5, 5), np.uint8))[c['y0']:c['y0'] + h_, c['x0']:c['x0'] + w_]
+            # only the character drawn IN FRONT (lower foot line) wins the overlap
+            if chars[o]['y0'] + chars[o]['foot'][1] > c['y0'] + c['foot'][1]:
+                c['cut'][:, :, 3] = (c['cut'][:, :, 3].astype(np.float32) * (1 - ov.astype(np.float32) / 255)).astype(np.uint8)
+    for name, c in chars.items():
+        others = np.zeros((1264, 1264), np.uint8)
+        for o, m_ in full.items():
+            if o != name: others = np.maximum(others, cv2.dilate(m_, np.ones((13, 13), np.uint8)))
+        h_, w_ = c['glow'].shape[:2]; occ = others[c['y0']:c['y0'] + h_, c['x0']:c['x0'] + w_].astype(np.float32) / 255
+        c['glow'][:, :, 3] = (c['glow'][:, :, 3].astype(np.float32) * (1 - occ)).astype(np.uint8)
     return base, chars
 
 def stretch(rgba_img, sx, sy, anchor):
