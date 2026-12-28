@@ -33,16 +33,22 @@ def load_scene(sc):
     for name, mp in sc.get('chars', {}).items():
         m = cv2.imread(mp, 0); m = cv2.resize(m, (1264, 1264))
         _, m = cv2.threshold(m, 127, 255, cv2.THRESH_BINARY)
-        m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((9, 9), np.uint8))
+        raw_area = int((m > 0).sum())
+        m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
         n, lab, st, _ = cv2.connectedComponentsWithStats(m)
-        if n > 1: k = 1 + np.argmax(st[1:, 4]); m = np.where(lab == k, 255, 0).astype(np.uint8)
+        if n > 1:
+            big = st[1:, 4].max(); keep = [i for i in range(1, n) if st[i, 4] >= max(400, 0.02 * big)]
+            m = np.where(np.isin(lab, keep), 255, 0).astype(np.uint8)
+        kept = int((m > 0).sum())
+        assert kept >= 0.95 * raw_area, f"mask {mp}: only {kept/raw_area:.0%} of the character kept"
+        print('mask', os.path.basename(mp), f"{kept/raw_area:.1%} kept", flush=True)
         m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))
         cs_, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); m = np.zeros_like(m); cv2.drawContours(m, cs_, -1, 255, -1)
         m = cv2.GaussianBlur(m, (3, 3), 0)
         x, y, w, h = cv2.boundingRect((m > 20).astype(np.uint8)); pad = 40
         x0, y0, x1, y1 = max(0, x - pad), max(0, y - pad), min(1264, x + w + pad), min(1264, y + h + pad)
         cut = np.dstack([base[y0:y1, x0:x1], m[y0:y1, x0:x1]])
-        gm = cv2.dilate(m[y0:y1, x0:x1], np.ones((23, 23), np.uint8)); gm = cv2.GaussianBlur(gm, (0, 0), 15); gm = np.clip(gm.astype(np.float32) * 1.6, 0, 255).astype(np.uint8)
+        mt = m[y0:y1, x0:x1]; rim = cv2.dilate(mt, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15))); haze = cv2.GaussianBlur(cv2.dilate(mt, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (31, 31))), (0, 0), 12); gm = np.maximum(cv2.GaussianBlur(rim, (0, 0), 2), (haze.astype(np.float32) * 0.8).astype(np.uint8))
         glow = np.dstack([np.full(gm.shape + (3,), COL[name], np.uint8), gm])
         chars[name] = dict(cut=cut, glow=glow, x0=x0, y0=y0, foot=(x + w / 2 - x0, y + h - y0))
     return base, chars
