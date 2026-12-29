@@ -14,7 +14,7 @@ N = 1264 * S
 INK = (59, 31, 143)
 JAR = {'SAVE': (52, 178, 86), 'SPEND': (40, 132, 255), 'SHARE': (255, 136, 24), 'GROW': (150, 80, 230)}
 DOOR = (56 * S, 846 * S, 468 * S, 1026 * S)   # where Pip's open door (with its coins) sits on the map boards
-SPR = os.environ.get('SPRITES', '/home/claude/w2m/sprites/')
+SPR = os.environ.get('SPRITES', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sprites/'))
 
 
 def base(table_y=0.70):
@@ -245,12 +245,12 @@ def build_all(out):
         if not answer:
             title(img, [('The car costs 2 coins', 70, INK), ('5 SPEND coins - 2 = ?', 64, (224, 64, 143))])
             jar(img, P(330), ty + P(20), P(170), P(270), 'SPEND', 5)
-            obj(img, 'car', P(800), ty + P(40), 150); tag(img, P(800), ty - P(200), 'Car = 2 coins', (40, 132, 255))
+            obj(img, 'car', P(800), ty + P(40), 190); tag(img, P(800), ty - P(200), 'Car = 2 coins', (40, 132, 255))
         else:
             title(img, [('5 - 2 = 3 coins left!', 76, INK), ('the other jars are still full', 50, (224, 64, 143))])
             for k, (lab, n) in enumerate((('SAVE', 5), ('SPEND', 3), ('SHARE', 5), ('GROW', 5))):
                 jar(img, P(140 + k * 200), ty + P(20), P(140), P(230), lab, n)
-            obj(img, 'car', P(400), ty + P(250), 120); d = ImageDraw.Draw(img)
+            obj(img, 'car', P(400), ty + P(255), 140); d = ImageDraw.Draw(img)
             for k in range(2): coin(d, P(600 + k * 64), ty + P(205), P(28))
             tag(img, P(632), ty + P(280) - P(10), '2 paid', (40, 132, 255))
         if who: masks[who] = paste_sprite(img, who, P(1095), P(1245), 560)
