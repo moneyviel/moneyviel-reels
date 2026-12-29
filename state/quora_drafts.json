@@ -377,7 +377,7 @@
   "link": "https://www.quora.com/Should-a-person-ever-carry-a-balance-on-their-credit-card-if-they-have-the-cash-to-pay-it-off",
   "file": "state/quora/2026-12-28-carry-card-balance.md",
   "words_body": "~141",
-  "status": "DRAFT saved (made 28 Dec ~04:30 IST, early run); waiting for Mukesh to tap Post",
+  "status": "POSTED by Mukesh (\"You've written an answer\", checked 29 Dec ~12:15 IST)",
   "reviewers": [
    "1: PASS (nit applied: 'about 600 in interest')",
    "2: FIX applied ('rates vary by country', 'if left to compound', 'pay the rest on time', promo 'fees, when it ends and the rate after')"
@@ -390,5 +390,23 @@
    "Python: 20,000x3%=600; 1.03^12-1=42.58%"
   ],
   "note": "Old question (answers from 10y ago) but active today (new answers 1h ago) and suggested on Quora's Answer page; 9 answers. Global, no currency symbol."
+ },
+ {
+  "date": "2026-12-29",
+  "question": "How can I track my daily income and expenses easily?",
+  "link": "https://www.quora.com/unanswered/How-can-I-track-my-daily-income-and-expenses-easily",
+  "file": "state/quora/2026-12-29-track-daily-expenses.md",
+  "words_body": "~135",
+  "status": "DRAFT saved (29 Dec ~12:30 IST); waiting for Mukesh to tap Post",
+  "reviewers": [
+   "1: PASS",
+   "2: FIX applied (statement check in the weekly bullet; 30-day income vs spending review)"
+  ],
+  "sources": [
+   "CFPB: Track your spending with this easy tool (consumerfinance.gov)",
+   "University of Illinois Extension: Try daily expense tracking (31 Aug 2026)",
+   "Example computed in Python: 6 x 150 = 900/week; 900 x 52 / 12 = 3,900/month"
+  ],
+  "note": "Popular merged question (~99 answers); 28 Dec draft confirmed POSTED"
  }
 ]
