@@ -34,11 +34,13 @@ specs['ep2'] = dict(BASE, end_text="Next: Shoes or football?", end_sub='Find the
     ln('A12', door=[2, None, None, None], door_new=0, door_at=1.3),
 ])
 B26 = sc('B2-06', ['duggu', 'chia', 'pip', 'hoot']); B24 = sc('B2-04', ['duggu', 'chia', 'pip', 'hoot'])
+B26['depth'] = {'chia': 0, 'hoot': 0, 'pip': 1, 'duggu': 2}   # expert check 30 Dec: Pip stands in front of Chia and Hoot (feet hidden by the counter)
+B32 = sc('B3-02', ['duggu', 'chia', 'pip', 'hoot'])
 specs['ep3'] = dict(BASE, end_text='Next: The Giant Coin Jar!', end_sub='Find the next number!', end_door=[2, 4, None, None], beats=[
     ln('B01', scene=B26, card=['Shoes or a football?'], card_sub='Duggu must choose!'),
     ln('B02'),
     ln('B03', scene=bd('b3_price')),
-    ln('B04', scene=B26),
+    ln('B04', scene=B32),   # their room: Duggu's own football is on the floor and the shelf ('a football at home')
     ln('B05', scene=bd('b3_need_q')),
     pause(),
     ln('B06', sfx='sparkle', scene=bd('b3_need_a', ['pip'])),
@@ -49,7 +51,6 @@ specs['ep3'] = dict(BASE, end_text='Next: The Giant Coin Jar!', end_sub='Find th
     ln('B11', door=[2, 4, None, None]),
 ])
 B42 = sc('B4-02', ['duggu', 'chia', 'hoot', 'pip']); B44 = sc('B4-04', ['duggu', 'chia', 'pip']); B47 = sc('B4-07', ['duggu', 'chia', 'pip', 'hoot'])
-B32 = sc('B3-02', ['duggu', 'chia', 'pip', 'hoot'])
 specs['ep4'] = dict(BASE, end_text="Next: Pip's Big Story!", end_sub='Find the last number on Sunday!', end_door=[2, 4, 1, None], beats=[
     ln('C01', scene=B42, card=['A GIANT jar of coins!'], card_sub='How many are inside?'),
     ln('C02'),
@@ -85,7 +86,7 @@ specs['big'] = dict(BASE, end_text='Next: The Hidden Market!', end_sub='Subscrib
     ln('D14', scene=bd('big_car_q')),
     pause(),
     ln('D15', sfx='sparkle', scene=bd('big_car_a', ['pip'])),
-    ln('D16', scene=B72, card=['SHARE coins help others!'], card_at=0.6),
+    ln('D16', scene=bd('big_share', ['chia'])),
     ln('D17', scene=B72),
     ln('D18', scene=B32),
     ln('D19', scene=bd('big_seed')),

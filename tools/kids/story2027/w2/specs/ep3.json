@@ -25,6 +25,12 @@
      "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_chia.png",
      "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_pip.png",
      "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_hoot.png"
+    },
+    "depth": {
+     "chia": 0,
+     "hoot": 0,
+     "pip": 1,
+     "duggu": 2
     }
    },
    "card": [
@@ -53,14 +59,14 @@
    "type": "line",
    "id": "B04",
    "who": "chia",
-   "text": "Duggu… you already have your new football!",
+   "text": "Duggu… you already have a football at home!",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-06-s5-shop-choice.jpg",
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
     "chars": {
-     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_duggu.png",
-     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_chia.png",
-     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_pip.png",
-     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_hoot.png"
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_hoot.png"
     }
    }
   },
@@ -131,6 +137,12 @@
      "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_chia.png",
      "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_pip.png",
      "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_hoot.png"
+    },
+    "depth": {
+     "chia": 0,
+     "hoot": 0,
+     "pip": 1,
+     "duggu": 2
     }
    }
   },

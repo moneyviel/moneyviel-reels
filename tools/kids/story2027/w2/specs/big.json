@@ -242,17 +242,12 @@
    "who": "chia",
    "text": "My SHARE coins can help others!",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book07-Sharing Is Caring/Images/MVK-B7-02-s1-share-jar.jpg",
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_share.png",
     "chars": {
-     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_duggu.png",
-     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_chia.png",
-     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_pip.png"
-    }
-   },
-   "card": [
-    "SHARE coins help others!"
-   ],
-   "card_at": 0.6
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_share_chia.png"
+    },
+    "still": true
+   }
   },
   {
    "type": "line",

@@ -13,6 +13,7 @@ S = 2                      # draw at 2x, then downscale = smooth edges
 N = 1264 * S
 INK = (59, 31, 143)
 JAR = {'SAVE': (52, 178, 86), 'SPEND': (40, 132, 255), 'SHARE': (255, 136, 24), 'GROW': (150, 80, 230)}
+DOOR = (56 * S, 846 * S, 468 * S, 1026 * S)   # where Pip's open door (with its coins) sits on the map boards
 SPR = os.environ.get('SPRITES', '/home/claude/w2m/sprites/')
 
 
@@ -256,8 +257,18 @@ def build_all(out):
         finish(img, masks, name, out)
     car('big_car_q', False); car('big_car_a', True, 'pip')
 
-    def seedb(name, who=None):
-        img, ty = base(0.80); title(img, [('A tiny seed... grows!', 76, INK), ('with time and care', 56, (224, 64, 143))]); d = ImageDraw.Draw(img); masks = {}
+    img, ty = base(0.74); title(img, [('SHARE coins help others!', 74, INK)]); d = ImageDraw.Draw(img)
+    jar(img, P(300), ty + P(20), P(190), P(290), 'SHARE', 5)
+    d = ImageDraw.Draw(img); hx, hy = P(700), P(560)                   # arrow from the SHARE jar to a big heart
+    d.line((P(430), P(560), P(560), P(560)), fill=JAR['SHARE'], width=P(12)); d.polygon([(P(560), P(532)), (P(600), P(560)), (P(560), P(588))], fill=JAR['SHARE'])
+    R = P(80); hc = P(840); hy = P(540)                               # heart: two circles + a point
+    for sx_ in (-1, 1): d.ellipse((hc + sx_ * 0.7 * R - R, hy - R, hc + sx_ * 0.7 * R + R, hy + R), fill=(234, 70, 110))
+    d.polygon([(hc - 1.62 * R, hy + 0.4 * R), (hc + 1.62 * R, hy + 0.4 * R), (hc, hy + 2.2 * R)], fill=(234, 70, 110))
+    tag(img, P(840), ty + P(110), 'help others', (234, 70, 110))
+    masks = {'chia': paste_sprite(img, 'chia', P(1095), P(1245), 600)}; finish(img, masks, 'big_share', out)
+
+    def seedb(name, who=None, ttl=None):
+        img, ty = base(0.80); title(img, ttl or [('A tiny seed... grows!', 76, INK), ('with time and care', 56, (224, 64, 143))]); d = ImageDraw.Draw(img); masks = {}
         n = 4; x0, dx = (110, 230) if who else (150, 280); by = ty + P(20)
         for p in range(n):
             cx = P(x0 + p * dx)
@@ -272,10 +283,11 @@ def build_all(out):
                     d.ellipse((cx + (P(4) if sgn > 0 else -P(60)), yy - P(16), cx + (P(60) if sgn > 0 else -P(4)), yy + P(14)), fill=(86, 196, 86), outline=(40, 120, 50), width=P(2))
                 if p == 3:
                     for (ox, oy) in ((-40, 10), (38, 30), (0, -12)): coin(d, cx + P(ox), top + P(oy), P(22))
+                    if ttl: tag(img, cx, by + P(70), 'GROW', JAR['GROW'])
             if p < n - 1: d.polygon([(cx + P(100), by - P(180)), (cx + P(130), by - P(165)), (cx + P(100), by - P(150))], fill=(224, 64, 143))
         if who: masks[who] = paste_sprite(img, who, P(1095), P(1245), 600)
         finish(img, masks, name, out)
-    seedb('big_seed'); seedb('big_seed_chia', 'chia')
+    seedb('big_seed'); seedb('big_seed_chia', 'chia', [('GROW coins are like seeds!', 70, INK), ('they grow with time', 56, (224, 64, 143))])
 
     def mapb(name, who=None):
         img, ty = base(0.80); title(img, [('A map to the Hidden Market!', 64, INK)]); masks = {}
@@ -284,7 +296,13 @@ def build_all(out):
         sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((px0 + P(10), py0 + P(16), px1 + P(10), py1 + P(16)), radius=P(26), fill=(60, 30, 10, 110))
         img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(P(10)))); d = ImageDraw.Draw(img)
         d.rounded_rectangle((px0, py0, px1, py1), radius=P(26), fill=(244, 222, 170), outline=(176, 130, 70), width=P(6))
-        d.polygon([(P(400), P(600)), (px0, P(540)), (px0, P(660))], fill=(244, 222, 170), outline=(176, 130, 70))   # map comes out of Pip's door
+        # the map comes OUT OF Pip's open door (expert check 30 Dec): a parchment roll lies in the door, covering the coins, and unrolls into the big map
+        rx0, ry0, rx1, ry1 = DOOR
+        d.polygon([(rx1 - P(30), ry0 + P(6)), (px0 + P(4), py1 - P(150)), (px0 + P(4), py1 - P(20)), (rx1 - P(30), ry1 - P(6))], fill=(238, 214, 160), outline=(176, 130, 70))
+        d.rounded_rectangle((rx0, ry0, rx1, ry1), radius=(ry1 - ry0) // 2, fill=(244, 222, 170), outline=(150, 108, 56), width=P(5))
+        d.ellipse((rx0, ry0, rx0 + (ry1 - ry0) * 0.6, ry1), fill=(222, 196, 140), outline=(150, 108, 56), width=P(4))
+        for k in range(3): d.line((rx0 + P(80) + k * P(60), (ry0 + ry1) / 2, rx0 + P(110) + k * P(60), (ry0 + ry1) / 2), fill=(190, 60, 60), width=P(6))
+        d.rectangle(((rx0 + rx1) / 2 - P(10), ry0, (rx0 + rx1) / 2 + P(10), ry1), fill=(190, 60, 60))
         w_ = px1 - px0; pts = [(px0 + w_ * a, py0 + (py1 - py0) * b) for a, b in ((.08, .8), (.25, .6), (.42, .78), (.58, .4), (.72, .55), (.86, .3))]
         for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
             n_ = int(math.hypot(x2 - x1, y2 - y1) / P(22))

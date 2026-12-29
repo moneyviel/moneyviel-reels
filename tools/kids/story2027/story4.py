@@ -276,6 +276,7 @@ def build(spec_path, out_mp4):
             #  * Mr. Hoot's golden glow is stronger so it shows on warm pictures
             (b0_, ch_), _bg = scenes[key]
             foot_ = {n_: c_['y0'] + c_['foot'][1] for n_, c_ in ch_.items()}
+            if sc.get('depth'): foot_ = {n_: sc['depth'].get(n_, 0) * 10000 + v_ for n_, v_ in foot_.items()}   # hand-checked front/back order where feet are hidden (e.g. behind a counter)
             for n_, c_ in ch_.items():
                 mt = c_['cut'][:, :, 3]; hh, ww = mt.shape
                 rim = cv2.dilate(mt, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15))); haze = cv2.GaussianBlur(cv2.dilate(mt, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (31, 31))), (0, 0), 12)
