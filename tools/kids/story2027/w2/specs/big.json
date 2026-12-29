@@ -34,6 +34,19 @@
    "who": "chia",
    "text": "Look! I have 20 coins! I'll buy stickers, a balloon… and sweets!",
    "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_wish.png",
+    "chars": {
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_wish_chia.png"
+    },
+    "still": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "D03",
+   "who": "duggu",
+   "text": "Wait, Chia! Ask Pip about his jars first!",
+   "scene": {
     "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
     "chars": {
      "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_duggu.png",
@@ -44,18 +57,7 @@
      200,
      700
     ]
-   },
-   "card": [
-    "Chia has 20 coins"
-   ],
-   "card_sub": "Stickers? A balloon? Sweets?",
-   "card_at": 0.8
-  },
-  {
-   "type": "line",
-   "id": "D03",
-   "who": "duggu",
-   "text": "Wait, Chia! Ask Pip about his jars first!"
+   }
   },
   {
    "type": "line",
@@ -106,7 +108,12 @@
    "type": "line",
    "id": "D07",
    "who": "hoot",
-   "text": "20 coins… 4 jars. How many coins in each jar? Pause… and guess!"
+   "text": "20 coins… 4 jars. How many coins in each jar? Pause… and guess!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_jars_q.png",
+    "chars": {},
+    "still": true
+   }
   },
   {
    "type": "pause",
@@ -114,16 +121,40 @@
    "tick": true,
    "count": true,
    "card": [
-    "20 coins, 4 jars",
-    "How many in each jar?"
+    "Pause and guess!"
    ],
-   "card_sub": "Pause and guess!"
+   "card_sub": null
   },
   {
    "type": "line",
    "id": "D08",
    "who": "hoot",
    "text": "5 coins in each jar! 4 jars of 5 make 20!",
+   "sfx": "sparkle",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_jars_a.png",
+    "chars": {},
+    "still": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "D09",
+   "who": "duggu",
+   "text": "Let me help! Clink, clink… 5 in each jar!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_jars_a_duggu.png",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_jars_a_duggu_duggu.png"
+    },
+    "still": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "D10",
+   "who": "chia",
+   "text": "Every coin has a job!",
    "scene": {
     "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-04-s3-four-real-jars.jpg",
     "chars": {
@@ -132,36 +163,6 @@
      "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_pip.png"
     }
    },
-   "sfx": "sparkle",
-   "coins": [
-    4,
-    5,
-    "20 coins, 4 jars = 5 each!",
-    "{total} coins",
-    [
-     "SAVE",
-     "SPEND",
-     "SHARE",
-     "GROW"
-    ]
-   ],
-   "coin_step": 0.35
-  },
-  {
-   "type": "line",
-   "id": "D09",
-   "who": "duggu",
-   "text": "Let me help! Clink, clink… 5 in each jar!",
-   "card": [
-    "5 + 5 + 5 + 5 = 20"
-   ],
-   "card_at": 0.6
-  },
-  {
-   "type": "line",
-   "id": "D10",
-   "who": "chia",
-   "text": "Every coin has a job!",
    "card": [
     "Every coin has a job!"
    ]
@@ -204,7 +205,12 @@
    "type": "line",
    "id": "D14",
    "who": "hoot",
-   "text": "The car costs 2 coins. Duggu has 5 SPEND coins. How many are left? Pause… and guess!"
+   "text": "The car costs 2 coins. Duggu has 5 SPEND coins. How many are left? Pause… and guess!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_car_q.png",
+    "chars": {},
+    "still": true
+   }
   },
   {
    "type": "pause",
@@ -212,10 +218,9 @@
    "tick": true,
    "count": true,
    "card": [
-    "5 SPEND coins - 2 coins",
-    "= ? coins left"
+    "Pause and guess!"
    ],
-   "card_sub": "Pause and guess!"
+   "card_sub": null
   },
   {
    "type": "line",
@@ -223,16 +228,19 @@
    "who": "pip",
    "text": "Beep! 3 coins left! And the other jars are still full!",
    "sfx": "sparkle",
-   "card": [
-    "5 - 2 = 3 coins left!"
-   ],
-   "card_sub": "The other jars are still full"
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_car_a.png",
+    "chars": {
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_car_a_pip.png"
+    },
+    "still": true
+   }
   },
   {
    "type": "line",
    "id": "D16",
    "who": "chia",
-   "text": "My SHARE coins can help others… like the animals at the shelter!",
+   "text": "My SHARE coins can help others!",
    "scene": {
     "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book07-Sharing Is Caring/Images/MVK-B7-02-s1-share-jar.jpg",
     "chars": {
@@ -242,7 +250,7 @@
     }
    },
    "card": [
-    "SHARE coins help others"
+    "SHARE coins help others!"
    ],
    "card_at": 0.6
   },
@@ -250,7 +258,15 @@
    "type": "line",
    "id": "D17",
    "who": "duggu",
-   "text": "Sharing makes my heart feel warm."
+   "text": "Sharing makes my heart feel warm.",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book07-Sharing Is Caring/Images/MVK-B7-02-s1-share-jar.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_pip.png"
+    }
+   }
   },
   {
    "type": "line",
@@ -272,23 +288,39 @@
    "id": "D19",
    "who": "hoot",
    "text": "A tiny seed… grows into a big plant, with time and care. Money can grow too… when grown-ups keep it in a bank for a long, long time.",
-   "seed": true,
-   "seed_at": 0.3,
-   "seed_step": 0.9
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_seed.png",
+    "chars": {},
+    "still": true
+   }
   },
   {
    "type": "line",
    "id": "D20",
    "who": "chia",
    "text": "So GROW coins are like seeds!",
-   "seed": true,
-   "seed_step": 0.0
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_seed_chia.png",
+    "chars": {
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_seed_chia_chia.png"
+    },
+    "still": true
+   }
   },
   {
    "type": "line",
    "id": "D21",
    "who": "hoot",
    "text": "Save, spend, share, grow… every coin has a job! Now sing with us!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_hoot.png"
+    }
+   },
    "card": [
     "Save · Spend · Share · Grow",
     "Every coin has a job!"
@@ -327,6 +359,13 @@
    "id": "D22",
    "who": "pip",
    "text": "Beep! The last number is… 5! 5 coins in every jar!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_jars_a_pip.png",
+    "chars": {
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_jars_a_pip_pip.png"
+    },
+    "still": true
+   },
    "door": [
     2,
     4,
@@ -341,6 +380,14 @@
    "id": "D23",
    "who": "duggu",
    "text": "2… 4… 1… 5!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-04-s3-four-real-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_pip.png"
+    }
+   },
    "door": [
     2,
     4,
@@ -374,8 +421,13 @@
    "id": "D25",
    "who": "hoot",
    "text": "And inside… a map to a hidden market!",
-   "map": true,
-   "map_at": 0.6
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_map.png",
+    "chars": {
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_map_pip.png"
+    },
+    "still": true
+   }
   },
   {
    "type": "line",
@@ -383,12 +435,12 @@
    "who": "chia",
    "text": "A hidden market? Let's go!",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-10-hidden-market.jpg",
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/big_map_chia.png",
     "chars": {
-     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_chia.png",
-     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_duggu.png",
-     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_pip.png"
-    }
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_map_chia_pip.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_big_map_chia_chia.png"
+    },
+    "still": true
    }
   },
   {
@@ -396,7 +448,18 @@
    "id": "D27",
    "who": "hoot",
    "text": "Next time… the Hidden Market adventure! Don't miss it!",
-   "map": true
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-10-hidden-market.jpg",
+    "chars": {
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_chia.png",
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_duggu.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_pip.png"
+    }
+   },
+   "card": [
+    "Coming next:",
+    "The Hidden Market!"
+   ]
   }
  ]
 }

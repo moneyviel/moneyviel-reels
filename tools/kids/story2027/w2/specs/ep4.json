@@ -44,17 +44,12 @@
    "who": "duggu",
    "text": "Don't worry, Chia! Let's make towers of 10!",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book04-Counting Coins/Images/MVK-B4-04-s3-coin-towers.jpg",
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b4_build.png",
     "chars": {
-     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-04_duggu.png",
-     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-04_chia.png",
-     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-04_pip.png"
-    }
-   },
-   "card": [
-    "Make towers of 10!"
-   ],
-   "card_at": 1.2
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_b4_build_duggu.png"
+    },
+    "still": true
+   }
   },
   {
    "type": "line",
@@ -62,13 +57,9 @@
    "who": "hoot",
    "text": "10 towers… 10 coins in each tower. How many coins? Pause… and guess!",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book04-Counting Coins/Images/MVK-B4-02-s1-giant-coin-jar.jpg",
-    "chars": {
-     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_duggu.png",
-     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_chia.png",
-     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_hoot.png",
-     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_pip.png"
-    }
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b4_q.png",
+    "chars": {},
+    "still": true
    }
   },
   {
@@ -77,10 +68,9 @@
    "tick": true,
    "count": true,
    "card": [
-    "10 towers x 10 coins",
-    "= ? coins"
+    "Pause and guess!"
    ],
-   "card_sub": "Pause and guess!"
+   "card_sub": null
   },
   {
    "type": "line",
@@ -88,13 +78,11 @@
    "who": "hoot",
    "text": "100 coins! Well done if you guessed it!",
    "sfx": "sparkle",
-   "coins": [
-    10,
-    10,
-    "10 x 10 = 100 coins!",
-    "{total} coins"
-   ],
-   "coin_step": 0.22
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b4_a.png",
+    "chars": {},
+    "still": true
+   }
   },
   {
    "type": "line",
@@ -102,13 +90,11 @@
    "who": "chia",
    "text": "Towers make counting so easy! Thank you, Duggu!",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book04-Counting Coins/Images/MVK-B4-07-s6-all-counted.jpg",
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b4_a_chia.png",
     "chars": {
-     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-07_duggu.png",
-     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-07_chia.png",
-     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-07_pip.png",
-     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-07_hoot.png"
-    }
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_b4_a_chia_chia.png"
+    },
+    "still": true
    }
   },
   {
@@ -116,17 +102,26 @@
    "id": "C07",
    "who": "hoot",
    "text": "Big counts are easy… in tens!",
-   "card": [
-    "Big counts are easy...",
-    "...in tens!"
-   ],
-   "card_at": 0.2
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b4_a.png",
+    "chars": {},
+    "still": true
+   }
   },
   {
    "type": "line",
    "id": "C08",
    "who": "pip",
    "text": "Beep! The third number is… 1!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book04-Counting Coins/Images/MVK-B4-02-s1-giant-coin-jar.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_chia.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_hoot.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_pip.png"
+    }
+   },
    "door": [
     2,
     4,

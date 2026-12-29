@@ -43,17 +43,102 @@
    "id": "A03",
    "who": "hoot",
    "text": "Lemons and sugar cost 10 coins.",
-   "card": [
-    "Lemons + sugar",
-    "= 10 coins"
-   ],
-   "card_at": 0.8
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b2_supplies.png",
+    "chars": {},
+    "still": true
+   }
   },
   {
    "type": "line",
    "id": "A04",
    "who": "duggu",
    "text": "We sold 6 cups! 5 coins each!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b2_cups_said.png",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_b2_cups_said_duggu.png"
+    },
+    "still": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "A05",
+   "who": "hoot",
+   "text": "6 cups… 5 coins each… how many coins? Pause… and guess!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b2_cups_q.png",
+    "chars": {},
+    "still": true
+   }
+  },
+  {
+   "type": "pause",
+   "dur": 2.7,
+   "tick": true,
+   "count": true,
+   "card": [
+    "Pause and guess!"
+   ],
+   "card_sub": null
+  },
+  {
+   "type": "line",
+   "id": "A06",
+   "who": "hoot",
+   "text": "30 coins! Well done if you guessed it!",
+   "sfx": "sparkle",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b2_cups_a.png",
+    "chars": {},
+    "still": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "A07",
+   "who": "duggu",
+   "text": "Yaaay! We earned 30 coins!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b2_cups_a_duggu.png",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_b2_cups_a_duggu_duggu.png"
+    },
+    "still": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "A08",
+   "who": "chia",
+   "text": "Wait, Duggu… the lemons cost 10 coins. So we really earned… 20!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b2_take.png",
+    "chars": {
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_b2_take_chia.png"
+    },
+    "still": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "A09",
+   "who": "pip",
+   "text": "Beep! 10 coins for Chia… and 10 for Duggu!",
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b2_split.png",
+    "chars": {
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_b2_split_pip.png"
+    },
+    "still": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "A10",
+   "who": "hoot",
+   "text": "First take away what you spent… then you know what you earned!",
    "scene": {
     "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book06-The Lemonade Stand/Images/MVK-B6-08-s7-counting-earnings.jpg",
     "chars": {
@@ -62,75 +147,6 @@
      "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B6-08_pip.png"
     }
    },
-   "card": [
-    "6 cups sold",
-    "5 coins each"
-   ],
-   "card_at": 0.6
-  },
-  {
-   "type": "line",
-   "id": "A05",
-   "who": "hoot",
-   "text": "6 cups… 5 coins each… how many coins? Pause… and guess!"
-  },
-  {
-   "type": "pause",
-   "dur": 2.7,
-   "tick": true,
-   "count": true,
-   "card": [
-    "6 cups x 5 coins",
-    "= ? coins"
-   ],
-   "card_sub": "Pause and guess!"
-  },
-  {
-   "type": "line",
-   "id": "A06",
-   "who": "hoot",
-   "text": "30 coins! Well done if you guessed it!",
-   "sfx": "sparkle",
-   "coins": [
-    6,
-    5,
-    "6 x 5 = 30 coins!",
-    "{total} coins"
-   ]
-  },
-  {
-   "type": "line",
-   "id": "A07",
-   "who": "duggu",
-   "text": "Yaaay! We earned 30 coins!"
-  },
-  {
-   "type": "line",
-   "id": "A08",
-   "who": "chia",
-   "text": "Wait, Duggu… the lemons cost 10 coins. So we really earned… 20!",
-   "card": [
-    "30 coins - 10 coins",
-    "= 20 coins earned!"
-   ],
-   "card_at": 2.2
-  },
-  {
-   "type": "line",
-   "id": "A09",
-   "who": "pip",
-   "text": "Beep! 10 coins for Chia… and 10 for Duggu!",
-   "card": [
-    "20 coins shared",
-    "Chia 10 · Duggu 10"
-   ],
-   "card_at": 0.5
-  },
-  {
-   "type": "line",
-   "id": "A10",
-   "who": "hoot",
-   "text": "First take away what you spent… then you know what you earned!",
    "card": [
     "Earned - Spent",
     "= what you really made!"

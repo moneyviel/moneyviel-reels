@@ -43,17 +43,26 @@
    "id": "B03",
    "who": "hoot",
    "text": "Duggu has 40 coins. The shoes cost 40… and the football costs 40 too.",
-   "card": [
-    "Duggu has 40 coins",
-    "Shoes 40 · Football 40"
-   ],
-   "card_at": 0.6
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b3_price.png",
+    "chars": {},
+    "still": true
+   }
   },
   {
    "type": "line",
    "id": "B04",
    "who": "chia",
-   "text": "Duggu… you already have your new football!"
+   "text": "Duggu… you already have your new football!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-06-s5-shop-choice.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_hoot.png"
+    }
+   }
   },
   {
    "type": "line",
@@ -61,13 +70,9 @@
    "who": "hoot",
    "text": "Shoes or football… which one is a NEED? Pause… and guess!",
    "scene": {
-    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-04-s3-pip-bubbles.jpg",
-    "chars": {
-     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_duggu.png",
-     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_chia.png",
-     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_pip.png",
-     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_hoot.png"
-    }
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b3_need_q.png",
+    "chars": {},
+    "still": true
    }
   },
   {
@@ -76,10 +81,9 @@
    "tick": true,
    "count": true,
    "card": [
-    "Shoes or football?",
-    "Which one is a NEED?"
+    "Pause and guess!"
    ],
-   "card_sub": "Pause and guess!"
+   "card_sub": null
   },
   {
    "type": "line",
@@ -87,17 +91,28 @@
    "who": "pip",
    "text": "Beep! Shoes are a NEED. The football is a WANT!",
    "sfx": "sparkle",
-   "card": [
-    "Shoes = NEED",
-    "Football = WANT"
-   ],
-   "card_at": 0.9
+   "scene": {
+    "path": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/b3_need_a.png",
+    "chars": {
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/boards/mask_b3_need_a_pip.png"
+    },
+    "still": true
+   }
   },
   {
    "type": "line",
    "id": "B07",
    "who": "chia",
    "text": "Needs come first… wants can wait!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-04-s3-pip-bubbles.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_hoot.png"
+    }
+   },
    "card": [
     "Needs first!",
     "Wants can wait."
