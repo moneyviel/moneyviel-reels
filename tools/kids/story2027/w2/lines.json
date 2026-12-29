@@ -1,0 +1,370 @@
+{
+ "ep2": [
+  [
+   "A01",
+   "hoot",
+   "[curious] Chia has a big idea… can it earn coins?",
+   "[curious] चिया के पास एक बड़ा आइडिया है… क्या इससे सिक्के कमा सकते हैं?"
+  ],
+  [
+   "A02",
+   "chia",
+   "[excited] Let's make a lemonade stand! First, we need lemons and sugar.",
+   "[excited] चलो, नींबू पानी की दुकान लगाते हैं! पहले नींबू और चीनी चाहिए।"
+  ],
+  [
+   "A03",
+   "hoot",
+   "[warmly] Lemons and sugar cost 10 coins.",
+   "[warmly] नींबू और चीनी 10 सिक्कों के हैं।"
+  ],
+  [
+   "A04",
+   "duggu",
+   "[excited] We sold 6 cups! 5 coins each!",
+   "[excited] हमने 6 गिलास बेचे! हर एक 5 सिक्के का!"
+  ],
+  [
+   "A05",
+   "hoot",
+   "[curious] 6 cups… 5 coins each… how many coins? [short pause] Pause… and guess!",
+   "[curious] 6 गिलास… हर एक 5 सिक्के का… कुल कितने सिक्के? [short pause] रुको… और सोचो!"
+  ],
+  [
+   "A06",
+   "hoot",
+   "[warmly] 30 coins! Well done if you guessed it!",
+   "[warmly] 30 सिक्के! अगर तुमने सही सोचा, तो शाबाश!"
+  ],
+  [
+   "A07",
+   "duggu",
+   "[excited] Yaaay! We earned 30 coins!",
+   "[excited] याय! हमने 30 सिक्के कमाए!"
+  ],
+  [
+   "A08",
+   "chia",
+   "[thoughtful] Wait, Duggu… the lemons cost 10 coins. [short pause] So we really earned… 20!",
+   "[thoughtful] रुको दुग्गू… नींबू 10 सिक्कों के थे। [short pause] तो असल में हमने कमाए… 20!"
+  ],
+  [
+   "A09",
+   "pip",
+   "[cheerful] Beep! 10 coins for Chia… and 10 for Duggu!",
+   "[cheerful] बीप! 10 सिक्के चिया के… और 10 दुग्गू के!"
+  ],
+  [
+   "A10",
+   "hoot",
+   "[warmly] First take away what you spent… then you know what you earned!",
+   "[warmly] पहले खर्च घटाओ… फिर पता चलेगा कि कितना कमाया!"
+  ],
+  [
+   "A11",
+   "pip",
+   "[surprised] Beep… beep… my secret door is glowing! It needs a 4-number code!",
+   "[surprised] बीप… बीप… मेरा गुप्त दरवाज़ा चमक रहा है! इसे 4 अंकों का कोड चाहिए!"
+  ],
+  [
+   "A12",
+   "hoot",
+   "[mysterious] The first number is… 2! [short pause] What is behind Pip's secret door? Find the next number… next time!",
+   "[mysterious] पहला अंक है… 2! [short pause] पिप के गुप्त दरवाज़े के पीछे क्या है? अगला अंक मिलेगा… अगली बार!"
+  ]
+ ],
+ "ep3": [
+  [
+   "B01",
+   "hoot",
+   "[curious] Shoes… or a shiny football? Duggu must choose!",
+   "[curious] जूते… या चमकती फ़ुटबॉल? दुग्गू को चुनना है!"
+  ],
+  [
+   "B02",
+   "duggu",
+   "[worried] My school shoes are too small… [excited] but look, a shiny new football!",
+   "[worried] मेरे स्कूल के जूते छोटे हो गए… [excited] लेकिन देखो, चमकती नई फ़ुटबॉल!"
+  ],
+  [
+   "B03",
+   "hoot",
+   "[warmly] Duggu has 40 coins. The shoes cost 40… and the football costs 40 too.",
+   "[warmly] दुग्गू के पास 40 सिक्के हैं। जूते 40 के हैं… और फ़ुटबॉल भी 40 की।"
+  ],
+  [
+   "B04",
+   "chia",
+   "[gently] Duggu… you already have your new football!",
+   "[gently] दुग्गू… तुम्हारे पास तो नई फ़ुटबॉल पहले से है!"
+  ],
+  [
+   "B05",
+   "hoot",
+   "[curious] Shoes or football… which one is a NEED? [short pause] Pause… and guess!",
+   "[curious] जूते या फ़ुटबॉल… इनमें से ज़रूरत कौन-सी है? [short pause] रुको… और सोचो!"
+  ],
+  [
+   "B06",
+   "pip",
+   "[cheerful] Beep! Shoes are a NEED. The football is a WANT!",
+   "[cheerful] बीप! जूते ज़रूरत हैं। फ़ुटबॉल चाहत है!"
+  ],
+  [
+   "B07",
+   "chia",
+   "[warmly] Needs come first… wants can wait!",
+   "[warmly] पहले ज़रूरतें… चाहतें इंतज़ार कर सकती हैं!"
+  ],
+  [
+   "B08",
+   "duggu",
+   "[happily] You're right, Chia! I'll buy the shoes!",
+   "[happily] तुम सही हो चिया! मैं जूते खरीदूँगा!"
+  ],
+  [
+   "B09",
+   "hoot",
+   "[warmly] Needs first… then wants!",
+   "[warmly] पहले ज़रूरत… फिर चाहत!"
+  ],
+  [
+   "B10",
+   "pip",
+   "[excited] Beep beep! My secret door glows again… the second number is… 4!",
+   "[excited] बीप बीप! मेरा गुप्त दरवाज़ा फिर चमका… दूसरा अंक है… 4!"
+  ],
+  [
+   "B11",
+   "hoot",
+   "[mysterious] 2… 4… two numbers left! What is behind Pip's secret door? Find out… next time!",
+   "[mysterious] 2… 4… दो अंक बाकी! पिप के गुप्त दरवाज़े के पीछे क्या है? अगली बार पता चलेगा!"
+  ]
+ ],
+ "ep4": [
+  [
+   "C01",
+   "hoot",
+   "[amazed] A GIANT jar of coins! How many are inside?",
+   "[amazed] सिक्कों का एक बहुत बड़ा जार! इसमें कितने सिक्के हैं?"
+  ],
+  [
+   "C02",
+   "chia",
+   "[counting] 1, 2, 3, 4… [frustrated] oh no, I lost count!",
+   "[counting] 1, 2, 3, 4… [frustrated] अरे नहीं, मैं गिनती भूल गई!"
+  ],
+  [
+   "C03",
+   "duggu",
+   "[helpful] Don't worry, Chia! Let's make towers of 10!",
+   "[helpful] चिंता मत करो चिया! चलो, 10-10 सिक्कों के ढेर बनाते हैं!"
+  ],
+  [
+   "C04",
+   "hoot",
+   "[curious] 10 towers… 10 coins in each tower. How many coins? [short pause] Pause… and guess!",
+   "[curious] 10 ढेर… हर ढेर में 10 सिक्के। कुल कितने सिक्के? [short pause] रुको… और सोचो!"
+  ],
+  [
+   "C05",
+   "hoot",
+   "[warmly] 100 coins! Well done if you guessed it!",
+   "[warmly] 100 सिक्के! अगर तुमने सही सोचा, तो शाबाश!"
+  ],
+  [
+   "C06",
+   "chia",
+   "[happily] Towers make counting so easy! Thank you, Duggu!",
+   "[happily] ढेर बनाकर गिनना कितना आसान है! धन्यवाद, दुग्गू!"
+  ],
+  [
+   "C07",
+   "hoot",
+   "[warmly] Big counts are easy… in tens!",
+   "[warmly] बड़ी गिनती आसान है… दस-दस में!"
+  ],
+  [
+   "C08",
+   "pip",
+   "[excited] Beep! The third number is… 1!",
+   "[excited] बीप! तीसरा अंक है… 1!"
+  ],
+  [
+   "C09",
+   "duggu",
+   "[excited] 2… 4… 1… just ONE number left!",
+   "[excited] 2… 4… 1… बस एक अंक बाकी!"
+  ],
+  [
+   "C10",
+   "hoot",
+   "[mysterious] The last number… is hiding in Pip's four jars. Find it in Pip's big story!",
+   "[mysterious] आखिरी अंक… पिप के चार जारों में छिपा है। ढूँढो, पिप की बड़ी कहानी में!"
+  ]
+ ],
+ "big": [
+  [
+   "D01",
+   "hoot",
+   "[warmly] Pip's four jars… and the last secret number! Let's find out!",
+   "[warmly] पिप के चार जार… और आखिरी गुप्त अंक! चलो, पता करते हैं!"
+  ],
+  [
+   "D02",
+   "chia",
+   "[excited] Look! I have 20 coins! I'll buy stickers, a balloon… and sweets!",
+   "[excited] देखो! मेरे पास 20 सिक्के हैं! मैं स्टिकर, गुब्बारा… और मिठाई खरीदूँगी!"
+  ],
+  [
+   "D03",
+   "duggu",
+   "[gently] Wait, Chia! Ask Pip about his jars first!",
+   "[gently] रुको चिया! पहले पिप से उसके जारों के बारे में पूछो!"
+  ],
+  [
+   "D04",
+   "pip",
+   "[cheerful] Beep! These are my four money jars. Every coin gets a job!",
+   "[cheerful] बीप! ये मेरे चार पैसों के जार हैं। हर सिक्के को एक काम मिलेगा!"
+  ],
+  [
+   "D05",
+   "hoot",
+   "[warmly] Green is SAVE, for later. Blue is SPEND, for now.",
+   "[warmly] हरा है बचाओ, बाद के लिए। नीला है खर्च करो, अभी के लिए।"
+  ],
+  [
+   "D06",
+   "hoot",
+   "[warmly] Orange is SHARE, to help others. Purple is GROW, to make more.",
+   "[warmly] नारंगी है बाँटो, दूसरों की मदद के लिए। बैंगनी है बढ़ाओ, और ज़्यादा बनाने के लिए।"
+  ],
+  [
+   "D07",
+   "hoot",
+   "[curious] 20 coins… 4 jars. How many coins in each jar? [short pause] Pause… and guess!",
+   "[curious] 20 सिक्के… 4 जार। हर जार में कितने सिक्के? [short pause] रुको… और सोचो!"
+  ],
+  [
+   "D08",
+   "hoot",
+   "[warmly] 5 coins in each jar! 4 jars of 5 make 20!",
+   "[warmly] हर जार में 5 सिक्के! 5-5 के 4 जार, यानी 20!"
+  ],
+  [
+   "D09",
+   "duggu",
+   "[happily] Let me help! Clink, clink… 5 in each jar!",
+   "[happily] मैं मदद करता हूँ! खन, खन… हर जार में 5!"
+  ],
+  [
+   "D10",
+   "chia",
+   "[amazed] Every coin has a job!",
+   "[amazed] हर सिक्के का एक काम है!"
+  ],
+  [
+   "D11",
+   "hoot",
+   "[warmly] The next day… at my shop.",
+   "[warmly] अगले दिन… मेरी दुकान पर।"
+  ],
+  [
+   "D12",
+   "duggu",
+   "[excited] A blue racing car! I'll use ALL my coins!",
+   "[excited] नीली रेसिंग कार! मैं अपने सारे सिक्के लगा दूँगा!"
+  ],
+  [
+   "D13",
+   "chia",
+   "[firmly] Wait, Duggu! Only your SPEND coins!",
+   "[firmly] रुको दुग्गू! सिर्फ़ अपने खर्च वाले सिक्के!"
+  ],
+  [
+   "D14",
+   "hoot",
+   "[curious] The car costs 2 coins. Duggu has 5 SPEND coins. How many are left? [short pause] Pause… and guess!",
+   "[curious] कार 2 सिक्कों की है। दुग्गू के पास खर्च के 5 सिक्के हैं। कितने बचेंगे? [short pause] रुको… और सोचो!"
+  ],
+  [
+   "D15",
+   "pip",
+   "[cheerful] Beep! 3 coins left! And the other jars are still full!",
+   "[cheerful] बीप! 3 सिक्के बचे! और बाकी जार अब भी भरे हैं!"
+  ],
+  [
+   "D16",
+   "chia",
+   "[warmly] My SHARE coins can help others… like the animals at the shelter!",
+   "[warmly] मेरे बाँटने वाले सिक्के दूसरों की मदद कर सकते हैं… जैसे जानवरों के आश्रय में!"
+  ],
+  [
+   "D17",
+   "duggu",
+   "[softly] Sharing makes my heart feel warm.",
+   "[softly] बाँटने से मेरे दिल को बहुत अच्छा लगता है।"
+  ],
+  [
+   "D18",
+   "duggu",
+   "[curious] Mr. Hoot… what is the GROW jar for?",
+   "[curious] मिस्टर हूट… बढ़ाओ वाला जार किसलिए है?"
+  ],
+  [
+   "D19",
+   "hoot",
+   "[warmly] A tiny seed… grows into a big plant, with time and care. [short pause] Money can grow too… when grown-ups keep it in a bank for a long, long time.",
+   "[warmly] एक छोटा-सा बीज… समय और देखभाल से बड़ा पौधा बन जाता है। [short pause] पैसा भी बढ़ सकता है… जब बड़े लोग उसे बहुत लंबे समय तक बैंक में रखते हैं।"
+  ],
+  [
+   "D20",
+   "chia",
+   "[excited] So GROW coins are like seeds!",
+   "[excited] तो बढ़ाओ वाले सिक्के बीज जैसे हैं!"
+  ],
+  [
+   "D21",
+   "hoot",
+   "[warmly] Save, spend, share, grow… every coin has a job! [excited] Now sing with us!",
+   "[warmly] बचाओ, खर्च करो, बाँटो, बढ़ाओ… हर सिक्के का एक काम है! [excited] अब हमारे साथ गाओ!"
+  ],
+  [
+   "D22",
+   "pip",
+   "[excited] Beep! The last number is… 5! 5 coins in every jar!",
+   "[excited] बीप! आखिरी अंक है… 5! हर जार में 5 सिक्के!"
+  ],
+  [
+   "D23",
+   "duggu",
+   "[excited] 2… 4… 1… 5!",
+   "[excited] 2… 4… 1… 5!"
+  ],
+  [
+   "D24",
+   "pip",
+   "[amazed] Beep beep! My secret door is… OPEN!",
+   "[amazed] बीप बीप! मेरा गुप्त दरवाज़ा… खुल गया!"
+  ],
+  [
+   "D25",
+   "hoot",
+   "[mysterious] And inside… a map to a hidden market!",
+   "[mysterious] और अंदर… एक छिपे हुए बाज़ार का नक्शा!"
+  ],
+  [
+   "D26",
+   "chia",
+   "[excited] A hidden market? Let's go!",
+   "[excited] छिपा हुआ बाज़ार? चलो, चलें!"
+  ],
+  [
+   "D27",
+   "hoot",
+   "[warmly] Next time… the Hidden Market adventure! Don't miss it!",
+   "[warmly] अगली बार… छिपे हुए बाज़ार का रोमांच! देखना मत भूलना!"
+  ]
+ ]
+}
