@@ -262,7 +262,19 @@ def build(spec_path, out_mp4):
         t = fi / FPS
         e = next((x for x in events if x['t0'] <= t < x['t1'] + gap), events[-1] if t >= events[-1]['t0'] else events[0])
         sc = e['sc']; key = sc['path'] + str(sc.get('crop'))
-        if key not in scenes: scenes[key] = (load_scene(sc), bg_from(sc['path']))
+        if key not in scenes:
+            scenes[key] = (load_scene(sc), bg_from(sc['path']))
+            # QUALITY GATE (founder 29 Dec): an outline may never include any part of another character
+            fm = {}
+            for n_, f_ in sc.get('chars', {}).items():
+                mm = cv2.resize(cv2.imread(f_, 0), (1264, 1264)) > 127
+                if sc.get('crop'): cr_ = sc['crop']; mm = cv2.resize(mm[cr_[1]:cr_[1] + cr_[2], cr_[0]:cr_[0] + cr_[2]].astype(np.uint8), (1264, 1264)) > 0
+                fm[n_] = mm
+            for a_ in fm:
+                for b_ in fm:
+                    if a_ < b_:
+                        ov_ = (fm[a_] & fm[b_]).sum() / max(1, min(fm[a_].sum(), fm[b_].sum()))
+                        assert ov_ <= 0.01, f"REDO MASKS {sc['path'][-40:]}: {a_} and {b_} outlines overlap {ov_:.1%}"
         if key not in scene_t0: scene_t0[key] = t
         (base, chars), bgimg = scenes[key]
         img = base.copy()

@@ -60,7 +60,16 @@
    "type": "line",
    "id": "C04",
    "who": "hoot",
-   "text": "10 towers… 10 coins in each tower. How many coins? Pause… and guess!"
+   "text": "10 towers… 10 coins in each tower. How many coins? Pause… and guess!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book04-Counting Coins/Images/MVK-B4-02-s1-giant-coin-jar.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_chia.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_hoot.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B4-02_pip.png"
+    }
+   }
   },
   {
    "type": "pause",

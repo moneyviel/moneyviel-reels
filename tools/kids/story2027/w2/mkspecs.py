@@ -51,7 +51,7 @@ specs['ep4'] = dict(BASE, end_text="Next: Pip's Big Story!", end_sub='Find the l
     ln('C01', scene=B42, card=['A GIANT jar of coins!'], card_sub='How many are inside?'),
     ln('C02'),
     ln('C03', scene=B44, card=['Make towers of 10!'], card_at=1.2),
-    ln('C04'),
+    ln('C04', scene=B42),   # jar picture: no visible tower count that could contradict '10 towers'
     pause(['10 towers x 10 coins', '= ? coins']),
     ln('C05', sfx='sparkle', coins=[10, 10, '10 x 10 = 100 coins!', '{total} coins'], coin_step=0.22),
     ln('C06', scene=B47),
