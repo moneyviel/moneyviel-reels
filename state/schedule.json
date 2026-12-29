@@ -756,5 +756,9 @@
  "big_last_date": "2026-12-31",
  "big_last_no": 7,
  "main_long_autopilot": false,
- "kids_autopilot_paused": "Founder 29 Dec 2026: Piggu & Sikka series ENDED (Ep 44 + BA7 on 31 Dec). Autopilot makes NO kids Shorts, Big Adventures, compilations or marathons. New Duggu & Chia series (4 Shorts/week Mon/Wed/Fri/Sun + 2 long/month) is made in chat with the founder only."
+ "kids_autopilot_paused": "Founder 29 Dec 2026: Piggu & Sikka series ENDED (Ep 44 + BA7 on 31 Dec). Autopilot makes NO kids Shorts, Big Adventures, compilations or marathons. New Duggu & Chia series (4 Shorts/week Mon/Wed/Fri/Sun + 2 long/month) is made in chat with the founder only.",
+ "kids_week_roundup_last": {
+  "date": "2027-01-03",
+  "post_id": 2891
+ }
 }
