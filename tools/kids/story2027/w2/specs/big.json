@@ -1,0 +1,396 @@
+{
+ "gap": 0.12,
+ "hold": 0.7,
+ "endcard": 2.2,
+ "vox": "/home/claude/moneyviel-reels/upload/kids/voices/w2/en_wav/",
+ "vox_hi": "/home/claude/moneyviel-reels/upload/kids/voices/w2/hi_wav/",
+ "end_text": "Next: The Hidden Market adventure!",
+ "end_sub": "Subscribe to MoneyViel Kids",
+ "beats": [
+  {
+   "type": "line",
+   "id": "D01",
+   "who": "hoot",
+   "text": "Pip's four jars… and the last secret number! Let's find out!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_hoot.png"
+    }
+   },
+   "door": [
+    2,
+    4,
+    1,
+    null
+   ]
+  },
+  {
+   "type": "line",
+   "id": "D02",
+   "who": "chia",
+   "text": "Look! I have 20 coins! I'll buy stickers, a balloon… and sweets!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_chia.png"
+    },
+    "crop": [
+     0,
+     200,
+     700
+    ]
+   },
+   "card": [
+    "Chia has 20 coins"
+   ],
+   "card_sub": "Stickers? A balloon? Sweets?",
+   "card_at": 0.8
+  },
+  {
+   "type": "line",
+   "id": "D03",
+   "who": "duggu",
+   "text": "Wait, Chia! Ask Pip about his jars first!"
+  },
+  {
+   "type": "line",
+   "id": "D04",
+   "who": "pip",
+   "text": "Beep! These are my four money jars. Every coin gets a job!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_hoot.png"
+    }
+   },
+   "card": [
+    "Every coin gets a job!"
+   ],
+   "card_at": 2.4
+  },
+  {
+   "type": "line",
+   "id": "D05",
+   "who": "hoot",
+   "text": "Green is SAVE, for later. Blue is SPEND, for now.",
+   "card": [
+    "Green = SAVE, for later",
+    "Blue = SPEND, for now"
+   ],
+   "card_at": 0.3
+  },
+  {
+   "type": "line",
+   "id": "D06",
+   "who": "hoot",
+   "text": "Orange is SHARE, to help others. Purple is GROW, to make more.",
+   "card": [
+    "Orange = SHARE, to help others",
+    "Purple = GROW, to make more"
+   ],
+   "card_at": 0.3
+  },
+  {
+   "type": "line",
+   "id": "D07",
+   "who": "hoot",
+   "text": "20 coins… 4 jars. How many coins in each jar? Pause… and guess!"
+  },
+  {
+   "type": "pause",
+   "dur": 2.7,
+   "tick": true,
+   "count": true,
+   "card": [
+    "20 coins, 4 jars",
+    "How many in each jar?"
+   ],
+   "card_sub": "Pause and guess!"
+  },
+  {
+   "type": "line",
+   "id": "D08",
+   "who": "hoot",
+   "text": "5 coins in each jar! 4 jars of 5 make 20!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-04-s3-four-real-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_pip.png"
+    }
+   },
+   "sfx": "sparkle",
+   "coins": [
+    4,
+    5,
+    "20 coins, 4 jars = 5 each!",
+    "{total} coins",
+    [
+     "SAVE",
+     "SPEND",
+     "SHARE",
+     "GROW"
+    ]
+   ],
+   "coin_step": 0.35
+  },
+  {
+   "type": "line",
+   "id": "D09",
+   "who": "duggu",
+   "text": "Let me help! Clink, clink… 5 in each jar!",
+   "card": [
+    "5 + 5 + 5 + 5 = 20"
+   ],
+   "card_at": 0.6
+  },
+  {
+   "type": "line",
+   "id": "D10",
+   "who": "chia",
+   "text": "Every coin has a job!",
+   "card": [
+    "Every coin has a job!"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "D11",
+   "who": "hoot",
+   "text": "The next day… at my shop.",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-05-s4-spend-at-shop.jpg",
+    "chars": {
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-05_chia.png",
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-05_duggu.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-05_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-05_hoot.png"
+    }
+   }
+  },
+  {
+   "type": "line",
+   "id": "D12",
+   "who": "duggu",
+   "text": "A blue racing car! I'll use ALL my coins!",
+   "card": [
+    "Blue racing car = 2 coins"
+   ],
+   "card_at": 0.6
+  },
+  {
+   "type": "line",
+   "id": "D13",
+   "who": "chia",
+   "text": "Wait, Duggu! Only your SPEND coins!",
+   "card": [
+    "Use only SPEND coins!"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "D14",
+   "who": "hoot",
+   "text": "The car costs 2 coins. Duggu has 5 SPEND coins. How many are left? Pause… and guess!"
+  },
+  {
+   "type": "pause",
+   "dur": 2.7,
+   "tick": true,
+   "count": true,
+   "card": [
+    "5 SPEND coins - 2 coins",
+    "= ? coins left"
+   ],
+   "card_sub": "Pause and guess!"
+  },
+  {
+   "type": "line",
+   "id": "D15",
+   "who": "pip",
+   "text": "Beep! 3 coins left! And the other jars are still full!",
+   "sfx": "sparkle",
+   "card": [
+    "5 - 2 = 3 coins left!"
+   ],
+   "card_sub": "The other jars are still full"
+  },
+  {
+   "type": "line",
+   "id": "D16",
+   "who": "chia",
+   "text": "My SHARE coins can help others… like the animals at the shelter!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book07-Sharing Is Caring/Images/MVK-B7-02-s1-share-jar.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B7-02_pip.png"
+    }
+   },
+   "card": [
+    "SHARE coins help others"
+   ],
+   "card_at": 0.6
+  },
+  {
+   "type": "line",
+   "id": "D17",
+   "who": "duggu",
+   "text": "Sharing makes my heart feel warm."
+  },
+  {
+   "type": "line",
+   "id": "D18",
+   "who": "duggu",
+   "text": "Mr. Hoot… what is the GROW jar for?",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_hoot.png"
+    }
+   }
+  },
+  {
+   "type": "line",
+   "id": "D19",
+   "who": "hoot",
+   "text": "A tiny seed… grows into a big plant, with time and care. Money can grow too… when grown-ups keep it in a bank for a long, long time.",
+   "seed": true,
+   "seed_at": 0.3,
+   "seed_step": 0.9
+  },
+  {
+   "type": "line",
+   "id": "D20",
+   "who": "chia",
+   "text": "So GROW coins are like seeds!",
+   "seed": true,
+   "seed_step": 0.0
+  },
+  {
+   "type": "line",
+   "id": "D21",
+   "who": "hoot",
+   "text": "Save, spend, share, grow… every coin has a job! Now sing with us!",
+   "card": [
+    "Save · Spend · Share · Grow",
+    "Every coin has a job!"
+   ],
+   "card_at": 0.3
+  },
+  {
+   "type": "song",
+   "file": "anthem.mp3",
+   "who": "pip",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-04-s3-four-real-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_pip.png"
+    }
+   },
+   "card": [
+    "Save a little, spend a little,",
+    "share with friends,",
+    "and watch it grow!"
+   ],
+   "card_sub": "Sing along!",
+   "card2": [
+    "Green, blue, orange, purple,",
+    "Pip's four jars, here we go!"
+   ],
+   "card2_sub": "Sing along!",
+   "card2_at": 5.0
+  },
+  {
+   "type": "line",
+   "id": "D22",
+   "who": "pip",
+   "text": "Beep! The last number is… 5! 5 coins in every jar!",
+   "door": [
+    2,
+    4,
+    1,
+    5
+   ],
+   "door_new": 3,
+   "door_at": 2.2
+  },
+  {
+   "type": "line",
+   "id": "D23",
+   "who": "duggu",
+   "text": "2… 4… 1… 5!",
+   "door": [
+    2,
+    4,
+    1,
+    5
+   ]
+  },
+  {
+   "type": "line",
+   "id": "D24",
+   "who": "pip",
+   "text": "Beep beep! My secret door is… OPEN!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book01-What Is Money/Images/MVK-B1-06-story5.jpg",
+    "chars": {
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B1-06_pip.png"
+    }
+   },
+   "sfx": "sparkle",
+   "door": [
+    2,
+    4,
+    1,
+    5
+   ],
+   "door_open": true,
+   "door_at": 1.6
+  },
+  {
+   "type": "line",
+   "id": "D25",
+   "who": "hoot",
+   "text": "And inside… a map to a hidden market!",
+   "map": true,
+   "map_at": 0.6
+  },
+  {
+   "type": "line",
+   "id": "D26",
+   "who": "chia",
+   "text": "A hidden market? Let's go!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-10-hidden-market.jpg",
+    "chars": {
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_chia.png",
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_duggu.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-10_pip.png"
+    }
+   }
+  },
+  {
+   "type": "line",
+   "id": "D27",
+   "who": "hoot",
+   "text": "Next time… the Hidden Market adventure! Don't miss it!",
+   "map": true
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "gap": 0.0,
+ "hold": 0.0,
+ "endcard": 0.0,
+ "lead": 0.0,
+ "vox": "/home/claude/moneyviel-reels/upload/kids/voices/w2/en_wav/",
+ "beats": [
+  {
+   "type": "song",
+   "file": "anthem.mp3",
+   "who": "pip",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-02-s1-four-glowing-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-02_hoot.png"
+    }
+   },
+   "card_below": true,
+   "card": [
+    "Save a little, spend a little,",
+    "share with friends,",
+    "and watch it grow!"
+   ],
+   "card_sub": "Sing Pip's Four Jars Song!",
+   "card2": [
+    "Green, blue, orange, purple,",
+    "Pip's four jars, here we go!"
+   ],
+   "card2_sub": "Sing Pip's Four Jars Song!",
+   "card2_at": 5.0
+  },
+  {
+   "type": "song",
+   "file": "anthem.mp3",
+   "who": "pip",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book03-Pip's 4 Jars/Images/MVK-B3-04-s3-four-real-jars.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B3-04_pip.png"
+    }
+   },
+   "card_below": true,
+   "card": [
+    "Save a little, spend a little,",
+    "share with friends,",
+    "and watch it grow!"
+   ],
+   "card_sub": "Sing it again!",
+   "card2": [
+    "Green, blue, orange, purple,",
+    "Pip's four jars, here we go!"
+   ],
+   "card2_sub": "Sing it again!",
+   "card2_at": 5.0
+  }
+ ]
+}

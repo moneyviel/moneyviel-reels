@@ -1,0 +1,167 @@
+{
+ "gap": 0.12,
+ "hold": 0.7,
+ "endcard": 2.2,
+ "vox": "/home/claude/moneyviel-reels/upload/kids/voices/w2/en_wav/",
+ "vox_hi": "/home/claude/moneyviel-reels/upload/kids/voices/w2/hi_wav/",
+ "end_text": "Next: Shoes or a shiny football?",
+ "end_sub": "Find the next number!",
+ "end_door": [
+  2,
+  null,
+  null,
+  null
+ ],
+ "beats": [
+  {
+   "type": "line",
+   "id": "A01",
+   "who": "hoot",
+   "text": "Chia has a big idea… can it earn coins?",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book06-The Lemonade Stand/Images/MVK-B6-03-s2-buying-supplies.jpg",
+    "chars": {
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B6-03_chia.png",
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B6-03_duggu.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B6-03_hoot.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B6-03_pip.png"
+    }
+   },
+   "card": [
+    "Chia's big idea!"
+   ],
+   "card_sub": "Can it earn coins?"
+  },
+  {
+   "type": "line",
+   "id": "A02",
+   "who": "chia",
+   "text": "Let's make a lemonade stand! First, we need lemons and sugar."
+  },
+  {
+   "type": "line",
+   "id": "A03",
+   "who": "hoot",
+   "text": "Lemons and sugar cost 10 coins.",
+   "card": [
+    "Lemons + sugar = 10 coins"
+   ],
+   "card_at": 0.8
+  },
+  {
+   "type": "line",
+   "id": "A04",
+   "who": "duggu",
+   "text": "We sold 6 cups! 5 coins each!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book06-The Lemonade Stand/Images/MVK-B6-08-s7-counting-earnings.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B6-08_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B6-08_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B6-08_pip.png"
+    }
+   },
+   "card": [
+    "6 cups sold",
+    "5 coins each"
+   ],
+   "card_at": 0.6
+  },
+  {
+   "type": "line",
+   "id": "A05",
+   "who": "hoot",
+   "text": "6 cups… 5 coins each… how many coins? Pause… and guess!"
+  },
+  {
+   "type": "pause",
+   "dur": 2.7,
+   "tick": true,
+   "count": true,
+   "card": [
+    "6 cups x 5 coins",
+    "= ? coins"
+   ],
+   "card_sub": "Pause and guess!"
+  },
+  {
+   "type": "line",
+   "id": "A06",
+   "who": "hoot",
+   "text": "30 coins! Well done if you guessed it!",
+   "sfx": "sparkle",
+   "coins": [
+    6,
+    5,
+    "6 x 5 = 30 coins!",
+    "{total} coins"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "A07",
+   "who": "duggu",
+   "text": "Yaaay! We earned 30 coins!"
+  },
+  {
+   "type": "line",
+   "id": "A08",
+   "who": "chia",
+   "text": "Wait, Duggu… the lemons cost 10 coins. So we really earned… 20!",
+   "card": [
+    "30 coins - 10 coins",
+    "= 20 coins earned!"
+   ],
+   "card_at": 2.2
+  },
+  {
+   "type": "line",
+   "id": "A09",
+   "who": "pip",
+   "text": "Beep! 10 coins for Chia… and 10 for Duggu!",
+   "card": [
+    "20 coins shared",
+    "10 for Chia + 10 for Duggu"
+   ],
+   "card_at": 0.5
+  },
+  {
+   "type": "line",
+   "id": "A10",
+   "who": "hoot",
+   "text": "First take away what you spent… then you know what you earned!",
+   "card": [
+    "Earned - Spent",
+    "= what you really made!"
+   ],
+   "card_at": 0.4
+  },
+  {
+   "type": "line",
+   "id": "A11",
+   "who": "pip",
+   "text": "Beep… beep… my secret door is glowing! It needs a 4-number code!",
+   "door": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "door_at": 1.4
+  },
+  {
+   "type": "line",
+   "id": "A12",
+   "who": "hoot",
+   "text": "The first number is… 2! What is behind Pip's secret door? Find the next number… next time!",
+   "door": [
+    2,
+    null,
+    null,
+    null
+   ],
+   "door_new": 0,
+   "door_at": 1.3
+  }
+ ]
+}

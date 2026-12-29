@@ -1,0 +1,158 @@
+{
+ "gap": 0.12,
+ "hold": 0.7,
+ "endcard": 2.2,
+ "vox": "/home/claude/moneyviel-reels/upload/kids/voices/w2/en_wav/",
+ "vox_hi": "/home/claude/moneyviel-reels/upload/kids/voices/w2/hi_wav/",
+ "end_text": "Next: The Giant Coin Jar!",
+ "end_sub": "Find the next number!",
+ "end_door": [
+  2,
+  4,
+  null,
+  null
+ ],
+ "beats": [
+  {
+   "type": "line",
+   "id": "B01",
+   "who": "hoot",
+   "text": "Shoes… or a shiny football? Duggu must choose!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-06-s5-shop-choice.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_hoot.png"
+    }
+   },
+   "card": [
+    "Shoes or a football?"
+   ],
+   "card_sub": "Duggu must choose!"
+  },
+  {
+   "type": "line",
+   "id": "B02",
+   "who": "duggu",
+   "text": "My school shoes are too small… but look, a shiny new football!"
+  },
+  {
+   "type": "line",
+   "id": "B03",
+   "who": "hoot",
+   "text": "Duggu has 40 coins. The shoes cost 40… and the football costs 40 too.",
+   "card": [
+    "Duggu has 40 coins",
+    "Shoes 40 · Football 40"
+   ],
+   "card_at": 0.6
+  },
+  {
+   "type": "line",
+   "id": "B04",
+   "who": "chia",
+   "text": "Duggu… you already have your new football!"
+  },
+  {
+   "type": "line",
+   "id": "B05",
+   "who": "hoot",
+   "text": "Shoes or football… which one is a NEED? Pause… and guess!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-04-s3-pip-bubbles.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-04_hoot.png"
+    }
+   }
+  },
+  {
+   "type": "pause",
+   "dur": 2.7,
+   "tick": true,
+   "count": true,
+   "card": [
+    "Shoes or football?",
+    "Which one is a NEED?"
+   ],
+   "card_sub": "Pause and guess!"
+  },
+  {
+   "type": "line",
+   "id": "B06",
+   "who": "pip",
+   "text": "Beep! Shoes are a NEED. The football is a WANT!",
+   "sfx": "sparkle",
+   "card": [
+    "Shoes = NEED",
+    "Football = WANT"
+   ],
+   "card_at": 0.9
+  },
+  {
+   "type": "line",
+   "id": "B07",
+   "who": "chia",
+   "text": "Needs come first… wants can wait!",
+   "card": [
+    "Needs first!",
+    "Wants can wait."
+   ],
+   "card_at": 0.3
+  },
+  {
+   "type": "line",
+   "id": "B08",
+   "who": "duggu",
+   "text": "You're right, Chia! I'll buy the shoes!",
+   "scene": {
+    "path": "/mnt/user-data/uploads/01-Ages 4-7 - Pip's Money Adventures/Book02-Needs vs Wants/Images/MVK-B2-06-s5-shop-choice.jpg",
+    "chars": {
+     "duggu": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_duggu.png",
+     "chia": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_chia.png",
+     "pip": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_pip.png",
+     "hoot": "/home/claude/moneyviel-reels/tools/kids/story2027/w2/masks/mask_B2-06_hoot.png"
+    }
+   }
+  },
+  {
+   "type": "line",
+   "id": "B09",
+   "who": "hoot",
+   "text": "Needs first… then wants!",
+   "card": [
+    "Needs first... then wants!"
+   ]
+  },
+  {
+   "type": "line",
+   "id": "B10",
+   "who": "pip",
+   "text": "Beep beep! My secret door glows again… the second number is… 4!",
+   "door": [
+    2,
+    4,
+    null,
+    null
+   ],
+   "door_new": 1,
+   "door_at": 3.6
+  },
+  {
+   "type": "line",
+   "id": "B11",
+   "who": "hoot",
+   "text": "2… 4… two numbers left! What is behind Pip's secret door? Find out… next time!",
+   "door": [
+    2,
+    4,
+    null,
+    null
+   ]
+  }
+ ]
+}
