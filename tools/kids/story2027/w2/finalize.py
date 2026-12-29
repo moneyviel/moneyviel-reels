@@ -26,7 +26,7 @@ def antenna_hull(m,sc):
     stem=R&diff; stem=cv2.morphologyEx(stem.astype(np.uint8),cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))>0
     stem=cv2.dilate(stem.astype(np.uint8),np.ones((3,3),np.uint8))>0
     return (m&~R)|(stem&(h>0))
-FILL_ALL={('B2-06','chia'),('B1-06','pip'),('B4-04','pip')}
+FILL_ALL={('B2-06','chia'),('B1-06','pip'),('B4-04','pip'),('B3-05','hoot')}
 CLOSE_BIG={('B2-06','chia'),('B3-05','hoot'),('B2-06','duggu'),('B4-04','pip')}
 def clean(m,fill_all=False):
     m=m.astype(np.uint8)*255

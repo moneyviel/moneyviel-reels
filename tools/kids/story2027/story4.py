@@ -270,6 +270,25 @@ def build(spec_path, out_mp4):
                 mm = cv2.resize(cv2.imread(f_, 0), (1264, 1264)) > 127
                 if sc.get('crop'): cr_ = sc['crop']; mm = cv2.resize(mm[cr_[1]:cr_[1] + cr_[2], cr_[0]:cr_[0] + cr_[2]].astype(np.uint8), (1264, 1264)) > 0
                 fm[n_] = mm
+            # GLOW v4 (expert check 29 Dec): rebuilt per character -
+            #  * hidden only where a character standing IN FRONT covers it (never by characters behind)
+            #  * fades out over the bottom 18% so it never runs along a counter, chest or jar the character stands behind
+            #  * Mr. Hoot's golden glow is stronger so it shows on warm pictures
+            (b0_, ch_), _bg = scenes[key]
+            foot_ = {n_: c_['y0'] + c_['foot'][1] for n_, c_ in ch_.items()}
+            for n_, c_ in ch_.items():
+                mt = c_['cut'][:, :, 3]; hh, ww = mt.shape
+                rim = cv2.dilate(mt, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15))); haze = cv2.GaussianBlur(cv2.dilate(mt, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (31, 31))), (0, 0), 12)
+                gm = np.maximum(cv2.GaussianBlur(rim, (0, 0), 2), (haze.astype(np.float32) * 0.8).astype(np.uint8)).astype(np.float32)
+                if n_ == 'hoot': gm = np.minimum(255, gm * 1.35)
+                ys_ = np.where(mt.max(1) > 20)[0]; top_, bot_ = ys_.min(), ys_.max(); fs_ = bot_ - 0.18 * (bot_ - top_)
+                rows = np.arange(hh, dtype=np.float32); ramp = np.clip((bot_ - rows) / max(1.0, bot_ - fs_), 0, 1); gm *= ramp[:, None]
+                front = np.zeros((1264, 1264), np.uint8)
+                for o_, m_ in fm.items():
+                    if o_ != n_ and foot_.get(o_, 0) > foot_[n_]: front = np.maximum(front, cv2.dilate(m_.astype(np.uint8) * 255, np.ones((9, 9), np.uint8)))
+                occ = front[c_['y0']:c_['y0'] + hh, c_['x0']:c_['x0'] + ww].astype(np.float32) / 255
+                g_ = c_['glow']; g_[:, :, 3] = (gm * (1 - occ)).astype(np.uint8)
+                if n_ == 'hoot': g_[:, :, :3] = (255, 200, 50)
             for a_ in fm:
                 for b_ in fm:
                     if a_ < b_:
