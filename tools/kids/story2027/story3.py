@@ -48,8 +48,20 @@ def load_scene(sc):
         kept = int((m > 0).sum())
         assert kept >= 0.95 * raw_area, f"mask {mp}: only {kept/raw_area:.0%} of the character kept"
         print('mask', os.path.basename(mp), f"{kept/raw_area:.1%} kept", flush=True)
-        m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))
+        nfrag = cv2.connectedComponentsWithStats(m)[0] - 1
+        m0 = m.copy(); a0 = max(1, int((m0 > 0).sum()))
+        for k in ((25, 13) if nfrag > 10 else (13,)):  # fragmented outline (e.g. Pip's glowing jars/lights) -> merge pieces into one clean body
+            m = cv2.morphologyEx(m0, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k)))
+            if (m > 0).sum() <= 1.10 * a0: break
         cs_, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); m = np.zeros_like(m); cv2.drawContours(m, cs_, -1, 255, -1)
+        n2, lab2, st2, _ = cv2.connectedComponentsWithStats(m)
+        if n2 > 2: m = np.where(np.isin(lab2, [i for i in range(1, n2) if st2[i, 4] >= 0.01 * st2[1:, 4].sum()]), 255, 0).astype(np.uint8)
+        _, m = cv2.threshold(cv2.GaussianBlur(m, (0, 0), 3), 127, 255, cv2.THRESH_BINARY)  # smooth jagged edge
+        # QUALITY GATE (founder rule 29 Dec 2026): glow/bounce must be smooth and perfect -> outline must be one clean body
+        cs_q, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); aq = max(1, int((m > 0).sum()))
+        rough = sum(cv2.arcLength(c_, True) for c_ in cs_q) / math.sqrt(aq); grow = aq / a0 - 1
+        assert len(cs_q) <= 3 and rough <= 11 and grow <= 0.12, f"REDO MASK {mp}: {len(cs_q)} pieces, edge roughness {rough:.1f}, grew {grow:+.0%}"
+        print('outline', os.path.basename(mp), f"{nfrag} pieces -> {cv2.connectedComponentsWithStats(m)[0]-1}", flush=True)
         m = cv2.GaussianBlur(m, (3, 3), 0)
         x, y, w, h = cv2.boundingRect((m > 20).astype(np.uint8)); pad = 40
         x0, y0, x1, y1 = max(0, x - pad), max(0, y - pad), min(1264, x + w + pad), min(1264, y + h + pad)
@@ -77,6 +89,10 @@ def load_scene(sc):
         h_, w_ = c['glow'].shape[:2]; occ = others[c['y0']:c['y0'] + h_, c['x0']:c['x0'] + w_].astype(np.float32) / 255
         c['glow'][:, :, 3] = (c['glow'][:, :, 3].astype(np.float32) * (1 - occ)).astype(np.uint8)
     return base, chars
+
+def smooth_env(t_in, t_left, r=0.2):
+    """0..1 fade-in at line start and fade-out at line end (smoothstep), so glow/bounce never pop"""
+    x = max(0.0, min(1.0, t_in / r, t_left / r)); return x * x * (3 - 2 * x)
 
 def stretch(rgba_img, sx, sy, anchor):
     h, w = rgba_img.shape[:2]; ax, ay = anchor
@@ -177,8 +193,8 @@ def build(spec_path, out_mp4):
         who = e.get('who') if speaking else None
         lt = t - e['t0']
         if who in chars:
-            c = chars[who]; amp = abs(math.sin(lt * 6.5))
-            g = c['glow'].copy(); g[:, :, 3] = (g[:, :, 3].astype(np.float32) * (0.65 + 0.35 * amp)).astype(np.uint8)
+            c = chars[who]; env = smooth_env(lt, e['t1'] - t); amp = env * (0.5 - 0.5 * math.cos(lt * 2 * math.pi * 1.7))
+            g = c['glow'].copy(); g[:, :, 3] = (g[:, :, 3].astype(np.float32) * (env * (0.7 + 0.3 * amp / max(env, 1e-3)))).astype(np.uint8)
             over_rgba_on(img, g, c['x0'], c['y0'])
             cut = c['cut'].copy(); cut[:, :, :3] = np.clip(cut[:, :, :3].astype(np.int16) + 14, 0, 255).astype(np.uint8)
             cut = stretch(cut, 1 + 0.012 * amp, 1 + 0.03 * amp, c['foot'])
@@ -200,7 +216,7 @@ def build(spec_path, out_mp4):
         if t - scene_t0[key] >= 0.45: prev_sc = key
         # Mr. Hoot on the frame
         if who == 'hoot' and 'hoot' not in chars:
-            bob = abs(math.sin(lt * 6.5)) * 12; ga = 0.6 + 0.4 * abs(math.sin(lt * 4))
+            henv = smooth_env(lt, e['t1'] - t); bob = henv * (0.5 - 0.5 * math.cos(lt * 2 * math.pi * 1.7)) * 12; ga = henv * (0.7 + 0.3 * (0.5 - 0.5 * math.cos(lt * 2 * math.pi * 1.2)))
             over(frame, hglow, HX - 40, HY - 40 - int(bob), ga); over(frame, hoot, HX, HY - int(bob))
         elif 'hoot' not in chars:
             flapping = prev_sc is not None and t - scene_t0[key] < 0.45
