@@ -203,6 +203,15 @@ One extra website post EVERY day at **18:00 IST** for children of Grades 1–8 (
 - **Kids safety (in addition to the GATE 1 checklist):** nothing about loans, credit cards, debt, EMIs, investing, shares, insurance, gambling, betting, lotteries, crypto, online shopping apps or in-app purchases; no brands or products; no fear, shame or comparison between rich and poor families; no asking children to share personal details, go online, or contact anyone; no links in the body (the website footer is enough); no prizes or rewards for clicking. Reviewer agent must check these too.
 - Posts end with the standard disclaimer paragraph (GATE 1 item 9).
 
+
+### STORY-MATCH RULES (FOUNDER, 30 Dec 2026) — apply to EVERY kids video
+1. Picture first, then words: storyboard (line + exact picture) before any voice; founder sees the storyboard.
+2. Number rule: a stated count must be visible exactly (book picture only if exact; else a drawn counting scene via tools/kids/story2027/w2/board.py).
+3. Object rule: anything named must be visible; nothing on screen may contradict the words.
+4. Place/time rule: the picture matches where the characters are at that moment.
+5. Two independent checks before sending: technical (outlines/glow) AND story-match (words vs frame). Both 100%.
+Full text: state/kids_story_rules.json -> story_match_rules_30dec.
+
 ## 2c. MoneyViel Kids YouTube channel — owner-approved 2026-11-18
 > **STOP — FOUNDER RULE 29 Dec 2026:** the Piggu & Sikka series has ENDED (last: Ep 44 and Big Adventure 7, both 31 Dec 2026). The autopilot must NOT make, render, upload or schedule ANY kids Short, Big Adventure, compilation, marathon or kids website post, whatever `state/schedule.json` says (`kids_autopilot_paused`). From 1 Jan 2027 the new Duggu, Chia, Pip & Mr. Hoot series (storybook style, `tools/kids/story2027/`, rules in `state/kids_story_rules.json`) is made only in chat with the founder after his approval. Everything below in 2c is history/reference for the upload steps only.
 > **WEBSITE POSTS FOR THE NEW SERIES (founder-approved 29 Dec 2026):** (1) every long video (Big Adventure / big story) gets its OWN post at video time + 5 min (story, games, lesson, "Try it at home", "Coming next", parents' note, disclaimer); (2) Shorts get NO individual posts: ONE weekly roundup every Sunday 18:05 IST titled "This Week with the Money Club: …" embedding that week's Shorts (only ones already public at 18:05), each with its pause-and-guess answer + working, the week's lesson, one printable/at-home activity, "Coming next"; featured image 1200x675 with the 2027 logo + two book pictures (source: `site/kidsposts/`). (3) No new character page: /kids/ ("Pip's Money Club", page 2329, QR in books) already introduces Duggu, Chia, Pip and Mr. Hoot. All kids rules still apply: category 67 only, comments/pings closed, no links in the body, kids safety list, every number checked against the video.

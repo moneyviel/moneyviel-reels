@@ -34,5 +34,13 @@
   "Hindi numbers and codes are written as Hindi words or digits in Devanagari script (e.g. 'दो… चार… एक… पाँच') so the voice never switches to English",
   "Pip's 'Beep!' in Hindi: write 'बीप!' with the [excited] tag; check every Pip line by transcript (it can come out as 'पीप')",
   "FOUNDER RULE 29 Dec 2026 (future scripts): Hindi uses 'कॉइन' for exactly 1 and plural 'कॉइन्स' for more than 1 (e.g. '1 कॉइन', '30 कॉइन्स'). Week 4-10 Jan 2027 stays as voiced ('कॉइन')."
+ ],
+ "story_match_rules_30dec": [
+  "FOUNDER RULE 30 Dec 2026 (after picture/words mismatches): PICTURE FIRST, THEN WORDS. Before any voice is made, build a storyboard: every line next to the exact picture shown while it plays. Send the storyboard for founder review before voicing.",
+  "NUMBER RULE: if a line states a count (towers, cups, coins, jars, prices), the picture area must show EXACTLY that count. Use a book picture only if its count is exactly right; otherwise use a drawn counting scene (tools/kids/story2027/w2/board.py) showing exactly that number. Coins must be countable (front-facing, in rows of 5) or in towers of 10 with labels.",
+  "OBJECT RULE: anything a line names (a map, a door, a price, an animal, a shop) must be visible at that moment and nothing in the picture may contradict the words (e.g. 'a map inside Pip' cannot be shown over coins inside Pip). If no book picture shows it, draw it or change the line BEFORE voicing.",
+  "PLACE/TIME RULE: the picture must match where the characters are at that moment (e.g. 'Let's go to the market' is never shown over a picture where they are already at the market).",
+  "TWO INDEPENDENT CHECKS before sending to the founder: (1) technical check (outlines, glow, bounce, overlaps); (2) story-match check: an independent checker gets each line's words + its frame and confirms the picture shows exactly what is said (counts, objects, place). Both must pass 100%.",
+  "Counting scenes keep the book's warm style (cream wall, wooden table, real-looking gold coins, objects cut out of the book art) and the speaking character stands beside the scene and glows/bounces as usual."
  ]
 }
