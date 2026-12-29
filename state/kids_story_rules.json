@@ -42,5 +42,8 @@
   "PLACE/TIME RULE: the picture must match where the characters are at that moment (e.g. 'Let's go to the market' is never shown over a picture where they are already at the market).",
   "TWO INDEPENDENT CHECKS before sending to the founder: (1) technical check (outlines, glow, bounce, overlaps); (2) story-match check: an independent checker gets each line's words + its frame and confirms the picture shows exactly what is said (counts, objects, place). Both must pass 100%.",
   "Counting scenes keep the book's warm style (cream wall, wooden table, real-looking gold coins, objects cut out of the book art) and the speaking character stands beside the scene and glows/bounces as usual."
+ ],
+ "character_look_rules_30dec": [
+  "FOUNDER 30 Dec 2026: Duggu ALWAYS wears his white-and-blue sneakers (white with light-blue stripes/laces), whole on both feet, in every video and drawn scene. Never black shoes on Duggu, never a cut-off foot. Sprite: tools/kids/story2027/w2/sprites/duggu.png. (The school shoes he BUYS in Ep 3 are a separate object and are black, as in the book.)"
  ]
 }
