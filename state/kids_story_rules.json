@@ -30,6 +30,7 @@
   "FOUNDER RULE 29 Dec 2026: Hindi audio says 'कॉइन' (coin) - never सिक्के/सिक्का/सिक्कों",
   "FOUNDER RULE 29 Dec 2026: Duggu in Hindi is spelled 'डुग्गू' (never दुग्गू)",
   "Hindi numbers and codes are written as Hindi words or digits in Devanagari script (e.g. 'दो… चार… एक… पाँच') so the voice never switches to English",
-  "Pip's 'Beep!' in Hindi: write 'बीप!' with the [excited] tag; check every Pip line by transcript (it can come out as 'पीप')"
+  "Pip's 'Beep!' in Hindi: write 'बीप!' with the [excited] tag; check every Pip line by transcript (it can come out as 'पीप')",
+  "FOUNDER RULE 29 Dec 2026 (future scripts): Hindi uses 'कॉइन' for exactly 1 and plural 'कॉइन्स' for more than 1 (e.g. '1 कॉइन', '30 कॉइन्स'). Week 4-10 Jan 2027 stays as voiced ('कॉइन')."
  ]
 }
