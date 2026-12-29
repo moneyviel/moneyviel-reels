@@ -82,8 +82,10 @@
    "who": "hoot",
    "text": "Green is SAVE, for later. Blue is SPEND, for now.",
    "card": [
-    "Green = SAVE, for later",
-    "Blue = SPEND, for now"
+    "Green = SAVE",
+    "for later",
+    "Blue = SPEND",
+    "for now"
    ],
    "card_at": 0.3
   },
@@ -93,8 +95,10 @@
    "who": "hoot",
    "text": "Orange is SHARE, to help others. Purple is GROW, to make more.",
    "card": [
-    "Orange = SHARE, to help others",
-    "Purple = GROW, to make more"
+    "Orange = SHARE",
+    "to help others",
+    "Purple = GROW",
+    "to make more"
    ],
    "card_at": 0.3
   },
@@ -310,8 +314,10 @@
    ],
    "card_sub": "Sing along!",
    "card2": [
-    "Green, blue, orange, purple,",
-    "Pip's four jars, here we go!"
+    "Green, blue,",
+    "orange, purple,",
+    "Pip's four jars,",
+    "here we go!"
    ],
    "card2_sub": "Sing along!",
    "card2_at": 5.0

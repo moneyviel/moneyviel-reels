@@ -44,7 +44,8 @@
    "who": "hoot",
    "text": "Lemons and sugar cost 10 coins.",
    "card": [
-    "Lemons + sugar = 10 coins"
+    "Lemons + sugar",
+    "= 10 coins"
    ],
    "card_at": 0.8
   },
@@ -121,7 +122,7 @@
    "text": "Beep! 10 coins for Chia… and 10 for Duggu!",
    "card": [
     "20 coins shared",
-    "10 for Chia + 10 for Duggu"
+    "Chia 10 · Duggu 10"
    ],
    "card_at": 0.5
   },
