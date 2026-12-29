@@ -33,7 +33,8 @@
   "FOUNDER RULE 29 Dec 2026: Duggu in Hindi is spelled 'डुग्गू' (never दुग्गू)",
   "Hindi numbers and codes are written as Hindi words or digits in Devanagari script (e.g. 'दो… चार… एक… पाँच') so the voice never switches to English",
   "Pip's 'Beep!' in Hindi: write 'बीप!' with the [excited] tag; check every Pip line by transcript (it can come out as 'पीप')",
-  "FOUNDER RULE 29 Dec 2026 (future scripts): Hindi uses 'कॉइन' for exactly 1 and plural 'कॉइन्स' for more than 1 (e.g. '1 कॉइन', '30 कॉइन्स'). Week 4-10 Jan 2027 stays as voiced ('कॉइन')."
+  "FOUNDER RULE 29 Dec 2026 (future scripts): Hindi uses 'कॉइन' for exactly 1 and plural 'कॉइन्स' for more than 1 (e.g. '1 कॉइन', '30 कॉइन्स'). Week 4-10 Jan 2027 stays as voiced ('कॉइन').",
+  "FOUNDER 30 Dec 2026 (from the next plan on): in Hindi audio use the common everyday words kids actually say, e.g. टावर (not ढेर), कप (not गिलास), नंबर (not अंक), and similar common English-origin words, alongside कॉइन/कॉइन्स. Hindi titles/descriptions must use the same words as the Hindi audio."
  ],
  "story_match_rules_30dec": [
   "FOUNDER RULE 30 Dec 2026 (after picture/words mismatches): PICTURE FIRST, THEN WORDS. Before any voice is made, build a storyboard: every line next to the exact picture shown while it plays. Send the storyboard for founder review before voicing.",
