@@ -21,7 +21,8 @@ from story2 import load_scene, smooth_env, stretch, over_rgba_on
 W, H = _st.W, _st.H
 
 if LAYOUT == 'h':
-    SQ = 820; SX = 150; SY = 225; RX = 1060; RW = 800; HOOT_H = 200; SUBW = 800
+    # founder 30 Dec: more margin at the bottom of the long video (picture ends ~90 px above the bottom edge)
+    SQ = 760; SX = 170; SY = 215; RX = 1060; RW = 800; HOOT_H = 200; SUBW = 800
 else:
     SQ = 960; SX = (W - SQ) // 2; SY = 530; RX = None; RW = None; HOOT_H = 250; SUBW = 980
 
