@@ -349,6 +349,38 @@
    "post_id": 2893,
    "marathon": true,
    "extras": "1080p60 make_long60.js, 4:32, chapters, thumbnail intro card, playlist Story Time, made for kids, 8 tags; founder: only 31 Dec, before Duggu & Chia debut. LAST Piggu & Sikka video."
+  },
+  {
+   "series": "Duggu & Chia",
+   "ep": 2,
+   "date": "2027-01-04",
+   "title": "Chia's Big Idea 🍋 Can a Lemonade Stand Earn Coins? | MoneyViel Kids Ep 2",
+   "short_url": "https://youtube.com/shorts/AglEtcnbUEQ",
+   "note": "made for kids, scheduled 30 Dec 2026 by Claude (founder approved); Hindi audio track + Hindi title/description (Languages); 8 tags; Duggu & Chia playlist; in weekly roundup post 2899 (10 Jan 18:05)"
+  },
+  {
+   "series": "Duggu & Chia",
+   "ep": 3,
+   "date": "2027-01-06",
+   "title": "Shoes or a Shiny Football? 👟 Need or Want? | MoneyViel Kids Ep 3",
+   "short_url": "https://youtube.com/shorts/RVlriQj0ppQ",
+   "note": "made for kids, scheduled 30 Dec 2026 by Claude (founder approved); Hindi audio track + Hindi title/description (Languages); 8 tags; Duggu & Chia playlist; in weekly roundup post 2899 (10 Jan 18:05)"
+  },
+  {
+   "series": "Duggu & Chia",
+   "ep": 4,
+   "date": "2027-01-08",
+   "title": "The Giant Coin Jar 🫙 Count 100 Coins the Easy Way! | MoneyViel Kids Ep 4",
+   "short_url": "https://youtube.com/shorts/uRYKOa4tW3w",
+   "note": "made for kids, scheduled 30 Dec 2026 by Claude (founder approved); Hindi audio track + Hindi title/description (Languages); 8 tags; Duggu & Chia playlist; in weekly roundup post 2899 (10 Jan 18:05)"
+  },
+  {
+   "series": "Duggu & Chia",
+   "date": "2027-01-10",
+   "time": "18:00",
+   "title": "Pip's Four Jars Song 🎵 Save, Spend, Share, Grow! | MoneyViel Kids",
+   "short_url": "https://youtube.com/shorts/WC01T6Tlozc",
+   "note": "song Short, English only (no Hindi track), made for kids, 7 tags, Duggu & Chia playlist, in roundup 2899"
   }
  ],
  "long": [
@@ -497,6 +529,15 @@
    "url": "https://youtu.be/uMwFf8yxPk4",
    "post_id": 2763,
    "note": "4K60 smooth PASS, captions, thumbnail, playlist Big Adventures, made for kids, 17:00"
+  },
+  {
+   "series": "Duggu & Chia",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "title": "Pip's 4 Jars: The Big Story 🫙 Save, Spend, Share, Grow | Money Story for Kids | MoneyViel Kids",
+   "url": "https://youtu.be/vfaw6Tw8Ta0",
+   "post_id": 2897,
+   "note": "1080p 2:40, custom thumbnail (upload/kids/w2vid/big-thumb.jpg), Hindi audio track + Hindi title/description, 9 tags, NEW playlist 'Duggu & Chia: Big Money Stories for Kids' (oldest first), made for kids; post 2897 at 17:05 (featured 2896)"
   }
  ],
  "specials": [
@@ -508,6 +549,14 @@
    "short_url": "https://youtube.com/shorts/o0fKP4p8LSc",
    "post_id": 2685,
    "note": "Buffett tribute special (founder request), not an episode number"
+  }
+ ],
+ "posts2027": [
+  {
+   "id": 2899,
+   "date": "2027-01-10T18:05",
+   "title": "This Week with the Money Club: Chia’s Lemonade, Duggu’s Shoes and the Giant Coin Jar",
+   "featured": 2898
   }
  ]
 }
