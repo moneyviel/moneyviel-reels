@@ -25,5 +25,11 @@
   "NUMBERS MUST MATCH EXACTLY: every count shown on screen (coins, stars, days) is counted and verified on a zoomed still before sending; never rely on a book picture for an exact count - draw our own exact graphic (e.g. 10 columns x 5 coins)",
   "PICTURE MUST MATCH THE LINE: before rendering, write a table line -> picture and check that the picture shows the SAME action, place and props the character is talking about (e.g. never show Duggu buying a toy car while Chia talks about her coins). If no book picture matches, crop to the characters or use a neutral close-up; never a contradicting action.",
   "GLOW/BOUNCE SMOOTH (founder rule 29 Dec 2026): the speaking character's glow and bounce (Pip especially) must be perfectly smooth. Renderer uses a cosine bounce 1.7/s (no snap), 0.2 s smoothstep fade-in/out of glow+bounce per line, same for Mr. Hoot's bob. Every outline must pass the QUALITY GATE in story2/story3 load_scene (<=3 pieces, edge roughness <=11, growth <=12%); a FAIL means redo that SAM mask before rendering. Redo when next used: B3-02 pip, B4-07 pip, B2-04 chia, B3-05 chia, B3-05 duggu."
+ ],
+ "hindi_rules_29dec": [
+  "FOUNDER RULE 29 Dec 2026: Hindi audio says 'कॉइन' (coin) - never सिक्के/सिक्का/सिक्कों",
+  "FOUNDER RULE 29 Dec 2026: Duggu in Hindi is spelled 'डुग्गू' (never दुग्गू)",
+  "Hindi numbers and codes are written as Hindi words or digits in Devanagari script (e.g. 'दो… चार… एक… पाँच') so the voice never switches to English",
+  "Pip's 'Beep!' in Hindi: write 'बीप!' with the [excited] tag; check every Pip line by transcript (it can come out as 'पीप')"
  ]
 }
