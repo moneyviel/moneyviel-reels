@@ -15,7 +15,7 @@ BASE = dict(gap=0.12, hold=0.7, endcard=2.2, vox=R + 'upload/kids/voices/w2/en_w
 NONE4 = [None] * 4
 specs = {}
 B63 = sc('B6-03', ['chia', 'duggu', 'hoot', 'pip']); B68 = sc('B6-08', ['duggu', 'chia', 'pip'])
-specs['ep2'] = dict(BASE, end_text="Next: Shoes or a shiny football?", end_sub='Find the next number!', end_door=[2, None, None, None], beats=[
+specs['ep2'] = dict(BASE, end_text="Next: Shoes or football?", end_sub='Find the next number!', end_door=[2, None, None, None], beats=[
     ln('A01', scene=B63, card=["Chia's big idea!"], card_sub='Can it earn coins?'),
     ln('A02'),
     ln('A03', card=['Lemons + sugar', '= 10 coins'], card_at=0.8),
@@ -47,7 +47,7 @@ specs['ep3'] = dict(BASE, end_text='Next: The Giant Coin Jar!', end_sub='Find th
 ])
 B42 = sc('B4-02', ['duggu', 'chia', 'hoot', 'pip']); B44 = sc('B4-04', ['duggu', 'chia', 'pip']); B47 = sc('B4-07', ['duggu', 'chia', 'pip', 'hoot'])
 B32 = sc('B3-02', ['duggu', 'chia', 'pip', 'hoot'])
-specs['ep4'] = dict(BASE, end_text="The last number: Pip's Big Story!", end_sub='Sunday on MoneyViel Kids', end_door=[2, 4, 1, None], beats=[
+specs['ep4'] = dict(BASE, end_text="Next: Pip's Big Story!", end_sub='Find the last number on Sunday!', end_door=[2, 4, 1, None], beats=[
     ln('C01', scene=B42, card=['A GIANT jar of coins!'], card_sub='How many are inside?'),
     ln('C02'),
     ln('C03', scene=B44, card=['Make towers of 10!'], card_at=1.2),
@@ -64,7 +64,7 @@ B32c = sc('B3-02', ['duggu', 'chia'], crop=[0, 200, 700]); B34 = sc('B3-04', ['d
 B72 = sc('B7-02', ['duggu', 'chia', 'pip']); B16 = sc('B1-06', ['pip']); B210 = sc('B2-10', ['chia', 'duggu', 'pip'])
 SPLIT = 5.0  # "Green, blue..." starts at 5.16 s in anthem.mp3 (transcript word timing)
 J = ['SAVE', 'SPEND', 'SHARE', 'GROW']
-specs['big'] = dict(BASE, end_text='Next: The Hidden Market adventure!', end_sub='Subscribe to MoneyViel Kids', beats=[
+specs['big'] = dict(BASE, end_text='Next: The Hidden Market!', end_sub='Subscribe to MoneyViel Kids', beats=[
     ln('D01', scene=B32, door=[2, 4, 1, None]),
     ln('D02', scene=B32c, card=['Chia has 20 coins'], card_sub='Stickers? A balloon? Sweets?', card_at=0.8),
     ln('D03'),
@@ -97,8 +97,8 @@ specs['big'] = dict(BASE, end_text='Next: The Hidden Market adventure!', end_sub
     ln('D27', map=True),
 ])
 specs['song'] = dict(gap=0.0, hold=0.0, endcard=0.0, lead=0.0, vox=BASE['vox'], beats=[
-    dict(type='song', file='anthem.mp3', who='pip', scene=B32, card_below=True, card=['Save a little, spend a little,', 'share with friends,', 'and watch it grow!'], card_sub="Sing Pip's Four Jars Song!", card2=['Green, blue, orange, purple,', "Pip's four jars, here we go!"], card2_sub="Sing Pip's Four Jars Song!", card2_at=SPLIT),
-    dict(type='song', file='anthem.mp3', who='pip', scene=B34, card_below=True, card=['Save a little, spend a little,', 'share with friends,', 'and watch it grow!'], card_sub='Sing it again!', card2=['Green, blue, orange, purple,', "Pip's four jars, here we go!"], card2_sub='Sing it again!', card2_at=SPLIT),
+    dict(type='song', file='anthem.mp3', who='pip', scene=B32, card_below=True, card=['Save a little, spend a little,', 'share with friends,', 'and watch it grow!'], card_top=["Pip's Four Jars Song"], card_top_sub='Sing along!', card_sub=None, card2=['Green, blue, orange, purple,', "Pip's four jars, here we go!"], card2_sub=None, card2_at=SPLIT),
+    dict(type='song', file='anthem.mp3', who='pip', scene=B34, card_below=True, card=['Save a little, spend a little,', 'share with friends,', 'and watch it grow!'], card_top=["Pip's Four Jars Song"], card_top_sub='Sing it again!', card_sub=None, card2=['Green, blue, orange, purple,', "Pip's four jars, here we go!"], card2_sub=None, card2_at=SPLIT),
 ])
 for k, v in specs.items(): json.dump(v, open(R + f'tools/kids/story2027/w2/specs/{k}.json', 'w'), ensure_ascii=False, indent=1)
 print('specs', list(specs))

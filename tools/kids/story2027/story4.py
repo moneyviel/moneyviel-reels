@@ -244,6 +244,7 @@ def build(spec_path, out_mp4):
     BW = 980 if LAYOUT == 'v' else RW                              # wide cards shown BELOW the picture (song lyrics, no subtitles there)
     cards = {id(e): big_card(e['card'], e.get('card_sub'), COL.get(e.get('who', 'hoot'), (255, 176, 32)), BW if e.get('card_below') else CW) for e in events if e.get('card')}
     cards2 = {id(e): big_card(e['card2'], e.get('card2_sub'), (255, 92, 138), BW if e.get('card_below') else CW) for e in events if e.get('card2')}
+    tops = {id(e): big_card(e['card_top'], e.get('card_top_sub'), (255, 176, 32), CW) for e in events if e.get('card_top')}
     logo = Image.open(LOGO).convert('RGBA'); logo.thumbnail((240, 240) if LAYOUT == 'v' else (200, 200)); logo_s = rgba(logo)
     endc = big_card([spec.get('end_text', 'See you next time!')], spec.get('end_sub'), (122, 92, 255), 900) if spec.get('endcard', 1.6) > 0.5 else None
     end_door = spec.get('end_door')
@@ -312,8 +313,10 @@ def build(spec_path, out_mp4):
                 dc = cached(('door', tuple(x if x is not None else -1 for x in e['door']), gi, pulse, e.get('door_open', False)), lambda: door_card(e['door'], CW, glow_i=gi, pulse=pulse, opened=e.get('door_open', False)))
                 over(frame, dc, *card_pos(dc), min(1, ld / 0.25))
             if e.get('seed') and lt >= e.get('seed_at', 0):
-                ls = lt - e.get('seed_at', 0); stg = max(1, min(4, int(ls / e.get('seed_step', 0.7)) + 1))
+                ls = lt - e.get('seed_at', 0); stg = 4 if e.get('seed_step', 0.7) <= 0 else max(1, min(4, int(ls / e['seed_step' ] if 'seed_step' in e else ls / 0.7) + 1))
                 scd = cached(('seed', stg), lambda: seed_card(CW, stg)); over(frame, scd, *card_pos(scd), min(1, ls / 0.25))
+            if e.get('card_top'):
+                ct = tops[id(e)]; over(frame, ct, *card_pos(ct), min(1, lt / 0.25) if lt < 0.3 and e is events[0] else 1)
             if e.get('map') and lt >= e.get('map_at', 0):
                 mc = cached(('map',), lambda: map_card(CW)); over(frame, mc, *card_pos(mc), min(1, (lt - e.get('map_at', 0)) / 0.25))
             if e.get('card') and t >= e['t0'] + e.get('card_at', 0):

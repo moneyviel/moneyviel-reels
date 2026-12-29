@@ -24,12 +24,16 @@
     "share with friends,",
     "and watch it grow!"
    ],
-   "card_sub": "Sing Pip's Four Jars Song!",
+   "card_top": [
+    "Pip's Four Jars Song"
+   ],
+   "card_top_sub": "Sing along!",
+   "card_sub": null,
    "card2": [
     "Green, blue, orange, purple,",
     "Pip's four jars, here we go!"
    ],
-   "card2_sub": "Sing Pip's Four Jars Song!",
+   "card2_sub": null,
    "card2_at": 5.0
   },
   {
@@ -50,12 +54,16 @@
     "share with friends,",
     "and watch it grow!"
    ],
-   "card_sub": "Sing it again!",
+   "card_top": [
+    "Pip's Four Jars Song"
+   ],
+   "card_top_sub": "Sing it again!",
+   "card_sub": null,
    "card2": [
     "Green, blue, orange, purple,",
     "Pip's four jars, here we go!"
    ],
-   "card2_sub": "Sing it again!",
+   "card2_sub": null,
    "card2_at": 5.0
   }
  ]
