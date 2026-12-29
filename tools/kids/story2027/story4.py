@@ -307,7 +307,7 @@ def build(spec_path, out_mp4):
             cut = c['cut'].copy(); cut[:, :, :3] = np.clip(cut[:, :, :3].astype(np.int16) + 14, 0, 255).astype(np.uint8)
             cut = stretch(cut, 1 + 0.012 * amp, 1 + 0.03 * amp, c['foot'])
             over_rgba_on(img, cut, c['x0'], c['y0'])
-        k = min(1, (t - scene_t0[key]) / 10.0); cs = int(1264 / (1.0 + 0.07 * k))       # Ken Burns
+        k = 0 if sc.get('still') else min(1, (t - scene_t0[key]) / 10.0); cs = int(1264 / (1.0 + 0.07 * k))       # Ken Burns (counting scenes stay still)
         ox = int((1264 - cs) * (0.5 + 0.3 * math.sin(k * 1.4) * sc.get('pan', 1))); oy = int((1264 - cs) * 0.45)
         view = cv2.resize(img[oy:oy + cs, ox:ox + cs], (SQ, SQ), interpolation=cv2.INTER_AREA)
         frame = bgimg.copy()
