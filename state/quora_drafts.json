@@ -408,5 +408,24 @@
    "Example computed in Python: 6 x 150 = 900/week; 900 x 52 / 12 = 3,900/month"
   ],
   "note": "Popular merged question (~99 answers); 28 Dec draft confirmed POSTED"
+ },
+ {
+  "date": "2026-12-30",
+  "question": "How do I set money goals, and how do I prioritise them?",
+  "link": "https://www.quora.com/How-do-I-set-money-goals-and-how-do-I-prioritise-them",
+  "file": "state/quora/2026-12-30-set-money-goals.md",
+  "words_body": "~155",
+  "status": "DRAFT saved (30 Dec ~12:20 IST); waiting for Mukesh to tap Post",
+  "reviewers": [
+   "1: PASS + fixes applied (breakdown of ₹10,400, trims)",
+   "2: FIX applied (5,000+2,400 > 7,000 wording, laptop assumption, any currency, softer tool line) then PASS"
+  ],
+  "sources": [
+   "Fidelity: How to set financial goals",
+   "Experian: 7 financial priorities",
+   "PNC: how to set and achieve multiple financial goals",
+   "Python: 5000+2400+3000=10400; 45000/15=3000; 24000/2000=12"
+  ],
+  "note": "Old question (5y, 3 weak answers) chosen: exact match to tonight's goals guide; backlog empty"
  }
 ]
