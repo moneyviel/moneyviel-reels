@@ -84,3 +84,6 @@ Credits used: about 16,100. Two Kling runs (about 6,800) were wasted because the
 3. Check every generated clip frame by frame before using it or sending it to the founder.
 4. Prefer free fixes in editing (cuts, overlays, flashes) before regenerating.
 5. Write the plan in words first, and get the founder's approval before spending.
+
+### Viel Files ending: LOCKED 30 Dec 2026 (founder approved)
+upload/vielfiles/ending/ (A takeaway banner, B next-on frame, C subscribe card, hoot_cut.png, sub_en/sub_hi voice lines, build_end.sh). About 14s: takeaway (4s), next-on (3s), outro (7s; raw 6.4-8.04 reversed so the box closes, Hoot slides in, subscribe card). The takeaway text, its voice line and the next-on clip change every episode.
