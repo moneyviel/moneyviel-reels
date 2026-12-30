@@ -73,3 +73,14 @@ Echo check: reject any voice whose takes carry room echo.
 - Episode structure APPROVED: 0-15s cold open on the most gripping moment -> 8s title (rupee coin, glowing box, THE VIEL FILES, 3-note sting) -> 10s recap from Ep 2 -> story with a hook/question every 60-90s, mixed emotions, lesson shown through the story (never a lecture), one relatable moment -> ~25s ending: one-line takeaway (Hoot), cliffhanger, 3s next-episode teaser, quick subscribe line.
 - Victor and Mira guide each other: about 55% of the time Victor guides Mira, 45% Mira guides Victor. Neither is always the one who's wrong; track the balance across each season.
 - The story must flow with no gaps or dead air. Every scene leads straight into the next, with no filler, so viewers stay fully engaged. Check the flow of every script before production.
+
+### Viel Files opening: LOCKED 30 Dec 2026 (founder approved)
+Final: upload/vielfiles/ (raw.mp4, fix.mp4, fix2.mp4, fix3.mp4, opening_s4_frames/, music.mp3, title4k_v2.png, build2.sh). 12.5s, 4K master plus 1080 preview. The title is in metallic gold with a bronze edge, the subtitle is "A MONEYVIEL ORIGINAL SERIES", and the logo sits in a dark glass badge.
+Credits used: about 16,100. Two Kling runs (about 6,800) were wasted because the coin landed on the closed lid.
+
+### PAID GENERATION RULES (founder: highly critical, never repeat these mistakes)
+1. Text prompts alone can't make video models follow the order of actions. For any key action, first make a still picture of the exact moment, get the founder's approval, then animate it with a start frame and an end frame. Never rely on prompt wording to get the order right.
+2. Before any paid run, check the price (estimate_only) for that exact model and settings. Image edits with references cost about 675, not 430.
+3. Check every generated clip frame by frame before using it or sending it to the founder.
+4. Prefer free fixes in editing (cuts, overlays, flashes) before regenerating.
+5. Write the plan in words first, and get the founder's approval before spending.
