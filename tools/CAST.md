@@ -98,3 +98,5 @@ upload/vielfiles/brand/ (brand.py has the title_card() function for every episod
 - Title card: "FILE 0N", English title, Hindi title (common everyday words), 3s after the opening.
 - Thumbnail: big two-word gold hook, a red danger tag, one emotional character face cut out cleanly, plus emblem + "THE VIEL FILES · FILE 0N". Real thumbnails use fresh high-res faces.
 - Founder rule (30 Dec): the main MoneyViel channel keeps its own name, logo and banner, unchanged. The Viel Files branding is used only on series items: playlist cover, episode thumbnails, in-video cards and launch/social posts. The YouTube banner idea was dropped. Promo files are in upload/vielfiles/brand/ (playlist cover, launch post 1080x1350, Pinterest pin 1000x1500).
+
+- Founder decision (31 Dec 2026): Suno speech was tested for Rosa and rejected. All character voices stay on ElevenLabs. Suno is used only for music (background music library, Bhakti Bansi). The Suno Pro plan allows commercial use but has limited downloads, so download only the final picks.
