@@ -52,3 +52,4 @@ Kids content is a separate world for younger viewers (Duggu, Chia, Pip; Mr. Hoot
 - The Viel Family is drawn as an Indian family (₹ setting) with their global names.
 - Full emotional range in every story (warmth, humour, worry, relief, growth); dark lighting only for real tension moments; every episode ends with hope plus a hook.
 - Character sheets (one per character, one take each) are approved once by the founder; after that every scene must match them.
+- 30 Dec 2026: founder APPROVED the 7 character sheets (`upload/vielfiles/raw_1..7.png`: Soren, Rosa, Victor, Mira, Ronnie, Nia, Mr. Hoot). Every scene must match them. Extra wardrobe (4–5 outfits per character) to be designed later, when a story needs it, as one wardrobe sheet per character.
