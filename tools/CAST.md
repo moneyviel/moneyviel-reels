@@ -53,3 +53,18 @@ Kids content is a separate world for younger viewers (Duggu, Chia, Pip; Mr. Hoot
 - Full emotional range in every story (warmth, humour, worry, relief, growth); dark lighting only for real tension moments; every episode ends with hope plus a hook.
 - Character sheets (one per character, one take each) are approved once by the founder; after that every scene must match them.
 - 30 Dec 2026: founder APPROVED the 7 character sheets (`upload/vielfiles/raw_1..7.png`: Soren, Rosa, Victor, Mira, Ronnie, Nia, Mr. Hoot). Every scene must match them. Extra wardrobe (4–5 outfits per character) to be designed later, when a story needs it, as one wardrobe sheet per character.
+
+### Viel Files voices: LOCKED 30 Dec 2026 (founder approved)
+Model eleven_v4. One shared family accent: light, slightly international Indian English, the same for all. Characters differ only by age, pace and personality.
+| Character | Voice | voice_id |
+|---|---|---|
+| Grandpa Soren | Danish Khan | ybsn8GUgoNB8oDLyFqwG (replaced Siingh because of echo) |
+| Grandma Rosa | Seema | Rs8TsMiKWMBhFhGSEQIx |
+| Victor | Prashant Nair | XWBnHn9U9jH8OYZ1nfdO |
+| Mira | Manisha | mMcCLwaDQUSVP7qt0uCP (no accent tag; plain emotion tags only) |
+| Ronnie | Guddu | kEX6QmdSMTEeJoXCqJDU |
+| Nia | Mahira J | ycCum1y4YWyW2cbxhfSp |
+| Mr. Hoot (narrator) | Pavan M | KjgIzPu1qtSxbFTYXC90 (same as kids channel) |
+Hindi track: same voices. Use only common everyday spoken Hindi (नंबर not अंक, परसेंट not प्रतिशत, गिफ्ट not तोहफ़ा, फैमिली/डिब्बा fine).
+Do NOT add accent tags like "[clear and lightly accented]"; they changed the voices' sound in testing.
+Echo check: reject any voice whose takes carry room echo.
