@@ -68,3 +68,8 @@ Model eleven_v4. One shared family accent: light, slightly international Indian 
 Hindi track: same voices. Use only common everyday spoken Hindi (नंबर not अंक, परसेंट not प्रतिशत, गिफ्ट not तोहफ़ा, फैमिली/डिब्बा fine).
 Do NOT add accent tags like "[clear and lightly accented]"; they changed the voices' sound in testing.
 Echo check: reject any voice whose takes carry room echo.
+
+### Viel Files story rules (founder, 30 Dec 2026)
+- Episode structure APPROVED: 0-15s cold open on the most gripping moment -> 8s title (rupee coin, glowing box, THE VIEL FILES, 3-note sting) -> 10s recap from Ep 2 -> story with a hook/question every 60-90s, mixed emotions, lesson shown through the story (never a lecture), one relatable moment -> ~25s ending: one-line takeaway (Hoot), cliffhanger, 3s next-episode teaser, quick subscribe line.
+- Victor and Mira guide each other: about 55% of the time Victor guides Mira, 45% Mira guides Victor. Neither is always the one who's wrong; track the balance across each season.
+- The story must flow with no gaps or dead air. Every scene leads straight into the next, with no filler, so viewers stay fully engaged. Check the flow of every script before production.
