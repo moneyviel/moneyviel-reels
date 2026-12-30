@@ -103,5 +103,5 @@ def title_card(num,en,hi,bgpath,out,S=2):
     text(c,(W//2,int(H*0.735)),hi,F(POP,64*S),(255,240,205,255),shadow=6*S)
     text(c,(W//2,int(H*0.86)),"THE VIEL FILES  ·  A MONEYVIEL ORIGINAL",F(MON,26*S,'SemiBold'),(240,200,110,230),shadow=4*S)
     c.convert('RGB').save(out,quality=95)
-title_card(1,"The Free Gift","मुफ़्त गिफ्ट",'/home/claude/vf_open/g_3.4.png','titlecard_file01_4k.jpg')
+title_card(1,"The Free Gift","फ्री गिफ्ट",'/home/claude/vf_open/g_3.4.png','titlecard_file01_4k.jpg')
 print('done')
