@@ -87,3 +87,13 @@ Credits used: about 16,100. Two Kling runs (about 6,800) were wasted because the
 
 ### Viel Files ending: LOCKED 30 Dec 2026 (founder approved)
 upload/vielfiles/ending/ (A takeaway banner, B next-on frame, C subscribe card, hoot_cut.png, sub_en/sub_hi voice lines, build_end.sh). About 14s: takeaway (4s), next-on (3s), outro (7s; raw 6.4-8.04 reversed so the box closes, Hoot slides in, subscribe card). The takeaway text, its voice line and the next-on clip change every episode.
+
+### Viel Files series look, logo and title card (built 30 Dec 2026, zero credits)
+upload/vielfiles/brand/ (brand.py has the title_card() function for every episode; look.py builds the thumbnail template and the series look board).
+- Emblem: the glowing box with the coin going in, inside a gold ring.
+- Logo: THE VIEL FILES in Cinzel Black metallic gold, with "A MONEYVIEL ORIGINAL SERIES" underneath.
+- Colours: Story Gold #E8B65A, Deep Wood #3B2414, Night Blue #1C2D52, Warm Cream #FFF0CD. Danger Red #C42028 is used only for scams and debt.
+- Fonts: Cinzel Black for titles, Montserrat for UI text and numbers, Poppins for Hindi.
+- Cards: Money Rule, The Number, Danger, Time card, Meanwhile, Cliffhanger. Captions highlight each spoken word in gold.
+- Title card: "FILE 0N", English title, Hindi title (common everyday words), 3s after the opening.
+- Thumbnail: big two-word gold hook, a red danger tag, one emotional character face cut out cleanly, plus emblem + "THE VIEL FILES · FILE 0N". Real thumbnails use fresh high-res faces.
