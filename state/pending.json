@@ -1087,5 +1087,30 @@
    "2 Quora drafts waiting to Post (30 Dec goals, 31 Dec statement date)"
   ],
   "next_run": "31 Dec 19:40: GATE 4 for kids BA7 post 2887 (17:05) + Ep 44 post 2889 (18:05); Victor & Mira Ep4 pin (20:00). 1 Jan 10:40: Site Health check (1st of month); YouTube Post? (Fri); Story; Quora: no new draft if both still waiting."
+ },
+ "run_2026-12-31_evening": {
+  "when": "31 Dec 19:40-20:05 IST",
+  "done": [
+   "Selected MoneyViel Chrome f16014b1 (three browsers connected)",
+   "Step 0: main queue ended 30 Dec; no main post tonight; no batch (weeks planned with the founder, 0w); kids autopilot paused",
+   "GATE 4 (public checks): kids BA7 post 2887 (17:05), Ep 44 post 2889 (18:05) and Story Time 2893 (19:05) live, HEAD 200, no AdSense tag; videos 9gH56a96wVg, UZg5_r_MMuM, qeyi5cvheNQ public",
+   "YouTube identity was on MoneyViel Kids; switched to MoneyViel; no unanswered comments on main channel",
+   "LinkedIn Page: no new activity",
+   "Pinterest: Victor & Mira Ep4 live (https://in.pinterest.com/pin/237142736627679314/); Ep5-7 scheduled"
+  ],
+  "blocked": [
+   "WordPress login EXPIRED (wp-admin shows wp-login.php): Jetpack share-status for 2887/2889/2893 and pending-comment check not done; Mukesh notified to log in again"
+  ],
+  "skipped": [
+   "X: paused by founder",
+   "Kids posts are not shared to LinkedIn/Quora (rules); no main post to share",
+   "Story + Quora draft: done in the 31 Dec 10:40 run"
+  ],
+  "waiting_on_founder": [
+   "WordPress log-in (Remember Me)",
+   "Main posts from 31 Dec on: none scheduled (needs his weekly plan)",
+   "2 Quora drafts waiting to Post (30 Dec goals, 31 Dec statement date)"
+  ],
+  "next_run": "1 Jan 10:40: if logged in: Jetpack share-status for 2887/2889/2893 + pending comments, Site Health check (1st of month); YouTube Post (Fri); Story; Quora: no new draft if 2 still waiting. 1 Jan 19:40: Ep5 pin check."
  }
 }
