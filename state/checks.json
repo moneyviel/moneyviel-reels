@@ -1,15 +1,15 @@
 {
- "kids_ads_note": "2026-12-15: snippet 5 active; /kids/, /wonder-trail/, /kids-money-corner/, newest kids post (Ep 27): no AdSense, no gtag; normal post (2714) has both.",
+ "kids_ads_note": "2026-12-31: snippet 5 active; /kids/, /wonder-trail/, /kids-money-corner/, newest kids post (Ep 43, 2854): no AdSense, no gtag; normal post 2846 has both.",
  "gate4_last": "2026-12-28 19:40 run: 2850 (18:05) + 2842 (19:30) live, HEAD 200, Jetpack FB/IG/Threads success; 0 pending comments",
  "kids_snippet_ok": "2026-11-15",
  "kids_category_page_no_ads": "2026-11-15 (category page: no AdSense tag; normal post 2109: tag present; snippet 5 active). Post-page check pending until first kids post is live 2026-11-16 18:00.",
- "comments_swept": "2026-12-24",
- "comments_swept_count": 1,
- "kids_ads_checked": "2026-12-24",
- "copies_checked": "2026-12-24",
- "copies_checked_note": "2026-12-24 (early run for 25 Dec): WebSearch \"Piggu\" \"Sikka\", \"MoneyViel\" video; YouTube search Piggu Sikka, MoneyViel, MoneyViel Kids, \"Opportunity Cost Explained Guess YOUR Yearly Total\", \"Christmas Star Gifts 12 Stars by Tonight\": no copies. Look-alikes checked and unrelated: @monevikids (nursery rhymes), dailymotion x8gpskk (4-year-old generic Short).",
+ "comments_swept": "2026-12-31",
+ "comments_swept_count": 3,
+ "kids_ads_checked": "2026-12-31",
+ "copies_checked": "2026-12-31",
+ "copies_checked_note": "2026-12-31: WebSearch \"Piggu\" \"Sikka\", \"MoneyViel\" video; YouTube search Piggu Sikka, MoneyViel: only our channels (+ unrelated piggy-bank / Moneyview videos). No copies.",
  "profiles_tidied": null,
- "replies_last": "2026-12-29T12:40+05:30",
+ "replies_last": "2026-12-31T13:40+05:30",
  "replies_log": [
   {
    "date": "2026-12-05",
@@ -75,6 +75,11 @@
    "date": "2026-12-19",
    "count": 0,
    "note": "evening run: no unresponded main YouTube comments, no comments on IG reels, LinkedIn 0 notifications, no genuine website comments."
+  },
+  {
+   "date": "2026-12-31",
+   "count": 1,
+   "note": "10:40 run (fired 13:10): YouTube quiz answer comment on Post UgkxSUylPChdJUomDbkihuQYk_DKMkF8JjZ0; no unresponded YouTube main comments; LinkedIn Page no activity; website 3 casino spam marked."
   }
  ],
  "numbers_week": "2026-12-28",
@@ -481,6 +486,15 @@
    "spam": 1,
    "ids": [
     4614
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "spam": 3,
+   "ids": [
+    4626,
+    4627,
+    4628
    ]
   }
  ]

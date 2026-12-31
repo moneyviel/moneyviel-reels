@@ -182,6 +182,39 @@
     ]
    ],
    "best": "rent/salary Space posts (2-3 views); everything else 1"
+  },
+  {
+   "date": "2026-12-31",
+   "views_30d": 184,
+   "comments_30d": 5,
+   "recent": [
+    {
+     "title": "How do I set realistic money goals (Space post, 30 Dec)",
+     "type": "post",
+     "views": 2
+    },
+    {
+     "title": "Gym yearly vs monthly (Space post, 29 Dec)",
+     "type": "post",
+     "views": 2
+    },
+    {
+     "title": "How can I track my daily income and expenses easily?",
+     "type": "answer",
+     "views": 1
+    },
+    {
+     "title": "Clear all debt before saving? (Space post, 28 Dec)",
+     "type": "post",
+     "views": 2
+    },
+    {
+     "title": "Carry a balance on card with cash?",
+     "type": "answer",
+     "views": 1
+    }
+   ],
+   "note": "Space posts and answers all at 1-2 views so far; no clear winner this week."
   }
  ],
  "summaries": [
