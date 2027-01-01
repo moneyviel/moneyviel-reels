@@ -415,7 +415,7 @@
   "link": "https://www.quora.com/How-do-I-set-money-goals-and-how-do-I-prioritise-them",
   "file": "state/quora/2026-12-30-set-money-goals.md",
   "words_body": "~155",
-  "status": "DRAFT saved (30 Dec ~12:20 IST); waiting for Mukesh to tap Post",
+  "status": "POSTED by Mukesh (stats 'Answered 9h ago' on 1 Jan)",
   "reviewers": [
    "1: PASS + fixes applied (breakdown of ₹10,400, trims)",
    "2: FIX applied (5,000+2,400 > 7,000 wording, laptop assumption, any currency, softer tool line) then PASS"
@@ -434,7 +434,7 @@
   "link": "https://www.quora.com/unanswered/Should-I-pay-my-credit-card-bill-before-the-statement-date",
   "file": "state/quora/2026-12-31-pay-before-statement.md",
   "words_body": "~140",
-  "status": "DRAFT saved (31 Dec ~13:35 IST); waiting for Mukesh to tap Post",
+  "status": "POSTED by Mukesh (stats 'Answered 9h ago' on 1 Jan)",
   "reviewers": [
    "1: FIX (RBI reporting rule updated: CIC Amendment Directions 2025, from 1 Jul 2026) applied",
    "2: FIX (exact dates 9th/16th/23rd/month-end, 'main cost', 'on purchases') applied -> PASS"
@@ -444,6 +444,24 @@
    "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12718",
    "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-bill-before-statement-generation-what-happens",
    "https://www.crifhighmark.com/blog/benefits-of-paying-your-credit-card-bill-early"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "question": "Should I set financial resolutions, or are goals like \"save more\" doomed to fail?",
+  "link": "https://www.quora.com/Should-I-set-financial-resolutions-or-are-goals-like-save-more-doomed-to-fail",
+  "file": "state/quora/2027-01-01-financial-resolutions.md",
+  "words_body": "~113",
+  "status": "DRAFT saved (1 Jan ~14:15 IST); waiting for Mukesh to tap Post",
+  "reviewers": [
+   "1: PASS (nit applied: weekly amount)",
+   "2: PASS (fix applied: about Rs 460 a week)"
+  ],
+  "sources": [
+   "https://fidelity.com/insights/personal-finance/financial-new-years-resolutions",
+   "https://nerdwallet.com/article/finance/financial-new-years-resolutions",
+   "https://americasaves.org/resource-center/insights/financial-resolutions-that-work-simple-steps-to-build-savings-and-reduce-stress/",
+   "Python: 2000*12=24000; 24000/52=461.5"
   ]
  }
 ]

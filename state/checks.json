@@ -454,6 +454,15 @@
    "type": "Mon text poll (scheduled 28 Dec 10:45 IST): debt first? pay all debt / small buffer / both / 3-6 months",
    "tied_to": "Myth or Fact: Clear All Debt Before You Save Anything (2842, 28 Dec 19:30)",
    "review": "reviewer 1 PASS"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "Fri which-would-you-choose (image): save Rs 24,000 in 2027 - salary day / what's left / Rs 500 Sundays",
+   "url": "https://www.youtube.com/post/UgkxBUL6sdMOnZ5Diq5x7wYI9dGVdU9M9nal",
+   "tied_to": "Goals guide 2846 + Goal Planner tool",
+   "image": "social-queue/ytpost-2027-01-01.jpg",
+   "answer_comment": "Saving FIRST works best: A (Rs 2,000 on salary day = Rs 24,000) or C (Rs 500 every Sunday = Rs 26,000). Saving what's left (B) often leaves nothing. Education only, not financial advice.",
+   "review": "fresh-eyes reviewer FIX applied"
   }
  ],
  "site_health_log": [
@@ -477,9 +486,24 @@
     "Blocksy theme 2.1.64->2.1.65"
    ],
    "after_checks": "home, /shop/, /kids/, /my-downloads/, newest main+kids post 200, no fatal errors; snippets 5-20 active; kids post no AdSense"
+  },
+  {
+   "date": "2027-01-01",
+   "status": "Should be improved",
+   "critical": [
+    "Plugins waiting to be updated (fixed: 11 updated)",
+    "Themes waiting to be updated (fixed: Blocksy 2.1.67)"
+   ],
+   "recommended": [
+    "Persistent object cache",
+    "WP ULike storage needs attention",
+    "A plugin not conforming to the Consent API",
+    "Page cache not detected (response time OK)",
+    "A scheduled event is late (after updates)"
+   ]
   }
  ],
- "site_health_last": "2026-12-15",
+ "site_health_last": "2027-01-01",
  "comments_swept_log": [
   {
    "date": "2026-12-24",

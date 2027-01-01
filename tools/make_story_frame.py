@@ -12,7 +12,7 @@ logojs = open(os.path.join(D, 'logo.js')).read()
 br = lambda s: '<br>'.join(e(x.strip()) for x in s.split('|'))
 ans = spec.get('answer')
 opts = ''.join(
-    f'<div class="op {"ok" if ans == i else ("no" if ans is not None else "")}"><b>{"✓" if ans == i else "ABC"[i]}</b><span>{e(o)}</span></div>'
+    f'<div class="op {"ok" if ans == i else ("no" if ans is not None and i not in spec.get("also_ok", []) else "")}"><b>{"✓" if ans == i else "ABC"[i]}</b><span>{e(o)}</span></div>'
     for i, o in enumerate(spec.get('opts', [])))
 why = f'<div class=why>{br(spec["why"])}</div>' if spec.get('why') else ''
 h = f"""<!doctype html><meta charset=utf-8><style>
