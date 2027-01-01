@@ -539,3 +539,5 @@ Scheduled long-form videos (11:00 AM IST), files + metadata in `longform/` of th
 - Kids Shorts days: Mon, Wed, Fri, Sun. Kids story rules: state/kids_story_rules.json. Voices: state/kids_voices.json.
 - **Kids video archive (founder, 28 Dec 2026):** every finished MoneyViel Kids video is saved on the founder's laptop in `P0-MoneyViel\MoneyViel Kids\YouTube Videos\<YYYY-MM-DD> - <Ep/Short name>\` (publish date): the FINAL mp4, `script, title and description.txt`, `build spec.json`, `voice-lines\`, `music-and-sounds\`, `scenes\`.
 
+
+- LATER (founder, 1 Jan 2027): add Hindi audio tracks to Kids week-1 Shorts a-1mbTro8Mc (Ep 1) and ohVPySTvsVk (Pip's Secret), about 1,000 ElevenLabs credits, only after the credits renew (~23 Jan) and there is room.
