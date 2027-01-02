@@ -463,5 +463,24 @@
    "https://americasaves.org/resource-center/insights/financial-resolutions-that-work-simple-steps-to-build-savings-and-reduce-stress/",
    "Python: 2000*12=24000; 24000/52=461.5"
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "question": "What is the difference between a bank nominee and a joint account holder?",
+  "link": "https://www.quora.com/What-is-the-difference-between-a-bank-nominee-and-a-joint-account-holder",
+  "file": "state/quora/2027-01-02-nominee-vs-joint-holder.md",
+  "words_body": "~156",
+  "status": "DRAFT saved (2 Jan ~13:40 IST); waiting for Mukesh to tap Post",
+  "reviewers": [
+   "1: FIX applied (nominee holds for heirs; 4 nominees for deposits)",
+   "2: PASS + optional fixes applied (no 'quickly' promise; either holder can withdraw all)"
+  ],
+  "sources": [
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2181734",
+   "https://www.taxmann.com/post/blog/nominee-vs-legal-heir",
+   "https://ujjivansfb.bank.in/banking-blogs/current-account/nominee-vs-joint-bank-account-features",
+   "https://indianbank.bank.in/en/joint-accounts-made-simple-terms-and-how-they-work"
+  ],
+  "note": "Ties to the Soren nominee Pinterest saga (4-10 Jan). Quora auto-converts moneyviel.com URLs into a link card with the page title; used plain words instead."
  }
 ]
